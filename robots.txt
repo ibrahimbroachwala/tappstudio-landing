@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /socials/
+Disallow: /analytics/
 
 # Sitemap
 Sitemap: https://tappstudio.in/sitemap.xml 

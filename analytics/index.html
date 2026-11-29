@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Only this site's own files may run, and the page may only talk to PostHog, so nothing can carry the key elsewhere. -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://us.posthog.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <title>App analytics: tappStudio</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#0e0e0c" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+    <script src="theme.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../index.css?v=20261124c">
+    <link rel="stylesheet" href="analytics.css?v=20261129c">
+</head>
+
+<body class="an-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="../index.html" class="brand" aria-label="tappStudio, back to home">
+                <svg class="brand-logo" width="28" height="28" viewBox="0 0 512 512" fill="none"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path class="brand-logo-t"
+                        d="M195.581 190.455V231.818H76.0142V190.455H195.581ZM103.159 142.886H158.224V327.989C158.224 333.073 159 337.037 160.551 339.881C162.102 342.638 164.257 344.577 167.014 345.697C169.858 346.818 173.133 347.378 176.838 347.378C179.423 347.378 182.009 347.162 184.594 346.732C187.179 346.214 189.161 345.827 190.54 345.568L199.2 386.544C196.443 387.406 192.565 388.397 187.567 389.517C182.569 390.723 176.493 391.456 169.341 391.714C156.07 392.232 144.437 390.465 134.44 386.415C124.53 382.365 116.818 376.074 111.303 367.543C105.787 359.011 103.073 348.24 103.159 335.227V142.886Z" />
+                    <path class="brand-logo-s"
+                        d="M376.094 200.408C375.06 189.981 370.622 181.88 362.781 176.107C354.939 170.333 344.296 167.446 330.853 167.446C321.719 167.446 314.006 168.739 307.715 171.324C301.424 173.823 296.599 177.313 293.238 181.794C289.963 186.275 288.326 191.359 288.326 197.047C288.154 201.786 289.145 205.923 291.299 209.456C293.54 212.989 296.599 216.048 300.477 218.634C304.354 221.133 308.835 223.33 313.92 225.226C319.004 227.036 324.433 228.587 330.207 229.879L353.991 235.567C365.538 238.152 376.138 241.599 385.789 245.908C395.441 250.216 403.799 255.516 410.866 261.807C417.932 268.098 423.404 275.509 427.282 284.04C431.246 292.571 433.271 302.352 433.357 313.382C433.271 329.583 429.135 343.629 420.948 355.521C412.848 367.327 401.128 376.505 385.789 383.054C370.536 389.517 352.138 392.749 330.594 392.749C309.223 392.749 290.61 389.474 274.754 382.925C258.984 376.375 246.661 366.681 237.785 353.841C228.995 340.915 224.385 324.929 223.954 305.885H278.114C278.718 314.761 281.26 322.172 285.741 328.118C290.308 333.978 296.383 338.416 303.967 341.432C311.636 344.362 320.297 345.827 329.948 345.827C339.427 345.827 347.657 344.448 354.637 341.69C361.703 338.933 367.175 335.098 371.053 330.186C374.931 325.274 376.87 319.63 376.87 313.253C376.87 307.307 375.103 302.309 371.57 298.259C368.123 294.208 363.039 290.761 356.317 287.918C349.682 285.074 341.539 282.489 331.887 280.162L303.062 272.923C280.743 267.494 263.12 259.006 250.194 247.459C237.268 235.911 230.848 220.357 230.934 200.795C230.848 184.767 235.113 170.764 243.731 158.786C252.434 146.807 264.37 137.457 279.536 130.736C294.703 124.014 311.938 120.653 331.241 120.653C350.888 120.653 368.037 124.014 382.687 130.736C397.423 137.457 408.884 146.807 417.07 158.786C425.257 170.764 429.479 184.638 429.738 200.408H376.094Z" />
+                </svg>
+                <span class="brand-word"><span class="brand-tapp">tapp</span><span
+                        class="brand-studio">Studio</span></span>
+            </a>
+            <nav class="nav-links" aria-label="Page sections">
+                <a href="#an-live">Live</a>
+                <a href="#an-kpis">Numbers</a>
+                <a href="#an-releases">Releases</a>
+                <a href="#an-events">Events</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle dark/light mode"
+                    aria-label="Toggle dark or light theme" type="button">
+                    <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
+                    <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main id="main" class="an-main">
+        <section class="wrap an-hero">
+            <p class="eyebrow">Private · only works with my PostHog key</p>
+            <h1>App analytics</h1>
+            <p class="an-lede">Live numbers for every app, straight from PostHog. Nothing here is stored on the site: the
+                page asks PostHog directly from this browser.</p>
+        </section>
+
+        <!-- Connect: shown until a key is saved in this browser -->
+        <section class="wrap an-connect" id="an-connect" hidden>
+            <div class="an-card an-connect-card">
+                <h2>Connect PostHog</h2>
+                <p class="an-muted">Paste a <strong>personal API key</strong>. It stays in this browser only. It is never
+                    sent anywhere except <code>us.posthog.com</code>, and it is not in the website's code.</p>
+                <form id="an-connect-form" class="an-connect-form" autocomplete="off">
+                    <label for="an-key">Personal API key</label>
+                    <input id="an-key" name="an-key" type="password" spellcheck="false" autocomplete="off"
+                        placeholder="phx_…" required>
+                    <label class="an-check"><input type="checkbox" id="an-remember" checked> Remember on this
+                        device</label>
+                    <div class="an-connect-actions">
+                        <button class="btn btn-accent btn-small" type="submit" id="an-connect-btn">Connect</button>
+                        <span class="an-status" id="an-connect-status" role="status" aria-live="polite"></span>
+                    </div>
+                </form>
+                <details class="an-howto">
+                    <summary>How to make a safe, read-only key</summary>
+                    <ol>
+                        <li>In PostHog open <strong>Settings → User → Personal API keys</strong> and choose <strong>Create
+                                personal API key</strong>.</li>
+                        <li>Name it "tappStudio dashboard". Under <strong>Organization &amp; project access</strong>,
+                            pick only the TappStudio organization.</li>
+                        <li>Under <strong>Scopes</strong>, give <strong>Query: Read</strong> and <strong>Project:
+                                Read</strong> only. Nothing with write.</li>
+                        <li>Copy the key, paste it above. If it ever leaks, delete it in PostHog and make a new one. A
+                            read-only key can't change anything or send events.</li>
+                    </ol>
+                </details>
+            </div>
+        </section>
+
+        <!-- Dashboard -->
+        <div id="an-dash" hidden>
+            <div class="an-bar-wrap">
+                <div class="wrap an-bar">
+                    <div class="an-apps" role="tablist" aria-label="App" id="an-apps"></div>
+                    <div class="an-filters">
+                        <div class="an-seg" role="radiogroup" aria-label="Date range" id="an-range">
+                            <button type="button" data-v="today">Today</button>
+                            <button type="button" data-v="7">7d</button>
+                            <button type="button" data-v="14">14d</button>
+                            <button type="button" data-v="30">30d</button>
+                            <button type="button" data-v="90">90d</button>
+                        </div>
+                        <div class="an-seg" role="radiogroup" aria-label="Platform" id="an-os">
+                            <button type="button" data-v="">All</button>
+                            <button type="button" data-v="iOS">iOS</button>
+                            <button type="button" data-v="Android">Android</button>
+                        </div>
+                        <label class="an-check an-compare"><input type="checkbox" id="an-compare" checked> Compare</label>
+                        <button class="btn btn-accent btn-small" type="button" id="an-prompt-open">Copy AI prompt</button>
+                        <button class="an-icon-btn" type="button" id="an-refresh" title="Refresh now"
+                            aria-label="Refresh now">↻</button>
+                        <button class="an-icon-btn" type="button" id="an-settings" title="Settings: internal people and key"
+                            aria-label="Settings">⚙</button>
+                    </div>
+                </div>
+                <div class="wrap an-meta">
+                    <span id="an-updated">Not loaded yet</span>
+                    <span id="an-internal-note-bar"></span>
+                    <span id="an-error" class="an-error" role="alert"></span>
+                </div>
+            </div>
+
+            <!-- All apps -->
+            <section class="wrap an-section" id="an-all" hidden>
+                <div class="an-section-head">
+                    <h2>All apps</h2>
+                    <p class="an-muted" data-range-label></p>
+                </div>
+                <div class="an-card an-table-wrap">
+                    <table class="an-table" id="an-all-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">App</th>
+                                <th scope="col" class="num">Active people</th>
+                                <th scope="col" class="num">New people</th>
+                                <th scope="col" class="num">Events</th>
+                                <th scope="col" class="num">Saw paywall</th>
+                                <th scope="col" class="num">Purchases</th>
+                                <th scope="col" class="num">Revenue (USD)</th>
+                                <th scope="col" class="num">Live (30 min)</th>
+                                <th scope="col">Latest version</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- One app -->
+            <div id="an-app" hidden>
+                <section class="wrap an-section" id="an-live">
+                    <div class="an-section-head">
+                        <h2><span class="an-pulse" aria-hidden="true"></span> Live now</h2>
+                        <p class="an-muted">Refreshes every minute while this tab is open.</p>
+                    </div>
+                    <div class="an-live-grid">
+                        <div class="an-tiles an-tiles-3" id="an-live-tiles"></div>
+                        <div class="an-card an-feed">
+                            <h3>Latest events</h3>
+                            <ol id="an-feed" class="an-feed-list"></ol>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="wrap an-section" id="an-kpis">
+                    <div class="an-section-head">
+                        <h2>Headline numbers</h2>
+                        <p class="an-muted" data-range-label></p>
+                    </div>
+                    <div class="an-tiles" id="an-kpi-tiles"></div>
+                </section>
+
+                <section class="wrap an-section" id="an-trend">
+                    <div class="an-section-head">
+                        <h2>Trend</h2>
+                        <p class="an-muted">Dashed lines mark the day a version went live.</p>
+                    </div>
+                    <div class="an-charts" id="an-charts"></div>
+                </section>
+
+                <section class="wrap an-section" id="an-money">
+                    <div class="an-section-head">
+                        <h2>Paywall and purchases</h2>
+                        <p class="an-muted">People in the period who did each step (not a strict ordered funnel).</p>
+                    </div>
+                    <div class="an-two">
+                        <div class="an-card"><div class="an-funnel" id="an-money-funnel"></div></div>
+                        <div class="an-tiles an-tiles-2" id="an-money-tiles"></div>
+                    </div>
+                </section>
+
+                <section class="wrap an-section" id="an-revenue">
+                    <div class="an-section-head">
+                        <h2>Revenue</h2>
+                        <p class="an-muted">From RevenueCat's own events in PostHog. US dollars as RevenueCat reports them, before store fees. Refunds count as negative. <span id="an-rev-last"></span></p>
+                    </div>
+                    <div id="an-rev-on" hidden>
+                        <div class="an-tiles" id="an-rev-tiles"></div>
+                        <div class="an-card an-table-wrap an-rev-products">
+                            <table class="an-table" id="an-rev-table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Product</th>
+                                        <th scope="col">Store</th>
+                                        <th scope="col" class="num">Sales</th>
+                                        <th scope="col" class="num">Paying people</th>
+                                        <th scope="col" class="num">Revenue</th>
+                                        <th scope="col" class="num">Refunds</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="an-card an-rev-off" id="an-rev-off" hidden>
+                        <p><strong>No RevenueCat events in <span id="an-rev-off-app"></span>'s PostHog project in the last 180 days.</strong> If you've just connected it, this fills in after the next sale or renewal.</p>
+                        <p class="an-muted">In RevenueCat, open this app's project, go to Integrations, add PostHog, paste the app's PostHog project key (starts with <code>phc_</code>) and set the host to <code>https://us.i.posthog.com</code>. Then set the <code>$posthogUserId</code> attribute in the app so each sale joins the right person. Sales show up here from then on (older ones aren't sent).</p>
+                    </div>
+                </section>
+
+                <section class="wrap an-section" id="an-activation">
+                    <div class="an-section-head">
+                        <h2>New people: activation</h2>
+                        <p class="an-muted">Of the people first seen in this period, how many did each step.</p>
+                    </div>
+                    <div class="an-card"><div class="an-funnel" id="an-activation-funnel"></div></div>
+                </section>
+
+                <section class="wrap an-section" id="an-retention">
+                    <div class="an-section-head">
+                        <h2>Retention</h2>
+                        <p class="an-muted">Weekly groups of new people. Day N: share seen again N or more days after their
+                            first visit. Always the last 9 weeks, whatever the range.</p>
+                    </div>
+                    <div class="an-tiles an-tiles-3" id="an-retention-tiles"></div>
+                    <div class="an-card an-table-wrap">
+                        <table class="an-table an-heat" id="an-retention-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Week starting</th>
+                                    <th scope="col" class="num">New people</th>
+                                    <th scope="col" class="num">Day 1</th>
+                                    <th scope="col" class="num">Day 7</th>
+                                    <th scope="col" class="num">Day 30</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="wrap an-section" id="an-releases">
+                    <div class="an-section-head">
+                        <h2>Releases</h2>
+                        <p class="an-muted">The first day each version was used by at least 3 people on that store, from
+                            PostHog traffic (last 365 days). "Testing only" means it never reached 3 people in a day.</p>
+                    </div>
+                    <div class="an-card an-table-wrap">
+                        <table class="an-table" id="an-releases-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Version</th>
+                                    <th scope="col">App Store (iOS)</th>
+                                    <th scope="col">Google Play</th>
+                                    <th scope="col" class="num">iOS people yesterday</th>
+                                    <th scope="col" class="num">Android people yesterday</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                    <button class="btn btn-ghost btn-small an-more" type="button" id="an-releases-more" hidden>Show all
+                        versions</button>
+                </section>
+
+                <section class="wrap an-section" id="an-core">
+                    <div class="an-section-head">
+                        <h2>Core features</h2>
+                        <p class="an-muted">The actions that mean someone is really using the app.</p>
+                    </div>
+                    <div class="an-card an-table-wrap"><table class="an-table" id="an-core-table"></table></div>
+                </section>
+
+                <section class="wrap an-section" id="an-health">
+                    <div class="an-section-head">
+                        <h2>Health</h2>
+                        <p class="an-muted">Errors, rage taps and moments where people got stuck.</p>
+                    </div>
+                    <div class="an-card an-rev-off" id="an-health-crash" hidden>
+                        <p><strong>Crash reporting is not connected.</strong> This app doesn't send its crashes to PostHog yet, so errors here are only the ones the app reports itself and the error-free figure is too high. Turn on <code>errorTrackingConfig</code> in the app's PostHog setup, then mark it connected in <code>analytics/apps.js</code>.</p>
+                    </div>
+                    <div class="an-tiles" id="an-health-tiles"></div>
+                    <div class="an-card an-table-wrap"><table class="an-table" id="an-health-table"></table></div>
+                </section>
+
+                <section class="wrap an-section" id="an-growth">
+                    <div class="an-section-head">
+                        <h2>Growth loops</h2>
+                        <p class="an-muted">Invites, shares, reviews and notifications.</p>
+                    </div>
+                    <div class="an-card an-table-wrap"><table class="an-table" id="an-growth-table"></table></div>
+                </section>
+
+                <section class="wrap an-section" id="an-ads">
+                    <div class="an-section-head">
+                        <h2>Ads</h2>
+                        <p class="an-muted">Rewarded ad requests through to watched ads.</p>
+                    </div>
+                    <div class="an-two">
+                        <div class="an-card"><div class="an-funnel" id="an-ads-funnel"></div></div>
+                        <div class="an-tiles an-tiles-2" id="an-ads-tiles"></div>
+                    </div>
+                </section>
+
+                <section class="wrap an-section" id="an-audience">
+                    <div class="an-section-head">
+                        <h2>Audience</h2>
+                        <p class="an-muted">Share of active people in the period.</p>
+                    </div>
+                    <div class="an-three">
+                        <div class="an-card"><h3>Platform</h3><div class="an-bars" id="an-aud-os"></div></div>
+                        <div class="an-card"><h3>App version</h3><div class="an-bars" id="an-aud-version"></div></div>
+                        <div class="an-card"><h3>Country</h3><div class="an-bars" id="an-aud-country"></div></div>
+                    </div>
+                </section>
+
+                <section class="wrap an-section" id="an-events">
+                    <div class="an-section-head">
+                        <h2>All events</h2>
+                        <p class="an-muted">Every event in the period, with the change from the period before.</p>
+                    </div>
+                    <input class="an-search" id="an-events-search" type="search" placeholder="Filter events"
+                        aria-label="Filter events">
+                    <div class="an-card an-table-wrap an-scroll">
+                        <table class="an-table" id="an-events-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Event</th>
+                                    <th scope="col" class="num">Count</th>
+                                    <th scope="col" class="num">People</th>
+                                    <th scope="col" class="num">Per person</th>
+                                    <th scope="col" class="num">Before</th>
+                                    <th scope="col" class="num">Change</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- AI prompt -->
+    <dialog class="an-dialog" id="an-prompt-dialog" aria-labelledby="an-prompt-title">
+        <div class="an-dialog-inner">
+            <div class="an-dialog-head">
+                <h2 id="an-prompt-title">AI prompt</h2>
+                <button class="an-icon-btn" type="button" id="an-prompt-close" aria-label="Close">✕</button>
+            </div>
+            <p class="an-muted">Built from the numbers on screen for the app, range and platform you picked. Only totals,
+                no personal data and no key. Paste it into any AI.</p>
+            <div class="an-prompt-opts">
+                <label for="an-prompt-goal">What do you want?</label>
+                <select id="an-prompt-goal">
+                    <option value="report">Weekly report</option>
+                    <option value="paywall">Why are paywall conversions low?</option>
+                    <option value="retention">Retention diagnosis</option>
+                    <option value="onboarding">Onboarding drop-off</option>
+                    <option value="releases">How did recent releases do?</option>
+                    <option value="next">What should I build or fix next?</option>
+                    <option value="free">My own question</option>
+                </select>
+                <input id="an-prompt-extra" type="text" placeholder="Add your own question or context (optional)"
+                    aria-label="Your own question">
+            </div>
+            <textarea id="an-prompt-text" readonly rows="16" aria-label="AI prompt"></textarea>
+            <div class="an-dialog-actions">
+                <button class="btn btn-accent btn-small" id="an-prompt-copy" type="button">Copy prompt</button>
+                <button class="btn btn-ghost btn-small" id="an-prompt-download" type="button">Download .md</button>
+                <span class="an-status" id="an-prompt-status" role="status" aria-live="polite"></span>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Key settings -->
+    <dialog class="an-dialog" id="an-settings-dialog" aria-labelledby="an-settings-title">
+        <div class="an-dialog-inner">
+            <div class="an-dialog-head">
+                <h2 id="an-settings-title">Settings</h2>
+                <button class="an-icon-btn" type="button" id="an-settings-close" aria-label="Close">✕</button>
+            </div>
+
+            <h3 class="an-dialog-sub">Internal people</h3>
+            <p class="an-muted">Me, testers and review devices. Their events are left out of every number, chart and prompt,
+                in all apps. Paste a PostHog distinct ID or person ID. Other IDs PostHog merged into the same person are left
+                out too. This list stays in this browser only.</p>
+            <form class="an-internal-add" id="an-internal-form" autocomplete="off">
+                <input id="an-internal-id" type="text" spellcheck="false" placeholder="Distinct ID or person ID"
+                    aria-label="Distinct ID or person ID" required maxlength="200">
+                <input id="an-internal-note" type="text" placeholder="Note, e.g. my iPhone" aria-label="Note"
+                    maxlength="60">
+                <button class="btn btn-accent btn-small" type="submit">Mark internal</button>
+            </form>
+            <ul class="an-internal-list" id="an-internal-list"></ul>
+
+            <details class="an-find" id="an-find">
+                <summary>Find my ID</summary>
+                <p class="an-muted">Open the app on your phone and tap around, then pick the app here. These are the devices
+                    seen in the last 2 hours, newest first.</p>
+                <div class="an-find-row">
+                    <select id="an-find-app" aria-label="App to search"></select>
+                    <button class="btn btn-ghost btn-small" type="button" id="an-find-btn">Show recent devices</button>
+                </div>
+                <div id="an-find-results"></div>
+            </details>
+
+            <h3 class="an-dialog-sub">PostHog key</h3>
+            <p class="an-muted" id="an-settings-where"></p>
+            <div class="an-dialog-actions">
+                <button class="btn btn-ghost btn-small" id="an-forget" type="button">Forget key on this device</button>
+            </div>
+        </div>
+    </dialog>
+
+    <div class="an-tip" id="an-tip" role="tooltip" hidden></div>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div class="footer-brand">
+                <span class="brand-tapp">tapp</span><span class="brand-studio">Studio</span>
+            </div>
+            <div class="footer-legal">
+                <a href="../index.html">Home</a>
+                <a href="../privacy-policy.html">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../index.js?v=20261124b"></script>
+    <script src="apps.js?v=20261129c"></script>
+    <script src="queries.js?v=20261129c"></script>
+    <script src="prompt.js?v=20261129c"></script>
+    <script src="app.js?v=20261129c"></script>
+</body>
+
+</html>
