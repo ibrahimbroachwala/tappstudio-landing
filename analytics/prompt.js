@@ -248,6 +248,12 @@
             if ((app.events.core || []).length) text += '\n## Core features\n\n' + table(evHead, eventRows(app.events.core, m, users, compare));
             var health = [].concat(app.events.errors || [], app.events.friction || [], app.events.rage || []);
             if (health.length) text += '\n## Health (errors, friction, rage taps)\n\n' + table(evHead, eventRows(health, m, users, compare));
+            if (data.issues && data.issues.length) {
+                text += '\n## Top errors (PostHog error tracking)\n\n' + table(['Error', 'Message', 'People', 'Times', 'Last app version', 'Status'],
+                    data.issues.slice(0, 10).map(function (r) {
+                        return [clean(r.type) || clean(r.name) || 'Error', (clean(r.msg).split('\n')[0] || '').slice(0, 140), f(r.people), f(r.n), clean(r.last_ver) || '-', clean(r.status) || '-'];
+                    }));
+            }
             if (app.crashTracking === false) text += '\nCrash reporting is not connected to PostHog for this app, so crashes are missing and error numbers undercount.\n';
             if ((app.events.growth || []).length) text += '\n## Growth loops\n\n' + table(evHead, eventRows(app.events.growth, m, users, compare));
             if (app.events.ads) {

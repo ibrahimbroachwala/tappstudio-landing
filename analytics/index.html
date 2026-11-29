@@ -21,7 +21,7 @@
         href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="../index.css?v=20261124c">
-    <link rel="stylesheet" href="analytics.css?v=20261129e">
+    <link rel="stylesheet" href="analytics.css?v=20261129g">
 </head>
 
 <body class="an-page">
@@ -333,6 +333,14 @@
                         <p><strong>Crash reporting is not connected.</strong> This app doesn't send its crashes to PostHog yet, so errors here are only the ones the app reports itself and the error-free figure is too high. Turn on <code>errorTrackingConfig</code> in the app's PostHog setup, then mark it connected in <code>analytics/apps.js</code>.</p>
                     </div>
                     <div class="an-tiles" id="an-health-tiles"></div>
+                    <div class="an-card an-table-wrap" id="an-issues" hidden>
+                        <h3 class="an-card-title">Top errors</h3>
+                        <p class="an-muted an-issues-note">From PostHog error tracking, most people hit first. “Not on latest” means nobody hit it on the newest version, so it may already be fixed: resolve it in PostHog if so.</p>
+                        <table class="an-table" id="an-issues-table">
+                            <thead><tr><th>Error</th><th class="num">People</th><th class="num">Times</th><th>Last seen</th><th>Version</th><th>Status</th></tr></thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
                     <div class="an-card an-table-wrap"><table class="an-table" id="an-health-table"></table></div>
                 </section>
 
@@ -481,10 +489,10 @@
     </footer>
 
     <script src="../index.js?v=20261124b"></script>
-    <script src="apps.js?v=20261129e"></script>
-    <script src="queries.js?v=20261129e"></script>
-    <script src="prompt.js?v=20261129e"></script>
-    <script src="app.js?v=20261129e"></script>
+    <script src="apps.js?v=20261129g"></script>
+    <script src="queries.js?v=20261129g"></script>
+    <script src="prompt.js?v=20261129g"></script>
+    <script src="app.js?v=20261129g"></script>
 </body>
 
 </html>

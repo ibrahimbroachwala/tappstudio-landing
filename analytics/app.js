@@ -108,6 +108,8 @@
         this.code = code || '';
         // PostHog answers a bad or deleted key with 403 authentication_failed.
         this.badKey = status === 401 || code === 'authentication_failed';
+        // PostHog stops queries that run too long ("hit the max execution time").
+        this.timeout = status === 504 || status === 524 || /max execution time|timed? ?out|timeout/i.test(message || '');
         this.message = message || ('PostHog error ' + status);
     }
 
@@ -160,7 +162,13 @@
         if (hit && Date.now() - hit.t < ttl) return Promise.resolve(hit.rows);
         if (inflight.has(k)) return inflight.get(k);
         var key = keyStore.get();
-        var p = enqueue(function () { return postQuery(project, sql, key); })
+        // A timeout is often PostHog being busy for a moment: try once more after a short wait.
+        var p = enqueue(function () {
+            return postQuery(project, sql, key).catch(function (err) {
+                if (!err.timeout) throw err;
+                return new Promise(function (r) { setTimeout(r, 2000); }).then(function () { return postQuery(project, sql, key); });
+            });
+        })
             .then(function (json) {
                 var rows = toRows(json);
                 cache.set(k, { t: Date.now(), rows: rows });
@@ -283,8 +291,12 @@
         $('an-error').textContent = msg || '';
     }
 
-    function handleError(err) {
+    function handleError(err, label) {
         if (!err) return;
+        if (err.timeout) {
+            return setError('PostHog took too long on ' + (label ? '"' + label + '"' : 'a query') +
+                ' and stopped it, even after a retry. Try a shorter range or press refresh in a minute.');
+        }
         if (err.badKey) {
             setError('PostHog rejected the key (401). Paste a new one.');
             showConnect('PostHog rejected the saved key. Paste a new one.');
@@ -302,15 +314,22 @@
     }
 
     var pending = 0;
-    function track(p) {
+    function track(p, label) {
         pending++;
         $('an-refresh').classList.add('is-spinning');
-        return p.then(function (v) { return v; }, function (e) { handleError(e); return null; }).then(function (v) {
+        return p.then(function (v) { return v; }, function (e) { handleError(e, label); return null; }).then(function (v) {
             pending--;
             if (!pending) { $('an-refresh').classList.remove('is-spinning'); stamp(); }
             return v;
         });
     }
+
+    var JOB_LABELS = {
+        live: 'live now', recent: 'latest events', summary: 'headline numbers', stickiness: 'daily / monthly people',
+        series: 'trend charts', releases: 'releases', top: 'events table', audience: 'audience', retention: 'retention',
+        revenue: 'revenue by product', rcSeen: 'revenue', progress: 'outlets reached', progressTop: 'furthest players', issues: 'top errors',
+        activation: 'activation'
+    };
 
     // kind: 'live' | 'main' | 'all'
     function load(kind, force) {
@@ -322,23 +341,23 @@
         if (state.app === 'all') {
             APPS.forEach(function (app) {
                 if (kind !== 'live') {
-                    track(run(app.project, Q.summary(app, f), TTL.main * mult)).then(function (rows) {
+                    track(run(app.project, Q.summary(app, f), TTL.main * mult), app.name + ': headline numbers').then(function (rows) {
                         if (my !== gen || !rows) return;
                         (data.all[app.id] = data.all[app.id] || {}).summary = rows[0];
                         renderAll();
                     });
-                    track(run(app.project, Q.releases(app, f, RELEASE_MIN_USERS), TTL.slow * mult)).then(function (rows) {
+                    track(run(app.project, Q.releases(app, f, RELEASE_MIN_USERS), TTL.slow * mult), app.name + ': releases').then(function (rows) {
                         if (my !== gen || !rows) return;
                         (data.all[app.id] = data.all[app.id] || {}).releases = rows;
                         renderAll();
                     });
-                    track(run(app.project, Q.revenueSeen(app, f), TTL.slow * mult)).then(function (rows) {
+                    track(run(app.project, Q.revenueSeen(app, f), TTL.slow * mult), app.name + ': revenue').then(function (rows) {
                         if (my !== gen || !rows) return;
                         (data.all[app.id] = data.all[app.id] || {}).rcSeen = rows[0];
                         renderAll();
                     });
                 }
-                track(run(app.project, Q.live(app, f), TTL.live * mult)).then(function (rows) {
+                track(run(app.project, Q.live(app, f), TTL.live * mult), app.name + ': live').then(function (rows) {
                     if (my !== gen || !rows) return;
                     (data.all[app.id] = data.all[app.id] || {}).live = rows[0];
                     renderAll();
@@ -357,7 +376,7 @@
                 ['summary', Q.summary(app, f), TTL.main, renderSummaryParts],
                 ['stickiness', Q.stickiness(app, f), TTL.slow, renderKpis],
                 ['series', Q.series(app, f), TTL.main, renderCharts],
-                ['releases', Q.releases(app, f, RELEASE_MIN_USERS), TTL.slow, function () { renderReleases(); renderCharts(); }],
+                ['releases', Q.releases(app, f, RELEASE_MIN_USERS), TTL.slow, function () { renderReleases(); renderCharts(); renderIssues(); }],
                 ['top', Q.topEvents(app, f), TTL.main, renderEventParts],
                 ['audience', Q.audience(app, f), TTL.main, renderAudience],
                 ['retention', Q.retention(app, f), TTL.slow, renderRetention],
@@ -368,11 +387,12 @@
                 jobs.push(['progress', Q.progress(app, f), TTL.main, renderProgress]);
                 jobs.push(['progressTop', Q.progressTop(app, f, 25), TTL.main, renderProgress]);
             }
+            if (app.crashTracking !== false) jobs.push(['issues', Q.errorIssues(app, f, 15), TTL.main, renderIssues]);
             var act = Q.activation(app, f);
             if (act) jobs.push(['activation', act, TTL.main, renderActivation]);
         }
         jobs.forEach(function (j) {
-            track(run(app.project, j[1], j[2] * mult)).then(function (rows) {
+            track(run(app.project, j[1], j[2] * mult), app.name + ': ' + (JOB_LABELS[j[0]] || j[0])).then(function (rows) {
                 if (my !== gen || !rows) return;
                 data[j[0]] = rows;
                 j[3]();
@@ -766,6 +786,33 @@
         $('an-health-tiles').innerHTML = t.join('');
     }
 
+    var ISSUE_STATUS = { active: 'Open', resolved: 'Resolved', suppressed: 'Ignored', pending_release: 'Fix pending release', archived: 'Archived' };
+
+    function renderIssues() {
+        var app = curApp();
+        var rows = data.issues;
+        showSection('an-issues', !!(app && rows && rows.length));
+        if (!rows || !rows.length) return;
+        // Newest released version on any platform (respects the platform filter).
+        var newest = '';
+        var latest = latestVersions(data.releases);
+        Object.keys(latest).forEach(function (os) { if (!newest || semverCmp(latest[os].ver, newest) > 0) newest = latest[os].ver; });
+        $('an-issues-table').querySelector('tbody').innerHTML = rows.map(function (r) {
+            var url = HOST + '/project/' + app.project + '/error-tracking/' + encodeURIComponent(r.issue);
+            var title = clean(r.type) || clean(r.name) || 'Error';
+            var msg = clean(r.msg).split('\n')[0];
+            var isNew = clean(r.created_at) && (Date.now() - new Date(r.created_at)) < (state.range === 'today' ? 1 : parseInt(state.range, 10)) * 864e5;
+            var old = newest && clean(r.last_ver) && semverCmp(r.last_ver, newest) < 0;
+            var st = ISSUE_STATUS[r.status] || clean(r.status) || '–';
+            return '<tr><td><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer"><strong>' + esc(title) + '</strong></a>' +
+                (isNew ? ' <span class="an-tag">New</span>' : '') + '<span class="note an-issue-msg" title="' + esc(clean(r.msg)) + '">' + esc(msg) + '</span></td>' +
+                '<td class="num">' + fmt(r.people) + '</td><td class="num">' + fmt(r.n) + '</td><td>' + ago(r.last_at) + '</td>' +
+                '<td>' + (clean(r.last_ver) ? '<code>' + esc(r.last_ver) + '</code>' : '–') +
+                (old ? '<span class="note">not on latest (' + esc(newest) + ')</span>' : '') + '</td>' +
+                '<td>' + esc(st) + '</td></tr>';
+        }).join('');
+    }
+
     function sumEvents(m, list, field) {
         return (list || []).reduce(function (acc, ev) { return acc + num(m[ev] && m[ev][field || 'n']); }, 0);
     }
@@ -980,7 +1027,7 @@
             'an-retention-tiles', 'an-health-tiles', 'an-ads-funnel', 'an-ads-tiles', 'an-aud-os', 'an-aud-version', 'an-aud-country'
         ].forEach(function (id) { $(id).innerHTML = '<p class="an-loading">Loading…</p>'; });
         $('an-feed').innerHTML = '';
-        ['an-retention-table', 'an-releases-table', 'an-events-table'].forEach(function (id) {
+        ['an-retention-table', 'an-releases-table', 'an-events-table', 'an-issues-table'].forEach(function (id) {
             $(id).querySelector('tbody').innerHTML = '';
         });
         ['an-core-table', 'an-growth-table', 'an-health-table'].forEach(function (id) { $(id).innerHTML = ''; });

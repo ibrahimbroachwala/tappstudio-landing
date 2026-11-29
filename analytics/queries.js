@@ -107,6 +107,21 @@
             ')\nGROUP BY person_id\nHAVING reached IS NOT NULL\nORDER BY reached DESC, last_seen DESC\nLIMIT ' + (limit || 25);
     }
 
+    // PostHog error tracking: the issues hit by the most people in the period,
+    // joined to the issue list for its status (active, resolved...) and first-seen date.
+    function errorIssues(app, f, limit) {
+        var w = windows(f);
+        return 'SELECT e.issue AS issue, i.name AS name, i.status AS status, i.created_at AS created_at, e.type AS type,\n' +
+            '  e.msg AS msg, e.n AS n, e.people AS people, e.last_at AS last_at, e.last_ver AS last_ver\nFROM (\n' +
+            '  SELECT properties.$exception_issue_id AS issue, count() AS n, uniq(person_id) AS people, max(timestamp) AS last_at,\n' +
+            '    argMax(properties.$app_version, timestamp) AS last_ver,\n' +
+            '    argMax(JSONExtractString(toString(properties.$exception_types), 1), timestamp) AS type,\n' +
+            '    substring(argMax(JSONExtractString(toString(properties.$exception_values), 1), timestamp), 1, 240) AS msg\n' +
+            "  FROM events\n  WHERE event = '$exception' AND timestamp >= " + w.curStart + osFilter(f) + '\n' +
+            '  GROUP BY issue\n) AS e\nLEFT JOIN (SELECT toString(id) AS sid, name, status, created_at FROM system.error_tracking_issues) AS i\n' +
+            '  ON e.issue = i.sid\nORDER BY e.people DESC, e.n DESC\nLIMIT ' + (limit || 15);
+    }
+
     function has(events) {
         return Array.isArray(events) && events.length > 0;
     }
@@ -129,7 +144,8 @@
         ['cur', 'prev'].forEach(function (k) {
             var t = (k === 'cur' ? cur : prev) + ' AND ' + RC;
             var s = k === 'cur' ? '' : '_prev';
-            cols.push('round(sumIf(' + REV + ', ' + t + '), 2) AS revenue' + s);
+            // sum(if()) short-circuits: only rc_* rows have their JSON parsed (sumIf would parse every row).
+            cols.push('round(sum(if(' + t + ', ' + REV + ', 0)), 2) AS revenue' + s);
             cols.push('countIf(' + t + ' AND ' + REV + ' > 0) AS sales' + s);
             cols.push('uniqIf(person_id, ' + t + ' AND ' + REV + ' > 0) AS payers' + s);
             cols.push('countIf(' + t + ' AND (' + REV + ' < 0 OR (event = \'rc_cancellation_event\' AND ' +
@@ -162,7 +178,7 @@
         ];
         cols.push(has(app.events.paywall) ? 'uniqIf(person_id, event IN ' + list(app.events.paywall) + ') AS paywall' : '0 AS paywall');
         cols.push(has(app.events.purchaseDone) ? 'countIf(event IN ' + list(app.events.purchaseDone) + ') AS purchases' : '0 AS purchases');
-        cols.push('round(sumIf(' + REV + ', ' + RC + '), 2) AS revenue');
+        cols.push('round(sum(if(' + RC + ', ' + REV + ', 0)), 2) AS revenue');
         return 'SELECT ' + cols.join(', ') + '\nFROM events\nWHERE timestamp >= ' + w.curStart + osFilter(f) +
             '\nGROUP BY bucket\nORDER BY bucket';
     }
@@ -272,6 +288,7 @@
         revenue: revenue,
         progress: progress,
         progressTop: progressTop,
+        errorIssues: errorIssues,
         revenueSeen: revenueSeen,
         series: series,
         topEvents: topEvents,

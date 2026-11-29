@@ -1064,3 +1064,8 @@
     white-space: nowrap;
 }
 
+
+/* Top errors (PostHog error tracking) */
+.an-issues-note { margin: 0 0 .75rem; font-size: .85rem; }
+#an-issues-table .an-issue-msg { display: block; max-width: 46ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#an-issues-table td:nth-child(n+2) { white-space: nowrap; }
