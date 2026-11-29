@@ -10258,23 +10258,23 @@
       "id": "LI-37",
       "date": "2026-12-02",
       "time": "6-8 pm IST",
-      "status": "planned",
+      "status": "ready",
       "title": "Someone paid for my game",
-      "text": "Someone I have never met paid real money for my game. 🥹\n\n[What they bought, e.g. a Mutthi Elaichi pack for ₹19, and on which store.]\n\nKadak is free to play. You can finish it without paying. Ads only play when you ask for one. So a purchase isn't someone getting past a wall. It's someone who liked the tapri enough to want more of it.\n\nWhat I checked first, in this order:\n1. Did the Elaichi actually arrive? Yes.\n2. Did restore purchases work? Yes.\n3. Did I celebrate before checking 1 and 2? Also yes. 😂\n\nIt doesn't pay for the chai I drank while building it. Not yet. But a stranger choosing to pay is the first proof the game is worth something to someone other than me.\n\nTo whoever you are: thank you. Your tapri is in safe hands. ☕",
+      "text": "17 November. Seven purchases in Kadak, all on Google Play, all from India. Total that reached me: $1.84. 🥹\n\nWhat was bought:\n🌿 Mutthi Elaichi (₹19), four times\n🎁 Starter Kit (₹39)\n⏩ Double Shift offer (₹29)\n🎡 Mela token offer (₹29)\n\n₹173 at the counter. After the store's cut and taxes, $1.84 in my account. My game has officially earned about seven cutting chais. ☕\n\nThe detail I keep looking at: Mutthi Elaichi four times. That's the smallest pack, bought four times, instead of one bigger pack once. India buys in sachets. Shampoo, ketchup, data packs, and now Elaichi. So the ₹19 pack stays first in the Bazaar.\n\nKadak is free to play, and ads only play when you ask for one. Nobody paid to get past a wall. They paid because they wanted more tapri.\n\nWhat I checked first:\n1. Did the Elaichi arrive? Yes.\n2. Did restore purchases work? Yes.\n3. Did I celebrate before checking 1 and 2? Also yes. 😂\n\nTo whoever you are: thank you. Your tapri is in safe hands.",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "FILL IN before posting: what the first purchase was, price and store (products in Kadak store/iap/products.yaml: Mutthi Elaichi ₹19, Gullak ₹39, Starter Kit ₹39, Dabba ₹79...). Keep the buyer anonymous. Image done (generic receipt, no product named).",
-      "warn": true,
+      "note": "First sales were on 17 Nov 2026 (Play Console, India): 4 Mutthi Elaichi, Starter Kit, Double Shift offer, Mela token offer, $1.84 proceeds.",
+      "warn": false,
       "posted": "",
       "carousel": false,
       "images": [
         [
-          "img/e190b2b514842d81.webp",
-          "img/e190b2b514842d81-t.webp",
+          "img/7ca400be3a770e80.webp",
+          "img/7ca400be3a770e80-t.webp",
           "kadak-LI-37.jpg"
         ]
       ],
       "alt": {
-        "summary": "A paper receipt from Kadak Tapri, order number 1, with a brass kettle at the top. Customer: a stranger. Ads they had to watch: 0. Elaichi arrived: yes. Restore works: yes. Thank you. A red stamp reads पहली बोहनी, first sale.",
+        "summary": "A paper receipt from Kadak Tapri for 17 November, Google Play, India: Mutthi Elaichi four times ₹76, Starter Kit ₹39, Double Shift offer ₹29, Mela token offer ₹29. ₹173 at the counter, $1.84 reached me. A red stamp reads पहली बोहनी, first sale.",
         "slides": []
       }
     },
@@ -10305,5 +10305,5 @@
       }
     }
   ],
-  "built": "29 Nov 2026, 23:36 IST"
+  "built": "29 Nov 2026, 23:48 IST"
 }
