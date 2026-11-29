@@ -364,6 +364,10 @@
                 ['revenue', Q.revenue(app, f), TTL.main, renderRevenue],
                 ['rcSeen', Q.revenueSeen(app, f), TTL.slow, function () { renderKpis(); renderRevenue(); renderCharts(); }]
             ]);
+            if (app.progress) {
+                jobs.push(['progress', Q.progress(app, f), TTL.main, renderProgress]);
+                jobs.push(['progressTop', Q.progressTop(app, f, 25), TTL.main, renderProgress]);
+            }
             var act = Q.activation(app, f);
             if (act) jobs.push(['activation', act, TTL.main, renderActivation]);
         }
@@ -554,6 +558,67 @@
     function storeName(st) {
         var m = { APP_STORE: 'App Store', PLAY_STORE: 'Google Play', STRIPE: 'Stripe', AMAZON: 'Amazon', PROMOTIONAL: 'Promo', MAC_APP_STORE: 'Mac App Store' };
         return m[st] || clean(st) || '–';
+    }
+
+    function renderProgress() {
+        var app = curApp();
+        showSection('an-progress', !!(app && app.progress));
+        var rows = data.progress;
+        if (!app || !app.progress || !rows) return;
+        var by = {}, max = 0, total = 0, active = 0;
+        rows.forEach(function (r) {
+            var lvl = num(r.reached);
+            if (lvl < 1) return;
+            by[lvl] = r; max = Math.max(max, lvl); total += num(r.players); active += num(r.active_7d);
+        });
+        // "Reached outlet N" = players whose highest outlet is N or more.
+        var atLeast = [], run = 0, runActive = 0;
+        for (var lvl = max; lvl >= 1; lvl--) {
+            run += num(by[lvl] && by[lvl].players);
+            runActive += num(by[lvl] && by[lvl].active_7d);
+            atLeast[lvl] = [run, runActive];
+        }
+        var median = 0, seen = 0;
+        for (var m = 1; m <= max; m++) { seen += num(by[m] && by[m].players); if (seen >= total / 2) { median = m; break; } }
+        var top = data.progressTop && data.progressTop[0];
+        var past1 = atLeast[2] ? atLeast[2][0] : 0;
+        $('an-progress-tiles').innerHTML =
+            tile('Players with progress', fmt(total), '<span>' + fmt(active) + ' still playing</span>') +
+            tile('Opened a 2nd outlet', fmtPct(pct(past1, total)), '<span>' + fmt(past1) + ' players</span>') +
+            tile('Median outlet', total ? fmt(median) : '–', '<span>half the players are at or below it</span>') +
+            tile('Highest outlet', max ? fmt(max) : '–', top ? '<span>' + esc(shortId(top.id)) + '</span>' : '');
+        var html = '';
+        for (var k = 1; k <= max; k++) {
+            // Outlets where nobody stopped share one row with the next outlet someone did stop at.
+            var end = k;
+            while (end < max && !(by[end] && num(by[end].players))) end++;
+            var here = by[end] ? num(by[end].players) : 0;
+            var hereActive = by[end] ? num(by[end].active_7d) : 0;
+            var label = end > k ? 'Outlets ' + k + '–' + end : 'Outlet ' + k;
+            html += barRow(label, fmt(atLeast[k][0]), pct(atLeast[k][0], total),
+                fmtPct(pct(atLeast[k][0], total)) + ' · ' + fmt(here) + ' stopped at ' + end +
+                (hereActive ? ' (' + fmt(hereActive) + ' still playing)' : ''));
+            k = end;
+        }
+        $('an-progress-funnel').innerHTML = html || '<p class="an-empty">No outlet data yet.</p>';
+        var list = data.progressTop;
+        if (!list) return;
+        var internalIds = internal.ids();
+        $('an-progress-table').querySelector('tbody').innerHTML = list.length ? list.map(function (r, i) {
+            var dev = [clean(r.os), clean(r.version) && 'v' + r.version, clean(r.country)].filter(Boolean).join(' · ');
+            var url = HOST + '/project/' + app.project + '/person/' + encodeURIComponent(r.id);
+            return '<tr><td class="num">' + (i + 1) + '</td><td><a class="an-pid" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" title="' +
+                esc(r.id) + '">' + esc(shortId(r.id)) + '</a> <button type="button" class="an-link-btn" data-internal="' + esc(r.id) + '"' +
+                (internalIds.indexOf(r.id) >= 0 ? ' disabled' : '') + ' title="Mark as internal and leave out of every number">Internal</button></td>' +
+                '<td class="num"><strong>' + fmt(r.reached) + '</strong></td><td>' + (clean(r.last_step_at) && String(r.last_step_at).slice(0, 4) > '2000' ? dayLabel(r.last_step_at, true) : '–') +
+                '</td><td class="num">' + fmt(r.days) + '</td><td class="num">' + fmt(r.sessions) + '</td><td>' + esc(dev || '–') +
+                '</td><td>' + ago(r.last_seen) + '</td></tr>';
+        }).join('') : '<tr><td colspan="8" class="an-empty">No players yet.</td></tr>';
+    }
+
+    function shortId(id) {
+        id = String(id || '');
+        return id.length > 13 ? id.slice(0, 8) + '…' + id.slice(-4) : id;
     }
 
     function renderActivation() {
@@ -911,7 +976,7 @@
     }
 
     function clearAppView() {
-        ['an-live-tiles', 'an-kpi-tiles', 'an-charts', 'an-money-funnel', 'an-money-tiles', 'an-activation-funnel',
+        ['an-live-tiles', 'an-kpi-tiles', 'an-progress-tiles', 'an-progress-funnel', 'an-charts', 'an-money-funnel', 'an-money-tiles', 'an-activation-funnel',
             'an-retention-tiles', 'an-health-tiles', 'an-ads-funnel', 'an-ads-tiles', 'an-aud-os', 'an-aud-version', 'an-aud-country'
         ].forEach(function (id) { $(id).innerHTML = '<p class="an-loading">Loading…</p>'; });
         $('an-feed').innerHTML = '';
@@ -1032,6 +1097,11 @@
         });
         $('an-find-app').innerHTML = APPS.map(function (a) { return '<option value="' + a.id + '">' + esc(a.name) + '</option>'; }).join('');
         $('an-find-btn').addEventListener('click', findDevices);
+        $('an-progress-table').addEventListener('click', function (e) {
+            var b = e.target.closest('button[data-internal]');
+            if (!b || b.disabled) return;
+            if (internal.add(b.dataset.internal, curApp().name + ' player marked from Outlets reached')) changed();
+        });
         $('an-find-results').addEventListener('click', function (e) {
             var b = e.target.closest('button[data-mark]');
             if (!b) return;

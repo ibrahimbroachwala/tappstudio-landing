@@ -21,7 +21,7 @@
         href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="../index.css?v=20261124c">
-    <link rel="stylesheet" href="analytics.css?v=20261129c">
+    <link rel="stylesheet" href="analytics.css?v=20261129e">
 </head>
 
 <body class="an-page">
@@ -233,6 +233,40 @@
                         <p class="an-muted">Of the people first seen in this period, how many did each step.</p>
                     </div>
                     <div class="an-card"><div class="an-funnel" id="an-activation-funnel"></div></div>
+                </section>
+
+                <section class="wrap an-section" id="an-progress" hidden>
+                    <div class="an-section-head">
+                        <h2>Outlets reached</h2>
+                        <p class="an-muted">Every player's highest outlet ever, all time (not just this period). It's the highest
+                            outlet number on any of their events, so switching back to an older outlet doesn't lower it. Outlet 1
+                            is the starting stall. "Still playing" means seen in the last 7 days.</p>
+                    </div>
+                    <div class="an-tiles" id="an-progress-tiles"></div>
+                    <div class="an-progress-grid">
+                        <div class="an-card">
+                            <h3 class="an-card-title">Players who reached each outlet</h3>
+                            <div class="an-funnel" id="an-progress-funnel"></div>
+                        </div>
+                        <div class="an-card an-table-wrap">
+                            <h3 class="an-card-title">Furthest players</h3>
+                            <table class="an-table" id="an-progress-table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col" class="num">#</th>
+                                        <th scope="col">Player</th>
+                                        <th scope="col" class="num">Outlet</th>
+                                        <th scope="col">Last outlet opened</th>
+                                        <th scope="col" class="num">Days played</th>
+                                        <th scope="col" class="num">Sessions</th>
+                                        <th scope="col">Device</th>
+                                        <th scope="col">Last seen</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
                 </section>
 
                 <section class="wrap an-section" id="an-retention">
@@ -447,10 +481,10 @@
     </footer>
 
     <script src="../index.js?v=20261124b"></script>
-    <script src="apps.js?v=20261129c"></script>
-    <script src="queries.js?v=20261129c"></script>
-    <script src="prompt.js?v=20261129c"></script>
-    <script src="app.js?v=20261129c"></script>
+    <script src="apps.js?v=20261129e"></script>
+    <script src="queries.js?v=20261129e"></script>
+    <script src="prompt.js?v=20261129e"></script>
+    <script src="app.js?v=20261129e"></script>
 </body>
 
 </html>

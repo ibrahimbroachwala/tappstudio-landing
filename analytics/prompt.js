@@ -228,6 +228,21 @@
                 }));
         }
 
+        // Game progress (Kadak outlets), all time.
+        if (app.progress && data.progress && data.progress.length) {
+            var prog = data.progress.filter(function (r) { return n(r.reached) >= 1; });
+            var tot = prog.reduce(function (acc, r) { return acc + n(r.players); }, 0);
+            text += '\n## Outlets reached (all time, each player\'s highest outlet; outlet 1 is the start)\n\n' +
+                table(['Highest outlet', 'Players who stopped there', '% of players', 'Of them seen in last 7 days'], prog.map(function (r) {
+                    return [String(r.reached), f(r.players), p(r.players, tot), f(r.active_7d)];
+                }));
+            if (data.progressTop && data.progressTop.length) {
+                text += '\nFurthest players: ' + data.progressTop.slice(0, 10).map(function (r) {
+                    return 'outlet ' + r.reached + ' after ' + r.days + ' days played (' + r.sessions + ' sessions)';
+                }).join('; ') + '.\n';
+            }
+        }
+
         var evHead = compare ? ['Event', 'Count', 'People', '% of active', 'Count before', 'Change'] : ['Event', 'Count', 'People', '% of active'];
         if (data.top) {
             if ((app.events.core || []).length) text += '\n## Core features\n\n' + table(evHead, eventRows(app.events.core, m, users, compare));

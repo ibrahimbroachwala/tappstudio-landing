@@ -19,6 +19,16 @@
             crashTracking: true,
             color: '#F4A300',
             about: 'Idle tycoon game: run a chai stall in an Indian city, unlock stalls, hire ustaads, chain outlets.',
+            // Game progress: these events carry `outlet` = outlets opened so far (0 on the first outlet),
+            // so the outlet a player is running is outlet + 1. Players can switch back to older outlets, so a later event can
+            // carry a lower number: always take each player's max. Drives the "Outlets reached" section.
+            progress: {
+                prop: 'outlet',
+                offset: 1,
+                events: ['session_start', 'stall_unlocked', 'outlet_opened', 'nuskha_bought', 'ustaad_hired', 'stuck_20min',
+                    'review_prompted', 'feature_unlocked'],
+                stepEvent: 'outlet_opened'
+            },
             events: {
                 install: [],
                 open: ['session_start'],

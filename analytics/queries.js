@@ -80,6 +80,33 @@
             ' AND timestamp >= now() - INTERVAL 180 DAY' + internalFilter(f || {});
     }
 
+    // Game progress (Kadak outlets): each player's highest level ever, all time, not the selected period.
+    function progressBase(app, f, extra) {
+        var p = app.progress;
+        return 'SELECT person_id, distinct_id, timestamp, event, toIntOrNull(toString(properties.' + p.prop + ')) + ' +
+            (p.offset || 0) + ' AS lvl' + (extra || '') + '\nFROM events\nWHERE event IN ' + list(p.events) +
+            ' AND timestamp >= now() - INTERVAL 365 DAY' + osFilter(f);
+    }
+
+    // Players by the highest level they reached, with how many of them played in the last 7 days.
+    function progress(app, f) {
+        if (!app.progress) return null;
+        return 'SELECT reached, count() AS players, countIf(last_seen >= now() - INTERVAL 7 DAY) AS active_7d\nFROM (\n' +
+            'SELECT person_id, max(lvl) AS reached, max(timestamp) AS last_seen FROM (' + progressBase(app, f) + ')\n' +
+            'GROUP BY person_id)\nWHERE reached IS NOT NULL\nGROUP BY reached\nORDER BY reached';
+    }
+
+    // The players furthest along.
+    function progressTop(app, f, limit) {
+        if (!app.progress) return null;
+        return 'SELECT person_id, argMax(distinct_id, timestamp) AS id, max(lvl) AS reached,\n' +
+            '  maxIf(timestamp, event = ' + q(app.progress.stepEvent) + ') AS last_step_at, min(timestamp) AS first_seen,\n' +
+            '  max(timestamp) AS last_seen, uniq(toDate(timestamp)) AS days, countIf(event = \'session_start\') AS sessions,\n' +
+            '  argMax(os, timestamp) AS os, argMax(ver, timestamp) AS version, argMax(cc, timestamp) AS country\nFROM (' +
+            progressBase(app, f, ', properties.$os AS os, properties.$app_version AS ver, properties.$geoip_country_code AS cc') +
+            ')\nGROUP BY person_id\nHAVING reached IS NOT NULL\nORDER BY reached DESC, last_seen DESC\nLIMIT ' + (limit || 25);
+    }
+
     function has(events) {
         return Array.isArray(events) && events.length > 0;
     }
@@ -243,6 +270,8 @@
         windows: windows,
         summary: summary,
         revenue: revenue,
+        progress: progress,
+        progressTop: progressTop,
         revenueSeen: revenueSeen,
         series: series,
         topEvents: topEvents,
