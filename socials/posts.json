@@ -10206,17 +10206,23 @@
       "id": "LI-35",
       "date": "2026-11-30",
       "time": "6-8 pm IST",
-      "status": "planned",
+      "status": "ready",
       "title": "Kadak now speaks Hindi",
       "text": "Kadak now speaks Hindi. हिन्दी में भी कड़क। ☕\n\nMost of my players are in India, so this one was overdue. Set your phone to Hindi and the game follows, or pick it in Settings: System, English, हिन्दी.\n\nThe rules I wrote before translating a single line:\n🗣️ Tea-stall Hindi, not textbook Hindi. Stall, level, boost and upgrade stay as people say them: स्टॉल, लेवल, बूस्ट, अपग्रेड\n🙏 The game calls you आप. Some Ustaads call you तुम. Bablu calls you सेठ, always\n🔢 Digits stay Western: 3.40 लाख, 12.5 करोड़\n🏷️ Names are spelled, never translated. Bun Maska Counter is बन मस्का काउंटर, not a Hindi paraphrase of bread and butter\n🔠 No capital letters and no letter spacing. Devanagari has no case, and spacing breaks the joins\n📏 Never cut the English to make the Hindi fit. Fix the layout instead\n\nMy favourite line in the glossary: Pour Frenzy is चाय धमाका. 💥\n\nThe store listing, screenshots and in-app products are in Hindi too. A test fails the build if any string is missing its Hindi.",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "IMAGE PENDING: split card. Left half the Tapri screen in English, right half the same screen in Hindi (signboard, income, a stall card, the Pour Frenzy chip as चाय धमाका). Under it four small rule pills: आप, सेठ, 3.40 लाख, बन मस्का काउंटर. Shipped in Kadak override 111 (28 Nov 2026); source docs/l10n/HINDI.md. Check the Hindi build is live in both stores before posting.",
-      "warn": true,
+      "note": "Shipped in Kadak override 111 (28 Nov 2026); source docs/l10n/HINDI.md. Check the Hindi build is live in both stores before posting.",
+      "warn": false,
       "posted": "",
       "carousel": false,
-      "images": [],
+      "images": [
+        [
+          "img/65b3b460a1d154c0.webp",
+          "img/65b3b460a1d154c0-t.webp",
+          "kadak-LI-35.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "The Kadak Tapri screen side by side in English and Hindi, with four notes: the game calls you आप, Bablu calls you सेठ, digits stay Western as in 3.40 लाख, and names are spelled not translated, as in बन मस्का काउंटर.",
+        "summary": "Two Kadak stall cards shown in English and again in Hindi: Pakora Bhatti as पकौड़ा भट्टी and Samosa Kadhai as समोसा कड़ाही, with the same numbers. Three notes: you are आप, Bablu calls you सेठ, digits stay as in 3.40 लाख.",
         "slides": []
       }
     },
@@ -10226,17 +10232,23 @@
       "id": "LI-36",
       "date": "2026-12-01",
       "time": "6-8 pm IST",
-      "status": "planned",
+      "status": "ready",
       "title": "The pop-up tapri got its own street",
       "text": "The pop-up tapri in Kadak used to be a bottom sheet. Now it's a second tapri with its own street. 🎡\n\nA pop-up is a limited event that runs next to your main game. At the Mela you get a giant wheel that turns once every 40 seconds, tents behind it and bulbs that light up at dusk. At the Cricket Stadium you get the gate, the stands, three floodlights and the team bus in the car park.\n\nThe bigger change is how you win it. The pop-up is pure skill now:\n🫖 One kettle tap pays exactly 1 token. Never multiplied\n✋ Taps past 10 a second are ignored\n🚶 Customers walk up only while the screen is open\n🚫 No boosters, no Pour Frenzy, no lucky customers, no paid multipliers. A test checks every one\n\nSo the person at the top of the table is the one who played, not the one who paid. 🏆\n\nOne small bit I like: tap fast 25 times and the kettle blazes for 8 seconds. It pays nothing extra. It just looks great. 🔥\n\nWhen you're done, the \"Back to Main Tapri\" button shows a tiny copy of your own tapri, roof and all.",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "IMAGE PENDING: the pop-up tapri at the Mela, painted art (giant wheel behind, narrow tapri with its event roof, two trays on the counter, three ground stalls), with three pills: 1 tap = 1 token, max 10 taps a second, no boosters here. Art in Kadak design/art (pop-up tapri P1, Mela and stadium backdrops). Shipped as override 108 (24 to 25 Nov 2026).",
-      "warn": true,
+      "note": "Shipped as override 108 (24 to 25 Nov 2026).",
+      "warn": false,
       "posted": "",
       "carousel": false,
-      "images": [],
+      "images": [
+        [
+          "img/7caae20e0e4c966d.webp",
+          "img/7caae20e0e4c966d-t.webp",
+          "kadak-LI-36.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "The Kadak pop-up tapri at the Mela, with a giant wheel behind a small tapri and its stalls. Three notes: one tap pays one token, taps past 10 a second don't count, and no boosters work here.",
+        "summary": "The Kadak pop-up tapri at the Mela: a striped roof over the counter, a brass kettle, a giant wheel and tents behind. Three notes: one tap pays one token, at most 10 taps a second, no boosters or paid multipliers.",
         "slides": []
       }
     },
@@ -10250,13 +10262,19 @@
       "title": "Someone paid for my game",
       "text": "Someone I have never met paid real money for my game. 🥹\n\n[What they bought, e.g. a Mutthi Elaichi pack for ₹19, and on which store.]\n\nKadak is free to play. You can finish it without paying. Ads only play when you ask for one. So a purchase isn't someone getting past a wall. It's someone who liked the tapri enough to want more of it.\n\nWhat I checked first, in this order:\n1. Did the Elaichi actually arrive? Yes.\n2. Did restore purchases work? Yes.\n3. Did I celebrate before checking 1 and 2? Also yes. 😂\n\nIt doesn't pay for the chai I drank while building it. Not yet. But a stranger choosing to pay is the first proof the game is worth something to someone other than me.\n\nTo whoever you are: thank you. Your tapri is in safe hands. ☕",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "FILL IN before posting: what the first purchase was, price and store (products in Kadak store/iap/products.yaml: Mutthi Elaichi ₹19, Gullak ₹39, Starter Kit ₹39, Dabba ₹79...). Keep the buyer anonymous. IMAGE PENDING: a store-style receipt card in Kadak colours (no real order id or user details): the product icon, its name and price, a stamp reading PEHLI BOHNI (first sale), and the kettle with steam.",
+      "note": "FILL IN before posting: what the first purchase was, price and store (products in Kadak store/iap/products.yaml: Mutthi Elaichi ₹19, Gullak ₹39, Starter Kit ₹39, Dabba ₹79...). Keep the buyer anonymous. Image done (generic receipt, no product named).",
       "warn": true,
       "posted": "",
       "carousel": false,
-      "images": [],
+      "images": [
+        [
+          "img/e190b2b514842d81.webp",
+          "img/e190b2b514842d81-t.webp",
+          "kadak-LI-37.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "A receipt-style card for Kadak's first sale with the product icon, its price, and a stamp reading Pehli Bohni, first sale.",
+        "summary": "A paper receipt from Kadak Tapri, order number 1, with a brass kettle at the top. Customer: a stranger. Ads they had to watch: 0. Elaichi arrived: yes. Restore works: yes. Thank you. A red stamp reads पहली बोहनी, first sale.",
         "slides": []
       }
     },
@@ -10266,60 +10284,26 @@
       "id": "LI-38",
       "date": "2026-12-03",
       "time": "6-8 pm IST",
-      "status": "planned",
+      "status": "ready",
       "title": "A mandi where Elaichi buys Kesar",
       "text": "Kadak has two premium currencies. Elaichi you can buy. Kesar you can only earn, by opening outlets and winning stars. 🌼\n\nPlayers kept running out of Kesar and sitting on Elaichi. So now there's a Kesar Mandi. You trade Elaichi for Kesar, but with limits:\n📦 Up to 5 Kesar a week\n📈 The price climbs: 40, 50, 60, 70, then 80 Elaichi\n🗓️ Resets every Monday at 4 am IST\n🏙️ Opens from your 2nd outlet\n\nAnd bought Kesar is marked:\n🏆 It doesn't count on the Kesar leaderboard\n✖️ Saffron Network doesn't double it\n🧾 The Kesar sheet says \"Bought with 60 Elaichi\" next to \"Star earned · Jaipur\"\n\nWhy the cap: Kesar is the proof that you built something. If you could buy unlimited Kesar, a leaderboard of Kesar would just be a leaderboard of wallets.\n\nLike every real mandi, the price goes up the moment you look interested. 😂",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "IMAGE PENDING: the Kesar Mandi sheet as a card: five Kesar slots priced 40, 50, 60, 70, 80 Elaichi (two bought), a 'Resets Monday 4 am' tag, and below it the Kesar ledger with 'Star earned · Jaipur' and 'Bought with 50 Elaichi' rows. Override 106 (20 Nov 2026).",
-      "warn": true,
+      "note": "Override 106 (20 Nov 2026).",
+      "warn": false,
       "posted": "",
       "carousel": false,
-      "images": [],
+      "images": [
+        [
+          "img/8b0e1f58b95c7e25.webp",
+          "img/8b0e1f58b95c7e25-t.webp",
+          "kadak-LI-38.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "The Kesar Mandi in Kadak: five Kesar for 40, 50, 60, 70 and 80 Elaichi, resetting every Monday, and a ledger that marks Kesar bought with Elaichi apart from Kesar earned.",
-        "slides": []
-      }
-    },
-    {
-      "brand": "kadak",
-      "platform": "LI",
-      "id": "LI-39",
-      "date": "2026-12-04",
-      "time": "6-8 pm IST",
-      "status": "planned",
-      "title": "Why my boosters are purple",
-      "text": "Every colour in Kadak already had a job. So when boosters needed one, I had to add a new colour. 💜\n\nThe palette, and what each colour means:\n🟡 Marigold: tap here\n🔴 Chilli: alerts\n🟢 Elaichi: success\n🟠 Kesar: the Kesar currency\n🔵 Teal: buttons\n🚂 Coach Blue: the railway\n\nBoosters got Jamun, a purple used for nothing else. A lightning bolt in Jamun now sits next to any income that's boosted: the signboard, the wallet bar, the income sheets, the city cards.\n\nWhy bother? Your income jumps during an ad boost, and then it drops. Without the bolt, the drop looks like a bug. With it, you know that number was borrowed. Stars and outlet goals never count boosts, so the sheet also shows \"Without boosters\" next to the boosted number.\n\nThe first version was a kulhad with the bolt as steam. It looked like spilled chai. Back to the plain bolt. ⚡",
-      "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "IMAGE PENDING: the Kadak palette as six swatches with one-word jobs (Marigold tap, Chilli alert, Elaichi success, Kesar currency, Teal button, Coach Blue railway) plus a seventh, Jamun, highlighted for boosters, and a wallet-bar income pill with the purple bolt next to the rate. Override 107 (22 Nov 2026).",
-      "warn": true,
-      "posted": "",
-      "carousel": false,
-      "images": [],
-      "alt": {
-        "summary": "Seven colour swatches from Kadak, each with one job, with Jamun purple added for boosters, and an income pill showing a purple lightning bolt next to a boosted rate.",
-        "slides": []
-      }
-    },
-    {
-      "brand": "kadak",
-      "platform": "LI",
-      "id": "LI-40",
-      "date": "2026-12-05",
-      "time": "6-8 pm IST",
-      "status": "planned",
-      "title": "54 players stopped at level 4",
-      "text": "54 of 187 new Kadak players opened their first stall and never got it to level 5. 📉\n\nLevel 5 is step 3 of the tutorial. So I looked at what those 54 did instead. 34 of them had tapped the signboard and opened the income sheet in the middle of the tutorial. Of the 133 who carried on, only 18 had.\n\nThe income sheet is useful later. On day one it's a wall of numbers that pulls you away from the one thing to do next.\n\nTwo changes:\n1. Until the tutorial ends, the signboard shows your income but doesn't open the sheet.\n2. Bablu's \"There! It's pouring on its own\" and \"Halfway there, Seth!\" now step aside after 2 seconds for \"Level it up to 5\". A tap still skips them sooner.\n\nThe lesson for me: a new player doesn't need more information. They need the next tap. 👆\n\nNext version will tell me if it worked. If it didn't, I'll be back here with a smaller number and a longer face. 😅",
-      "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "IMAGE PENDING: a simple funnel card: 187 opened the kettle stall, 133 reached level 5, 54 stopped. Beside it two bars: opened the income sheet mid-tutorial, 34 of 54 vs 18 of 133. Under it the two fixes as pills. Data: PostHog, release builds, 1 to 24 Nov 2026 (override 109). This is a process post with numbers; keep it if the analytics ones land, swap it out if not.",
-      "warn": true,
-      "posted": "",
-      "carousel": false,
-      "images": [],
-      "alt": {
-        "summary": "A funnel from Kadak's tutorial: 187 players opened the first stall, 133 reached level 5 and 54 stopped. Of those who stopped, 34 had opened the income sheet mid-tutorial, against 18 of those who carried on.",
+        "summary": "The Kesar Mandi in Kadak: five Kesar priced 40, 50, 60, 70 and 80 Elaichi, two already bought, resetting Monday at 4 am. Below, a ledger where Kesar from a star in Jaipur and an outlet in Kolkata count on the leaderboard and Kesar bought with 50 Elaichi does not.",
         "slides": []
       }
     }
   ],
-  "built": "29 Nov 2026, 22:30 IST"
+  "built": "29 Nov 2026, 23:36 IST"
 }
