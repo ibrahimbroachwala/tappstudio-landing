@@ -10303,7 +10303,33 @@
         "summary": "The Kesar Mandi in Kadak: five Kesar priced 40, 50, 60, 70 and 80 Elaichi, two already bought, resetting Monday at 4 am. Below, a ledger where Kesar from a star in Jaipur and an outlet in Kolkata count on the leaderboard and Kesar bought with 50 Elaichi does not.",
         "slides": []
       }
+    },
+    {
+      "brand": "kadak",
+      "platform": "X",
+      "id": "X-12",
+      "date": "2026-11-30",
+      "time": "4:00 pm IST",
+      "status": "ready",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "Kadak now speaks Hindi",
+      "text": "Kadak now speaks Hindi. हिन्दी में भी कड़क। ☕\n\nTea-stall Hindi, not textbook:\n• You are आप. Bablu calls you सेठ\n• स्टॉल, लेवल and बूस्ट stay as people say them\n• Digits stay Western: 3.40 लाख\n• Pour Frenzy is चाय धमाका 💥\n\nSet your phone to Hindi, or pick it in Settings.",
+      "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
+      "note": "X version of LI-35. Check the Hindi build is live in both stores before posting.",
+      "images": [
+        [
+          "img/65b3b460a1d154c0.webp",
+          "img/65b3b460a1d154c0-t.webp",
+          "kadak-X-12.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "Two Kadak stall cards shown in English and again in Hindi: Pakora Bhatti as पकौड़ा भट्टी and Samosa Kadhai as समोसा कड़ाही, with the same numbers. Three notes: you are आप, Bablu calls you सेठ, digits stay as in 3.40 लाख.",
+        "slides": []
+      }
     }
   ],
-  "built": "29 Nov 2026, 23:48 IST"
+  "built": "30 Nov 2026, 10:41 IST"
 }
