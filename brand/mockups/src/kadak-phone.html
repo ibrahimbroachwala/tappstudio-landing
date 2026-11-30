@@ -1,0 +1,15 @@
+<style>
+ .sky { position:absolute; left:0; top:0; width:440px; height:640px; background:linear-gradient(180deg,#0B2328,#12343B 60%); overflow:hidden }
+ .sky .shot { position:absolute; left:0; top:-247px; width:440px }
+ .sky .top { position:absolute; left:0; top:0; width:440px; height:120px; background:linear-gradient(180deg,#0E2B31 70%,rgba(14,43,49,0)); }
+ .wave { position:absolute; left:0; top:608px; width:440px; height:60px; z-index:5 } .low { position:absolute; left:0; right:0; top:660px; bottom:0; background:#FFF8EC; z-index:5 }
+ .h { top: 652px; color:#231A14 } .h em { color:#E08A00 } .sub { color:#6E5843 }
+</style>
+<body style="--st:#FFF8EC;background:#FFF8EC">
+ <div class="sky"><img class="shot" src="{{P}}/Kadak/store/screenshots/png/01-hero.png"><div class="top"></div></div>
+ {{STATUS}}{{HOLE}}
+ <div class="kbrand"><img src="{{P}}/Kadak/assets/icon/app_icon_512.png">Kadak Chai</div>
+ <svg class="wave" viewBox="0 0 440 60"><path d="M0 30C70 -6 130 2 210 26S370 54 440 14V60H0Z" fill="#FFF8EC"/></svg><div class="low"></div>
+ <div class="cap h"><h1>Slow down. Brew<br>something <em>kadak.</em></h1><p class="sub">A cosy chai tapri that<br>grows with every cup.</p></div>
+ <div class="mk-cta" style="--cta:#F4A300;--ctafg:#231A14;font:800 21px 'Baloo 2';box-shadow:0 5px 0 #B87400;z-index:9">Pour your first cup<span class="arw" style="background:#231A14;color:#F4A300">{{ARROW}}</span></div>
+</body>

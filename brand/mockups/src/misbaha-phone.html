@@ -1,0 +1,17 @@
+<style>
+ body { background: radial-gradient(70% 40% at 50% 38%, rgba(212,175,55,.34), transparent 72%), radial-gradient(90% 40% at 10% 0%, rgba(255,244,220,.10), transparent 70%), linear-gradient(180deg,#38373A 0%,#232324 50%,#101011 100%) !important; }
+ .brand { position:absolute; z-index:60; top:66px; left:0; right:0; display:flex; gap:9px; align-items:center; justify-content:center; font:600 25px var(--display); color:#F7F3EA }
+ .brand i { width:30px; height:30px; background:#D4AF37; -webkit-mask: url({{P}}/My%20Tasbih%20Counter/assets/images/svg/tasbih_icon.svg) center/contain no-repeat }
+ .stage { position:absolute; z-index:10; left:66px; top:352px; width:308px; transform:scale(1.5); transform-origin:50% 0 } .stage .arc { height:64px }
+ .stage .arc img:not([src*="tassels"]) { filter: drop-shadow(0 5px 6px rgba(0,0,0,.5)) brightness(1.04) }
+ .readout { position:absolute; z-index:12; left:0; right:0; top:478px; text-align:center } .readout .count { font-size:88px; line-height:1; color:#fff; letter-spacing:-2px }
+ .caption { top:622px; left:34px } .caption h1 { font-size:46px; height:98px; margin-top:0 } .caption h1 em { color:#EBCF84 } .caption .sub { font-size:17.5px; margin-top:8px; color:rgba(247,243,234,.78) }
+</style>
+<body class="slide bg-tone tone-night" data-slide="mk" style="--st:#fff">
+ {{STATUS}}{{HOLE}}<div class="grain"></div>
+ <div class="brand"><i></i>Misbaha</div>
+ <div class="stage"><div class="arc" data-count="33" data-target="33" data-bead="9" data-tassel="11"></div></div>
+ <div class="readout"><div class="count">33</div></div>
+ <header class="caption"><h1>A beautiful way<br><em>to count tasbih</em></h1><p class="sub">Realistic beads and tassel move with every tap.</p></header>
+ <div class="mk-cta" style="--cta:linear-gradient(180deg,#EBD07A,#CFA52F);--ctafg:#17130A;font-family:var(--sans);font-weight:700">Start counting<span class="arw" style="background:#17130A;color:#EBD07A">{{ARROW}}</span></div>
+</body>

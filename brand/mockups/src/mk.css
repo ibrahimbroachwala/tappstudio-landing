@@ -1,0 +1,18 @@
+/* Shared layer for the hand + laptop mockup screens. Each app's own CSS loads first. */
+html, body { width: 440px !important; height: var(--H) !important; overflow: hidden; }
+body { position: relative; }
+.mk-status { position: absolute; z-index: 90; top: 22px; left: 46px; right: 40px; height: 22px; display: flex; justify-content: space-between; align-items: center;
+  font: 600 18px/22px -apple-system, 'SF Pro Text', Inter, sans-serif; letter-spacing: -.2px; color: var(--st, #1a1a1a); }
+.mk-status svg { height: 13px; display: block; fill: currentColor; }
+.mk-status span { display: flex; gap: 6px; align-items: center; }
+.mk-hole { position: absolute; z-index: 95; left: 206px; top: 19px; width: 28px; height: 28px; border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, #1b2230 0 16%, #07080b 34%, #000 60%); }
+.mk-hole::after { content: ''; position: absolute; left: 9px; top: 8px; width: 4px; height: 4px; border-radius: 50%; background: rgba(150,180,230,.55); }
+.mk-cta { position: absolute; z-index: 60; left: 28px; right: 28px; bottom: 44px; height: 66px; border-radius: 40px; display: flex; align-items: center; justify-content: center; gap: 12px;
+  font-size: 19px; font-weight: 600; background: var(--cta, #1a1a1a); color: var(--ctafg, #fff); }
+.mk-cta .arw { position: absolute; right: 8px; top: 8px; width: 50px; height: 50px; border-radius: 50%; background: var(--ctafg, #fff); color: var(--cta, #1a1a1a); display: grid; place-items: center; }
+.mk-cta .arw svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.mk-dots { position: absolute; z-index: 60; left: 0; right: 0; bottom: 132px; display: flex; gap: 10px; justify-content: center; }
+.mk-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--st, #1a1a1a); opacity: .22; }
+.mk-dots i.on { opacity: 1; width: 26px; border-radius: 6px; }
+.abs { position: absolute; }

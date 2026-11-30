@@ -1,0 +1,18 @@
+<style> .cap { top:72px } .cap h1 { color:#231A14 } 
+ .row { display:flex; align-items:center; gap:14px; background:#fff; border:2.5px solid #231A14; border-radius:20px; padding:12px 14px; box-shadow:4px 5px 0 #231A14; }
+ .row .ic { width:64px; height:64px; border-radius:15px; background:#F9DDD0; display:grid; place-items:center; flex:none } .row .ic img { width:54px }
+ .row b { font:800 20px/1.1 'Baloo 2'; color:#231A14; display:block } .row small { font:500 14.5px Mukta; color:#6E5843; display:flex; align-items:center; gap:4px; margin-top:3px } .row small img { width:16px }
+ .buy { margin-left:auto; background:#F4A300; border:2px solid #231A14; border-radius:13px; font:800 15px/1.15 'Baloo 2'; padding:6px 12px;white-space:nowrap; text-align:center; color:#231A14; box-shadow:0 3px 0 #B87400 } .buy span { display:flex; gap:4px; align-items:center } .buy img { width:15px }
+</style>
+<body style="--st:#231A14;background:linear-gradient(180deg,#FFF1D6,#FFE1AD)">
+ {{STATUS}}
+ <svg class="abs" style="left:0;top:0;display:none"></svg>
+ <div class="cap"><h1>Samosa, vada pav,<br><em style="color:#C9552B">bun maska…</em></h1><p class="sub" style="color:#6E5843">Level up eight street stalls, from cutting chai to kulfi.</p></div>
+ <div class="abs" style="left:26px;right:26px;top:286px;display:grid;gap:16px">
+  <div class="row" style="transform:rotate(-1.2deg)"><div class="ic"><img src="{{A}}/stall-cutting_chai_kettle-48.svg"></div><div><b>Cutting Chai</b><small><img src="{{A}}/currency-rupee.svg">434/s · Level 70</small></div><div class="buy">Buy ×1<span><img src="{{A}}/currency-rupee.svg">14,698</span></div></div>
+  <div class="row" style="transform:rotate(.8deg)"><div class="ic"><img src="{{A}}/stall-vada_pav_stall-48.svg"></div><div><b>Vada Pav</b><small><img src="{{A}}/currency-rupee.svg">939/s · Level 58</small></div><div class="buy">Buy ×1<span><img src="{{A}}/currency-rupee.svg">11,481</span></div></div>
+  <div class="row" style="transform:rotate(-.6deg)"><div class="ic"><img src="{{A}}/stall-samosa_kadhai-48.svg"></div><div><b>Samosa Kadhai</b><small>Level 52</small></div><div class="buy" style="padding:10px 14px">Buy ×1</div></div>
+  <div class="row" style="transform:rotate(1deg)"><div class="ic"><img src="{{A}}/stall-kesar_kulfi_cart-48.svg"></div><div><b>Kesar Kulfi</b><small>Level 26</small></div><div class="buy" style="padding:10px 14px">Buy ×1</div></div>
+ </div>
+ <div class="mk-cta" style="--cta:#1F6F6B;--ctafg:#FFF8EC;font:800 21px 'Baloo 2';box-shadow:0 5px 0 #0f4340">Open your stalls<span class="arw" style="color:#1F6F6B">{{ARROW}}</span></div>
+</body>

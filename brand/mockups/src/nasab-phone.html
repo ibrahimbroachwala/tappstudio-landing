@@ -1,0 +1,28 @@
+<style>
+ body { background: radial-gradient(80% 46% at 50% 30%, #F6E7CB 0%, transparent 72%), linear-gradient(180deg,#FCF9F3,#F5EEE1) !important; }
+ .caption { top: 604px; left: 34px; right: 30px; } .caption h1 { font-size: 46px; height: 100px; margin-top:0; white-space:nowrap } .caption h1 em { color:#B07F36 } .caption .sub { font-size: 17px; max-width: 350px; color:#6E5B4A; margin-top:10px }
+ .brand { position:absolute; z-index:60; top:66px; left:0; right:0; display:flex; gap:10px; align-items:center; justify-content:center; font-family:var(--serif); font-weight:600; font-size:26px; color:#4B3621 }
+ .brand img { width:38px; height:38px; border-radius:10px }
+ .brand span { font-family:'Noto Naskh Arabic','Geeza Pro',serif; font-weight:400; font-size:21px; color:#B58A4A }
+ .polaroid img { filter: none } .polaroid figcaption { font-size: 14px; padding: 8px 2px 10px }
+ .p1 { left: 22px; top: 150px; width: 236px; --r:-6deg; --ar: 1/1.02; } .p2 { left: 236px; top: 158px; width: 180px; --r: 6deg; --ar:1; z-index:41 } .p3 { left: 216px; top: 378px; width: 178px; --r: 3deg; --ar:1.15; z-index:43 }
+ .ptag { position:absolute; display:inline-flex; align-items:center; gap:4px; padding:5px 10px 5px 8px; border-radius:99px; background:rgba(250,247,242,.96); box-shadow:0 3px 8px rgba(0,0,0,.3); font:600 11px var(--sans); color:#4B3621; white-space:nowrap }
+ .ptag .ms { font-size:13px; color:#B58A4A }
+ .nchip { left: 22px; top: 466px; padding: 12px 16px 12px 12px; display:flex; gap:11px; align-items:center; --r:-4deg; z-index:46; box-shadow: 0 16px 34px rgba(75,54,33,.24) }
+ .nchip .av { --s:50px } .nchip b { display:block; font-size:17px } .nchip small { font-size:12.5px; color:#6E5B4A }
+</style>
+<body class="slide" data-slide="mk" style="--st:#3C2C1C;--c-ink:#2E2116;--c-star:#B58A4A">
+ {{STATUS}}{{HOLE}}<div class="grain"></div>
+ <div class="brand"><img src="img/icon.png">Nasab <span>نَسب</span></div>
+ <svg class="star" style="left:40px;top:142px;width:16px;height:16px"><use href="#star"/></svg>
+ <svg class="star" style="left:396px;top:150px;width:12px;height:12px;--o:.6"><use href="#star"/></svg>
+ <svg class="sprig" style="left:350px;top:452px;--s:84px;--r:14deg"><use href="#sprig"/></svg>
+ <figure class="polaroid p1"><div style="position:relative"><img src="img/v-portrait.jpg"><span class="ptag" style="left:58px;top:128px"><span class="ms fill">person</span>Abdullah</span><span class="ptag" style="left:128px;top:164px"><span class="ms fill">person</span>Naveed</span></div><figcaption>Abba’s family, Damascus ’58</figcaption></figure>
+ <figure class="polaroid p2"><img src="img/m-together.jpg"><figcaption style="padding-left:44px;font-size:13.5px">Nani’s album</figcaption></figure>
+ <figure class="polaroid p3"><img src="img/m-newgen.jpg" style="object-position:50% 30%"><figcaption>Junaid &amp; Rayan</figcaption></figure>
+ <span class="tape" style="left:96px;top:140px;--w:70px;--r:-12deg;--tape:rgba(222,160,120,.7)"></span>
+ <span class="tape" style="left:300px;top:148px;--w:62px;--r:10deg;--tape:rgba(190,205,150,.8)"></span>
+ <div class="float nchip"><span class="av ring">GU<span class="g f"></span></span><div><b class="serif">Gulnaz Malik</b><small class="it">Grandmother · b. 1948</small></div></div>
+ <header class="caption"><h1>Your family tree,<br><em>a living archive</em></h1><p class="sub">Your family’s tree, photos and voices, kept together for the ones who come next.</p></header>
+ <div class="mk-cta" style="--cta:#4B3621;--ctafg:#FAF7F2;font-family:var(--sans)">Start your tree<span class="arw" style="background:#E6CB94;color:#4B3621">{{ARROW}}</span></div>
+</body>

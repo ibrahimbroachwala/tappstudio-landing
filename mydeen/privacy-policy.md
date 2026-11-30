@@ -1,73 +1,137 @@
 # Privacy Policy for My Deen
 
-Effective Date: 8th January, 2025
+Last updated: 30 November 2026
 
-**My Deen** ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application, **My Deen** (the "App").
+**My Deen** is made by tappStudio ("we", "our" or "us"). This Privacy Policy explains what information the My Deen app for iPhone and Android (the "App") collects, how we use it, who we share it with and the choices you have.
+
+You need an account to use the App.
+
+## Information About Your Religious Practice and Health
+
+The App is built to record religious observance. Your namaz and amal records and your community setting show information about your religious beliefs, and the optional period mode records information about your health. This information can be sensitive. It is stored with your account, and some of it also reaches our analytics provider, as described below. By choosing to record it in the App, you agree to us processing it as described in this policy. If you do not agree, please do not enter that information.
 
 ## Information We Collect
 
-We collect the following types of information when you use the App:
+### 1. Account information
+- You sign in with Google or, on iPhone, with Apple, through Firebase Authentication. We receive an account ID and your email address, plus your name and profile photo link if the provider shares them. If you use Sign in with Apple's "Hide My Email", we receive the relay address instead.
+- Earlier versions of the App also offered sign-in with a phone number and a one-time code. If you signed up that way, we hold your phone number.
 
-### 1. **Personal Information**
-- **Phone Number:** Used to authenticate your account and provide access to the App.  
-  We do not store sensitive information on our servers without your consent.
+### 2. Your profile and device
+- Username (at first taken from your email address), gender, community (whether you are Dawoodi Bohra, which controls community content such as miqaat notifications) and Hijri calendar preference.
+- Time zone and UTC offset, platform, app version and when you last used the App.
+- Details of your device, such as its model, operating system version, device name as reported by the operating system, storage and memory figures, and device or vendor identifiers.
 
-### 2. **Usage Data**
-- Information about your interactions with the App, such as feature usage, habit tracking progress, and app preferences.  
-  This data helps us improve the App and provide better services.
+### 3. Your namaz and amal records
+- Namaz check-ins (such as ada, imamat or qaza), the amal you create (including their names, schedules and reminder times), amal check-ins, notes you add to missed namaz, pending (qaza) namaz, streaks, points and badges.
+- Earlier versions of the App included a tasbih counter. If you used it, the tasbihs and counts saved with your account may still be stored.
+- These are stored against your account in Google Firebase (Cloud Firestore). A copy is also kept on your device so the App works offline.
 
-### 3. **Device Information**
-- Device type, operating system, and app version.  
-  This helps us ensure compatibility and provide technical support.
+### 4. Period mode (optional)
+- Period mode, and the "Period" check-in option, are optional. When you use them, the App marks namaz for those days as "period" so that they do not count as missed.
+- This status is stored with your check-ins. In versions after 2.2.2, our analytics events do not state it, but it can appear in session recordings, which capture what is shown on screen (see section 8). Version 2.2.2 and earlier versions also include it in analytics events.
+- You can turn period mode off at any time from your profile. To have past period records removed, contact us.
+
+### 5. Location (optional)
+- If you give permission, the App reads your device location while you use it, to show salaat (namaz) times and set namaz reminders.
+- Your coordinates are sent to the **mumineen.org** salaat times service to get the times, and the last coordinates used are saved on your device.
+- To show your city and country, the App asks your phone's built-in location lookup service, which may send your coordinates to Apple or Google.
+- We do not save your location in your account record. In versions after 2.2.2, we do not include your coordinates in our analytics events, but your city and country shown on screen can appear in session recordings (see section 8).
+- **Version 2.2.2 and earlier versions include your coordinates in our analytics**, linked to your account, when the App requests or refreshes your location and when salaat times fail to load.
+- You can turn location permission off in your device settings. The rest of the App keeps working.
+
+### 6. Notifications
+- If you allow notifications, we use Firebase Cloud Messaging to send them. We store a push notification token with your account, along with your miqaat notification setting, and your device may be subscribed to general and community notification topics.
+- Namaz and amal reminders are scheduled on your device.
+
+### 7. Purchases (My Deen Pro)
+- My Deen Pro is available as a monthly or yearly auto-renewing subscription, or as a one-time lifetime purchase, through the Apple App Store or Google Play. Apple or Google handles the payment; we never see your card or bank details.
+- We use RevenueCat to confirm, manage and restore purchases. RevenueCat receives your account ID, the product, purchase and renewal dates, store receipt information and basic device information.
+- We keep records of purchase events in our database, and purchase information may also appear in our analytics.
+
+### 8. Usage and diagnostics
+- **Analytics (PostHog):** which screens and features you use and what you do in them, including the **names of the amal you check in, create or edit**, namaz check-in types, your location coordinates (version 2.2.2 and earlier only, see section 5), subscription status, device type, operating system, app version, language and approximate location derived from your IP address. This is linked to your **account ID and email address**.
+- **Session replay (PostHog):** on release versions, the App may record how its screens are used, including taps, scrolling, **images and the text shown on screen**. Text is not hidden, so recordings can include your amal names, notes, namaz records, period status, city and country, and profile details, including text you type into the App.
+- **Error and crash reports:** when the App crashes or hits an error, we receive the device model, operating system, app version and technical details of the error through PostHog.
+- Some versions of the App, including version 2.2.2, also send analytics events to **Google Firebase Analytics** and crash reports to **Firebase Crashlytics**.
+- We may record that you chose to rate the App from inside it. The stores do not tell us what rating you give through their rating prompt.
+
+### 9. Advertising
+- If you do not have My Deen Pro, the App shows banner ads from **Google AdMob**.
+- To deliver, measure and limit ads and to prevent fraud, Google may collect information such as your IP address (which indicates your approximate location), device identifiers (including the advertising ID on Android), how you interact with ads and diagnostic information. Google may use it to show personalised ads, depending on your settings and where you live.
+- We do not include your name, email address or namaz and amal records in our ad requests.
+- You can reset, delete or limit your advertising ID in your device settings. My Deen Pro removes ads. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+
+### 10. When you contact us
+- If you email us, we receive your email address and whatever you include. An email started from the App may be filled in with details such as app version, device model, operating system and account ID, which you can see and edit before sending.
 
 ## How We Use Your Information
 
-We use your information for the following purposes:
-1. To provide and maintain the App.
-2. To personalize your experience and track your habit progress.
-3. To communicate with you regarding account updates or customer support.
-4. To analyze usage trends and improve the App.
+1. To provide the App, including check-ins, saving, syncing, streaks, badges and reminders.
+2. To show salaat times, the Hijri calendar and miqaats, and to send miqaat notifications.
+3. To process, unlock and restore My Deen Pro.
+4. To show ads to users who do not have My Deen Pro.
+5. To understand how the App is used, find and fix bugs and improve features and design.
+6. To respond to your support requests.
+7. To send you occasional emails about My Deen updates and announcements. You can opt out at any time by replying to the email or writing to us.
+8. To keep the App secure, remove inactive accounts and meet our legal obligations.
 
-## Data Sharing and Disclosure
+## Sharing and Service Providers
 
-We do not sell, trade, or rent your personal information to third parties.  
-However, we may share your data in the following cases:
-- **Legal Obligations:** If required by law or to protect our legal rights.
-- **Service Providers:** Trusted third-party services that assist in app functionality (e.g., SMS verification services).
+We do not sell, trade or rent your personal information for money. We share it with the services that run parts of the App for us or that the App relies on:
+
+- **Google Firebase** (sign-in, database, server functions, notifications and, in some versions, analytics and crash reports)
+- **Google AdMob** (advertising; some privacy laws treat this as sharing personal information for advertising)
+- **PostHog** (analytics, session replay and error reports)
+- **RevenueCat** (purchase management)
+- **mumineen.org** (salaat times; it receives your coordinates, the dates requested and, as with any internet request, your IP address)
+- **Apple and Google** (sign-in, app stores, payments, location lookup and notification delivery)
+
+These services handle information under their own privacy policies as well. They may process it in countries other than your own, including the United States and India.
+
+We may also disclose information if required by law or to protect our legal rights, our users or others.
 
 ## Data Retention
 
-We retain your information as long as your account is active or as needed to provide you with the App. You may request the deletion of your account and associated data at any time.
+- Your account and records are kept while your account exists.
+- **Accounts with no sign-in or app activity for about 12 months (360 days) may be deleted, together with their data.** Accounts with a purchase are not removed this way.
+- We may keep a backup copy of removed data so that it can be recovered if something goes wrong. Ask us and we will delete it.
+- Analytics, session recordings, error reports and advertising data are kept by the providers above according to their retention settings and policies.
+- Purchase records are kept as needed to restore purchases and meet legal and tax obligations.
+
+## Deleting Your Data
+
+You can delete your account from **Profile → Delete Account** in the App. This removes your profile and the namaz, amal, pending namaz, streak, achievement and badge records stored with it, and signs you out.
+
+Some information is **not** removed automatically by that button, including your sign-in record (such as your email address or phone number) in Firebase Authentication, purchase records, analytics, session recordings, error reports, some records saved by earlier versions of the App and backup copies. To have this deleted as well, email us, preferably from your account's email address. We will delete it except where we need to keep it for legal, tax or security reasons.
+
+Deleting your account does **not** cancel a subscription. Cancel it in your App Store or Google Play settings.
+
+Information saved only on your device is removed when you uninstall the App.
 
 ## Data Security
 
-We implement reasonable security measures to protect your information.  
-However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security.
+We use the security measures provided by our service providers, including encrypted connections. No method of transmission or storage is completely secure, so we cannot guarantee absolute security.
 
-## Your Rights
+## Your Rights and Choices
 
-You have the right to:
-1. Access your data and request corrections.
-2. Delete your account and associated data.
-3. Opt-out of non-essential communications.
+Depending on where you live, you may have the right to access, correct, delete or export your personal information, to object to or restrict its processing (including analytics and session replay), to withdraw your consent and to complain to your data protection authority. To use these rights, contact us at the email below.
 
-## Third-Party Services
-
-The App may use third-party services for SMS verification or analytics. These services have their own privacy policies, which we recommend reviewing.
+In the App and on your device you can also change your profile, turn miqaat notifications and reminders on or off, turn period mode off and manage location and notification permissions.
 
 ## Children's Privacy
 
-The App is not intended for use by individuals under the age of 5. We do not knowingly collect personal information from children.
+The App is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has given us personal information, contact us and we will delete it.
 
 ## Changes to This Privacy Policy
 
-We may update this Privacy Policy from time to time. Any changes will be communicated through the App or our website. Please review the policy periodically for updates.
+We may update this Privacy Policy from time to time. The "Last updated" date above shows when it last changed, and significant changes will be communicated through the App or this website.
 
 ## Contact Us
 
-If you have any questions or concerns about this Privacy Policy, please contact us at:  
+If you have any questions about this Privacy Policy or your data, contact us at:
+
 **Email:** tappstudio.in@gmail.com
 
 ---
 
-**Thank you for using My Deen.**
+Thank you for using **My Deen**.
