@@ -1,6 +1,6 @@
 # Privacy Policy for My Deen
 
-Last updated: 30 November 2026
+Last updated: 1 December 2026
 
 **My Deen** is made by tappStudio ("we", "our" or "us"). This Privacy Policy explains what information the My Deen app for iPhone and Android (the "App") collects, how we use it, who we share it with and the choices you have.
 
@@ -57,8 +57,11 @@ The App is built to record religious observance. Your namaz and amal records and
 
 ### 9. Advertising
 - If you do not have My Deen Pro, the App shows banner ads from **Google AdMob**.
-- To deliver, measure and limit ads and to prevent fraud, Google may collect information such as your IP address (which indicates your approximate location), device identifiers (including the advertising ID on Android), how you interact with ads and diagnostic information. Google may use it to show personalised ads, depending on your settings and where you live.
+- To deliver, measure and limit ads and to prevent fraud, Google may collect information such as your IP address (which indicates your approximate location), device identifiers (including the advertising ID on Android), how you interact with ads and diagnostic information. Google may use it to show personalised ads, depending on your consent choice, your settings and where you live.
 - We do not include your name, email address or namaz and amal records in our ad requests.
+- **Ad consent (European Economic Area, United Kingdom and Switzerland):** from version 3.0, if you are in one of these places and do not have My Deen Pro, the App shows you a consent message from Google before it requests any ads. It asks whether Google and the partners listed in the message may store or read information on your device and use your data for advertising, including personalised ads. Depending on your choice, you may see personalised ads, non-personalised or limited ads, or no ads. Your choice is saved on your device and used by Google and those partners. To find out whether the message is needed, the App contacts Google's consent service (User Messaging Platform), which receives information such as your IP address and device details. Earlier versions do not show this message.
+- **Changing your ad choice:** where the law requires it, you can change or withdraw your choice at any time from **Profile → Ad privacy choices**. This does not affect how your data was used before the change.
+- From version 3.0, the App does not show Apple's tracking permission prompt on iPhone, so Apple's advertising identifier (IDFA) is not available to it for ads.
 - You can reset, delete or limit your advertising ID in your device settings. My Deen Pro removes ads. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 ### 10. When you contact us
@@ -116,7 +119,7 @@ We use the security measures provided by our service providers, including encryp
 
 Depending on where you live, you may have the right to access, correct, delete or export your personal information, to object to or restrict its processing (including analytics and session replay), to withdraw your consent and to complain to your data protection authority. To use these rights, contact us at the email below.
 
-In the App and on your device you can also change your profile, turn miqaat notifications and reminders on or off, turn period mode off and manage location and notification permissions.
+In the App and on your device you can also change your profile, turn miqaat notifications and reminders on or off, turn period mode off, manage location and notification permissions and, where offered, change your ad choices (see section 9).
 
 ## Children's Privacy
 
