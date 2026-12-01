@@ -10355,7 +10355,84 @@
         "summary": "The Kesar Mandi in Kadak: five Kesar priced 40, 50, 60, 70 and 80 Elaichi, two already bought, resetting Monday at 4 am. Below, a ledger where Kesar from a star in Jaipur and an outlet in Kolkata count on the leaderboard and Kesar bought with 50 Elaichi does not.",
         "slides": []
       }
+    },
+    {
+      "brand": "kadak",
+      "platform": "IG",
+      "id": "IG-15",
+      "date": "2026-12-01",
+      "time": "7:30 pm IST",
+      "status": "ready",
+      "title": "Christmas at the tapri",
+      "text": "Christmas is on at the tapri. 🎄\n\nAll December a Plum Cake Counter joins your stalls: rich plum cake with nuts and dry fruit, earning at every outlet you run.\n\nClimb the 30-tier festival track:\n☕ Christmas kulhad, free at tier 30\n✨ With the Festival Pass: the kulhad at tier 10, fairy lights at tier 20\n\nThe stall leaves when December ends. What you win stays.\n\nPlum cake with cutting chai. December is sorted. 🍰\n\nKadak: Idle Chai Empire. Free on Android and iOS, link in bio.\n\n#KadakChai #Christmas #PlumCake #IdleGame #Chai #IndianGames",
+      "note": "Christmas Festival, live 1 to 31 December IST.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/a542287443751813.webp",
+          "img/a542287443751813-t.webp",
+          "kadak-IG-15.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "The Kadak tapri at night: a striped roof strung with fairy lights, a brass kettle, red and white Christmas kulhads, and the Plum Cake Counter beside it. Headline: Christmas at the tapri, 1 to 31 December. Three cards: Plum Cake Counter, new stall; Christmas kulhad, free at tier 30; fairy lights, Festival Pass tier 20.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "kadak",
+      "platform": "LI",
+      "id": "LI-39",
+      "date": "2026-12-01",
+      "time": "3:00 pm IST",
+      "status": "ready",
+      "title": "Christmas here means plum cake",
+      "text": "Christmas is live in Kadak, and in an Indian chai game that means plum cake. 🎄\n\nOne rule for every festival in the game: themes stay with food, season and light. So December brings:\n🍰 A Plum Cake Counter, rich with nuts and dry fruit\n✨ Fairy lights for the tapri\n🥛 A red and white Christmas kulhad\n\nThe counter is a ninth stall for the month. It earns at every outlet you run, then leaves when December ends.\n\nThe rewards sit on a 30-tier festival track:\n• Free lane: the Christmas kulhad at tier 30\n• Festival Pass: the kulhad at tier 10, the fairy lights at tier 20\n\nWhat you win stays. Which is more than anyone can say for a plum cake left near the family. 😄",
+      "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
+      "note": "Christmas Festival, live 1 to 31 December IST. LI-36 is also on 1 Dec (6-8 pm).",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/9b59936dee187012.webp",
+          "img/9b59936dee187012-t.webp",
+          "kadak-LI-39.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "The Kadak tapri at night: a striped roof strung with fairy lights, a brass kettle, red and white Christmas kulhads, and the Plum Cake Counter beside it. Headline: Christmas here means plum cake. Three cards: Plum Cake Counter, new stall; Christmas kulhad, free at tier 30; fairy lights, Festival Pass tier 20.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "kadak",
+      "platform": "X",
+      "id": "X-14",
+      "date": "2026-12-01",
+      "time": "4:00 pm IST",
+      "status": "ready",
+      "title": "Christmas here means plum cake",
+      "text": "Christmas is live in Kadak. 🎄\n\n• A Plum Cake Counter joins your tapri\n• 30 festival tiers\n• Christmas kulhad free at tier 30\n• Fairy lights on the Festival Pass\n\nThe stall leaves when December ends. What you win stays.\n\nWhich is more than plum cake usually does. 🍰",
+      "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
+      "note": "X version of LI-39.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/9b59936dee187012.webp",
+          "img/9b59936dee187012-t.webp",
+          "kadak-X-14.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "The Kadak tapri at night: a striped roof strung with fairy lights, a brass kettle, red and white Christmas kulhads, and the Plum Cake Counter beside it. Headline: Christmas here means plum cake. Three cards: Plum Cake Counter, new stall; Christmas kulhad, free at tier 30; fairy lights, Festival Pass tier 20.",
+        "slides": []
+      }
     }
   ],
-  "built": "1 Dec 2026, 11:37 IST"
+  "built": "1 Dec 2026, 13:55 IST"
 }
