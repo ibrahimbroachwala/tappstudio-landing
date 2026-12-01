@@ -10329,7 +10329,33 @@
         "summary": "Two Kadak stall cards shown in English and again in Hindi: Pakora Bhatti as पकौड़ा भट्टी and Samosa Kadhai as समोसा कड़ाही, with the same numbers. Three notes: you are आप, Bablu calls you सेठ, digits stay as in 3.40 लाख.",
         "slides": []
       }
+    },
+    {
+      "brand": "kadak",
+      "platform": "X",
+      "id": "X-13",
+      "date": "2026-12-03",
+      "time": "4:00 pm IST",
+      "status": "ready",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "A mandi where Elaichi buys Kesar",
+      "text": "Kadak now has a mandi where Elaichi buys Kesar. 🌼\n\n• 5 a week at most\n• 40, 50, 60, 70, then 80 Elaichi\n• Bought Kesar stays off the leaderboard\n\nOr the Kesar leaderboard becomes a leaderboard of wallets.\n\nLike any real mandi, the price rises once you look interested. 😂",
+      "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
+      "note": "X version of LI-38.",
+      "images": [
+        [
+          "img/8b0e1f58b95c7e25.webp",
+          "img/8b0e1f58b95c7e25-t.webp",
+          "kadak-X-13.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "The Kesar Mandi in Kadak: five Kesar priced 40, 50, 60, 70 and 80 Elaichi, two already bought, resetting Monday at 4 am. Below, a ledger where Kesar from a star in Jaipur and an outlet in Kolkata count on the leaderboard and Kesar bought with 50 Elaichi does not.",
+        "slides": []
+      }
     }
   ],
-  "built": "30 Nov 2026, 10:41 IST"
+  "built": "1 Dec 2026, 11:37 IST"
 }
