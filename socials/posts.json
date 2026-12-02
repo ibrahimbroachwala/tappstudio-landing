@@ -10432,7 +10432,33 @@
         "summary": "The Kadak tapri at night: a striped roof strung with fairy lights, a brass kettle, red and white Christmas kulhads, and the Plum Cake Counter beside it. Headline: Christmas here means plum cake. Three cards: Plum Cake Counter, new stall; Christmas kulhad, free at tier 30; fairy lights, Festival Pass tier 20.",
         "slides": []
       }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-12",
+      "date": "2026-12-04",
+      "time": "12-2 pm",
+      "status": "ready",
+      "warn": true,
+      "posted": "",
+      "carousel": false,
+      "title": "Two people paid for the same dinner",
+      "text": "🧾 Two people paid for one $90 dinner. Splitup still stores one expense.\n\nTwo lists:\n• Paid: Ali $60, Max $30\n• Owes: Ali, Max, Sara $30 each\n\nBalance = paid - owes: Ali +$30, Max $0, Sara -$30. Sara pays Ali.\n\nOne field for both breaks the first time a second person pays.",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-19. Example is invented: Ali/Max/Sara and $90.",
+      "images": [
+        [
+          "img/1d84d04fd881cd3d.webp",
+          "img/1d84d04fd881cd3d-t.webp",
+          "splitup-X-12.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "A $90 dinner. Who paid: Ali $60, Max $30. Who owes with an equal split: Ali $30, Max $30, Sara $30. Balance equals paid minus owes: Ali plus $30, Max $0, Sara minus $30. Text: One dinner. Two payers.",
+        "slides": []
+      }
     }
   ],
-  "built": "1 Dec 2026, 13:55 IST"
+  "built": "2 Dec 2026, 11:03 IST"
 }
