@@ -25,6 +25,11 @@
       "key": "kadak",
       "label": "Kadak Chai",
       "accent": "#F4A300"
+    },
+    {
+      "key": "mydeen",
+      "label": "My Deen",
+      "accent": "#2D90B5"
     }
   ],
   "posts": [
@@ -10554,7 +10559,55 @@
         "misbaha-R36.mp4"
       ],
       "note": "Manual post. Use the count-53 cover, misbaha-R36-cover.png."
+    },
+    {
+      "brand": "mydeen",
+      "date": "2026-12-02",
+      "alt": {
+        "summary": "A painted dusk landscape: a night sky over layered hills with a small masjid and palm trees. The sun rises and moves across the sky while text reads \"The sun has never been late for Fajr.\" A card shows Surah Ya-Sin 36:38 in Arabic with its English meaning, then a card with the hadith \"The most beloved deed to Allah is the most regular and constant, even if it were little.\" A small faceless figure prays on the hill as a gold line along the bottom fills, and the scene returns to night with the words \"Tomorrow. Fajr on time.\"",
+        "slides": []
+      },
+      "status": "ready",
+      "posted": "",
+      "warn": false,
+      "carousel": false,
+      "kind": "reel",
+      "video": [
+        "",
+        "img/266b5746e2be3d72.webp",
+        "mydeen-R01.mp4"
+      ],
+      "platform": "IG",
+      "id": "IG-01",
+      "time": "8:30 pm IST",
+      "title": "The sun has never been late for Fajr (Reel)",
+      "text": "The sun has never been late for Fajr. ☀️\n\nEvery single day it rises, runs its course and sets, exactly on time. It has never skipped a day. Not once.\n\n\"And the sun runs [on course] toward its stopping point. That is the determination of the Exalted in Might, the Knowing.\"\nSurah Ya-Sin 36:38 (Saheeh International)\n\nThe Prophet ﷺ said: \"The most beloved deed to Allah is the most regular and constant, even if it were little.\"\nSahih al-Bukhari 6464\n\nSmall, and every day. Tomorrow, pray Fajr on time. Then do it again.\n\nSave this for tomorrow's Fajr 🤍\n\nNever Missed a Day · Ep. 1\n\n#Fajr #Salah #Consistency #IslamicReminder #Quran #Sunnah #Muslim #Reels",
+      "note": "Manual post. Never Missed a Day, Ep. 1. Cover: mydeen-R01-cover.png (cover.png in the Drive folder). No music in the mix, so add no sound."
+    },
+    {
+      "brand": "mydeen",
+      "date": "2026-12-02",
+      "alt": {
+        "summary": "A painted dusk landscape: a night sky over layered hills with a small masjid and palm trees. The sun rises and moves across the sky while text reads \"The sun has never been late for Fajr.\" A card shows Surah Ya-Sin 36:38 in Arabic with its English meaning, then a card with the hadith \"The most beloved deed to Allah is the most regular and constant, even if it were little.\" A small faceless figure prays on the hill as a gold line along the bottom fills, and the scene returns to night with the words \"Tomorrow. Fajr on time.\"",
+        "slides": []
+      },
+      "status": "ready",
+      "posted": "",
+      "warn": false,
+      "carousel": false,
+      "kind": "reel",
+      "video": [
+        "",
+        "img/266b5746e2be3d72.webp",
+        "mydeen-R01.mp4"
+      ],
+      "platform": "YT",
+      "id": "YT-01",
+      "time": "9:00 pm IST",
+      "title": "The sun has never been late for Fajr | Never Missed a Day Ep. 1 #Shorts",
+      "text": "The sun has never been late for Fajr. Every single day it rises, runs its course and sets, exactly on time.\n\n\"And the sun runs [on course] toward its stopping point. That is the determination of the Exalted in Might, the Knowing.\" Surah Ya-Sin 36:38 (Saheeh International)\n\nThe Prophet ﷺ said: \"The most beloved deed to Allah is the most regular and constant, even if it were little.\" Sahih al-Bukhari 6464\n\nTomorrow, pray Fajr on time. Then do it again.\n\nNever Missed a Day is a series on how all of creation keeps its worship every single day, and how small, steady deeds are the ones Allah loves most. Episode 1: the sun.\n\n#Shorts #Fajr #Salah #Consistency #IslamicReminder #Quran #Sunnah",
+      "note": "Manual post. Never Missed a Day, Ep. 1. Cover: mydeen-R01-cover.png (cover.png in the Drive folder). No music in the mix, so add no sound. Upload mydeen-R01-captions.srt (in the Drive folder) as English subtitles."
     }
   ],
-  "built": "2 Dec 2026, 18:31 IST"
+  "built": "2 Dec 2026, 19:52 IST"
 }
