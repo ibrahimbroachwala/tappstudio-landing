@@ -9,8 +9,8 @@ tappStudio is a one-person studio. Every app is designed, engineered, shipped to
 - [Kadak Chai: Idle Tea Tycoon](https://kadakchai.tappstudio.in): tappStudio's first game, a cosy idle tycoon about Indian street food. Pour the first cup at one roadside chai tapri, level up eight street stalls, hire Ustaads (stall masters), collect nuskhe (recipes) and take the train to open outlets across 28 Indian cities, with a festival season every month. Free to play, plays offline, no banner or forced ads. iOS: https://apps.apple.com/us/app/kadak-idle-chai-empire/id6821840374. Android: https://play.google.com/store/apps/details?id=in.tappstudio.kadakchai
 - [Nasab](https://nasab.tappstudio.in): A living family archive app. Build a family tree, preserve family stories, photos, and voice notes, and invite family members to keep it growing together. iOS: https://apps.apple.com/us/app/nasab-the-family-archive/id6793519541. Android: https://play.google.com/store/apps/details?id=in.tappstudio.nasab
 - [Splitup](https://splitup.tappstudio.in): A group expense and bill-splitting app: split costs, add expenses by voice, work offline, send reminders, and settle up with friends. iOS: https://apps.apple.com/us/app/splitup-group-expense/id6744556329. Android: https://play.google.com/store/apps/details?id=in.tappstudio.splitup
-- [My Deen](https://tappstudio.in/mydeen/): A smart Amal (deed) tracker that helps Muslims stay consistent with daily and weekly spiritual habits, tracking Namaz, Duas, and good deeds with reminders, streaks, and achievement badges. iOS: https://apps.apple.com/us/app/my-deen-build-consistency/id6739484125. Android: https://play.google.com/store/apps/details?id=in.tappstudio.mydeen
-- [Misbaha Tasbih Counter](https://tappstudio.in/#misbaha-tasbih-counter): A premium tasbih (dhikr) counter with realistic beads and a tassel that move with every tap, living scenes that follow the prayer times, and Apple Watch counting. iOS: https://apps.apple.com/us/app/misbaha-tasbih-counter/id6757333557. Android: https://play.google.com/store/apps/details?id=in.tappstudio.mytasbih
+- [My Deen](https://mydeen.tappstudio.in/): A Namaz tracker with prayer times and a Qaza list. Every Namaz and Amal (good deed) earns Amal Points, which build a fleet of ships to sail, with a weekly leaderboard. iOS: https://apps.apple.com/app/id6739484125. Android: https://play.google.com/store/apps/details?id=in.tappstudio.mydeen
+- [Misbaha Tasbih Counter](https://misbaha.tappstudio.in/): A premium tasbih (dhikr) counter with realistic beads and a tassel that move with every tap, living scenes that follow the prayer times, and Apple Watch counting. iOS: https://apps.apple.com/us/app/misbaha-tasbih-counter/id6757333557. Android: https://play.google.com/store/apps/details?id=in.tappstudio.mytasbih
 - [Hunar Circle](https://hunarcircle.com): A free, verified web directory of skilled Dawoodi Bohra individuals and their businesses. Browse by craft, city and availability and contact people directly; includes member accounts, admin verification and shareable profile cards.
 
 ## Support
@@ -18,8 +18,8 @@ tappStudio is a one-person studio. Every app is designed, engineered, shipped to
 - [Kadak Chai support](https://kadakchai.tappstudio.in/support/)
 - [Nasab support](https://nasab.tappstudio.in/support/)
 - [Splitup support](https://tappstudio.in/splitup/support.html)
-- [My Deen support](https://tappstudio.in/mydeen/support.html)
-- [Misbaha support](https://tappstudio.in/mytasbih/support.html)
+- [My Deen support](https://mydeen.tappstudio.in/support/)
+- [Misbaha support](https://misbaha.tappstudio.in/support/)
 
 ## Tools
 

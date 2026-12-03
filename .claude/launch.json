@@ -20,6 +20,30 @@
         "8131"
       ],
       "port": 8131
+    },
+    {
+      "name": "misbaha-landing",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8125",
+        "-d",
+        "/Users/ibrahimbroach/Projects/misbaha-landing"
+      ],
+      "port": 8125
+    },
+    {
+      "name": "mydeen-landing",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8126",
+        "-d",
+        "/Users/ibrahimbroach/Projects/mydeen-landing"
+      ],
+      "port": 8126
     }
   ]
 }
