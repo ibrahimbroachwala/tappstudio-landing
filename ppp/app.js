@@ -11,6 +11,8 @@
     var FX_TTL = 12 * 60 * 60 * 1000; // one fetch per visitor per 12 hours
     var STORE_KEY = 'ppp.settings';
     var RATES_KEY = 'ppp.rates.v3';
+    // Bump with every data rebuild or --check so browsers drop their cached copy of ppp/data/.
+    var DATA_V = '?v=20261204';
 
     var $ = function (id) { return document.getElementById(id); };
     var regionNames = (function () {
@@ -67,7 +69,7 @@
             }).catch(function () { return tryUrl(i + 1); });
         };
         return tryUrl(0).catch(function () {
-            return getJSON('data/rates.json').then(function (j) {
+            return getJSON('data/rates.json' + DATA_V).then(function (j) {
                 return { date: j.date, source: j.source + ' (saved copy; live rates unavailable)', usd: j.usd, live: false };
             });
         });
@@ -76,7 +78,7 @@
     function ensurePoints() {
         if (points || !state.snap) return Promise.resolve(points);
         if (!pointsLoading) {
-            pointsLoading = getJSON('data/apple-points.json').then(function (j) { points = j; return j; })
+            pointsLoading = getJSON('data/apple-points.json' + DATA_V).then(function (j) { points = j; return j; })
                 .catch(function () { points = null; return null; });
         }
         return pointsLoading;
@@ -387,7 +389,7 @@
 
     function boot() {
         loadSettings();
-        getJSON('data/countries.json').then(function (d) {
+        getJSON('data/countries.json' + DATA_V).then(function (d) {
             data = d;
             d.countries.forEach(function (c) { byA2[c.a2] = c; });
             d.tiers.forEach(function (t) { defaultsMult[t.id] = t.mult; });
