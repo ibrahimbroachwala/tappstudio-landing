@@ -369,9 +369,7 @@
     function showMeta() {
         var age = (Date.now() - new Date(fx.date + 'T00:00:00Z').getTime()) / 86400000;
         $('ppp-fx').innerHTML = 'Exchange rates from ' + esc(fx.source) + ', dated ' + esc(fx.date) +
-            (age > 3 ? ' <strong class="ppp-warn">(more than 3 days old)</strong>' : '') +
-            '. PPP data built ' + esc(data.built) +
-            (data.checked && data.checked !== data.built ? ', checked against the World Bank ' + esc(data.checked) : '') + '.';
+            (age > 3 ? ' <strong class="ppp-warn">(more than 3 days old)</strong>' : '') + '.';
         document.querySelectorAll('[data-ppp-built]').forEach(function (el) {
             el.textContent = data.built + (data.checked && data.checked !== data.built ? ', checked ' + data.checked : '');
         });
