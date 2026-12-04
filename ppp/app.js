@@ -370,9 +370,11 @@
         var age = (Date.now() - new Date(fx.date + 'T00:00:00Z').getTime()) / 86400000;
         $('ppp-fx').innerHTML = 'Exchange rates from ' + esc(fx.source) + ', dated ' + esc(fx.date) +
             (age > 3 ? ' <strong class="ppp-warn">(more than 3 days old)</strong>' : '') + '.';
-        document.querySelectorAll('[data-ppp-built]').forEach(function (el) {
-            el.textContent = data.built + (data.checked && data.checked !== data.built ? ', checked ' + data.checked : '');
-        });
+        document.querySelectorAll('[data-ppp-built]').forEach(function (el) { el.textContent = data.built; });
+        if (data.checked && data.checked !== data.built) {
+            document.querySelectorAll('[data-ppp-checked]').forEach(function (el) { el.hidden = false; });
+            document.querySelectorAll('[data-ppp-checked-date]').forEach(function (el) { el.textContent = data.checked; });
+        }
         document.querySelectorAll('[data-ppp-count]').forEach(function (el) { el.textContent = data.countries.length; });
         document.querySelectorAll('[data-ppp-apple]').forEach(function (el) { el.textContent = data.countries.filter(function (c) { return c.apple; }).length; });
         document.querySelectorAll('[data-ppp-play]').forEach(function (el) { el.textContent = data.countries.filter(function (c) { return c.play; }).length; });
