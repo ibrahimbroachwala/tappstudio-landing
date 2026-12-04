@@ -366,14 +366,21 @@
     }
 
     // ---------- boot ----------
+    var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    /** "2026-12-04" -> "04 Dec 2026". */
+    function niceDate(iso) {
+        var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+        return m ? m[3] + ' ' + MONTHS[+m[2] - 1] + ' ' + m[1] : (iso || '');
+    }
+
     function showMeta() {
         var age = (Date.now() - new Date(fx.date + 'T00:00:00Z').getTime()) / 86400000;
-        $('ppp-fx').innerHTML = 'Exchange rates from ' + esc(fx.source) + ', dated ' + esc(fx.date) +
+        $('ppp-fx').innerHTML = 'Exchange rates from ' + esc(fx.source) + ', dated ' + esc(niceDate(fx.date)) +
             (age > 3 ? ' <strong class="ppp-warn">(more than 3 days old)</strong>' : '') + '.';
-        document.querySelectorAll('[data-ppp-built]').forEach(function (el) { el.textContent = data.built; });
+        document.querySelectorAll('[data-ppp-built]').forEach(function (el) { el.textContent = niceDate(data.built); });
         if (data.checked && data.checked !== data.built) {
             document.querySelectorAll('[data-ppp-checked]').forEach(function (el) { el.hidden = false; });
-            document.querySelectorAll('[data-ppp-checked-date]').forEach(function (el) { el.textContent = data.checked; });
+            document.querySelectorAll('[data-ppp-checked-date]').forEach(function (el) { el.textContent = niceDate(data.checked); });
         }
         document.querySelectorAll('[data-ppp-count]').forEach(function (el) { el.textContent = data.countries.length; });
         document.querySelectorAll('[data-ppp-apple]').forEach(function (el) { el.textContent = data.countries.filter(function (c) { return c.apple; }).length; });
