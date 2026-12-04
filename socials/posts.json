@@ -10915,7 +10915,267 @@
       "text": "Kadak's upgrades aren't \"Production +20% II\". 📒\n\n🫓 Hot Iron Tawa\n🍞 Fresh Pav Daily\n🥟 Double-fried Samosa\n🌧️ Monsoon Besan\n📕 Seth's Bahi-khata\n\nSame multipliers underneath. But nobody was ever hungry for \"Production +20% II\". 😋",
       "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
       "note": "X version of LI-44."
+    },
+    {
+      "brand": "splitup",
+      "id": "LI-22",
+      "platform": "LI",
+      "date": "2026-12-15",
+      "time": "8-10 am",
+      "title": "Only the people in the split get the ping",
+      "text": "🔔 When someone adds an expense in Splitup, the whole group doesn't get a notification. Only the people in the split do.\n\nSay Ali adds \"Taxi to the airport, $36\" in a six-person trip group, split between Ali, Max and Sara. Three phones buzz. The other three took a different taxi and hear nothing.\n\nHow the notification is built:\n• The server reads \"who owes\" from the expense itself and notifies exactly those people.\n• Each person's message carries their own share. The title says \"$36 - Taxi to the airport, paid by Ali in Lisbon trip\", and the line under it says \"Your share $12\". Not the total. The number that's yours.\n• Two people paid? It says \"paid by Ali + 1\".\n• A payment only reaches the two people in it. \"Max has settled $30 with you\" is nobody else's business.\n• Anyone without the app, or with notifications off, is skipped quietly.\n\nThe same push also carries a small hidden message with the group's id. If you have Splitup open when it arrives, the app pulls that group's changes straight away instead of waiting for your next refresh.\n\nA group where everyone hears about everyone's coffee is how people end up muting the whole app. 🔕\n\n#BuildInPublic #ProductDesign #Flutter",
+      "alt": {
+        "summary": "Two phones on a yellow Splitup card. Top: a notification '$36 - Taxi to the airport, paid by Ali in Lisbon trip', 'Your share $12'. Beside it, six group members with three lit up (Ali, Max, Sara) and three greyed out. Text: Only the split gets the ping.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "Example (Ali/Max/Sara, $36 taxi, Lisbon trip) is invented. Facts from supabase/functions/transaction_notification.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/cf89c63819044b83.webp",
+          "img/cf89c63819044b83-t.webp",
+          "splitup-LI-22.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "splitup",
+      "id": "X-13",
+      "platform": "X",
+      "date": "2026-12-15",
+      "time": "12-2 pm",
+      "title": "Only the people in the split get the ping",
+      "text": "🔔 Add an expense in Splitup and only the people in the split get notified, each with their own share: \"Your share $12\".\n\nA payment reaches just the two people in it.\n\nThe push also tells an open app to sync that group right away.\n\nNobody needs to hear about your coffee.",
+      "alt": {
+        "summary": "Two phones on a yellow Splitup card. Top: a notification '$36 - Taxi to the airport, paid by Ali in Lisbon trip', 'Your share $12'. Beside it, six group members with three lit up (Ali, Max, Sara) and three greyed out. Text: Only the split gets the ping.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "X version of LI-22. Example (Ali/Max/Sara, $36 taxi, Lisbon trip) is invented. Facts from supabase/functions/transaction_notification.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/cf89c63819044b83.webp",
+          "img/cf89c63819044b83-t.webp",
+          "splitup-X-13.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "splitup",
+      "id": "LI-23",
+      "platform": "LI",
+      "date": "2026-12-17",
+      "time": "8-10 am",
+      "title": "What the app says when your offline edit loses",
+      "text": "🤝 Offline-first apps have a polite problem: sometimes your change loses, and you weren't even looking.\n\nIn Splitup you can edit an expense with no signal. When the phone reconnects, one of four things happens to that edit, and three of them need a message.\n\n1️⃣ It goes through. Silence. Nobody needs a toast for things working.\n2️⃣ Someone else edited the same expense first. The first change to reach the server wins, so yours is dropped and you see: \"Your edit to \"Dinner\" wasn't saved. Someone else changed it first, so their version is kept.\"\n3️⃣ Someone deleted it while you were editing. A delete beats an edit: \"\"Dinner\" was deleted. Another member deleted it before your changes synced.\"\n4️⃣ You weren't allowed to make it. Only the payer or the group admin can change an expense, so the server refuses and the app puts the old version back: \"Couldn't save your change to \"Dinner\".\"\n\nTwo smaller rules that save a lot of confusion:\n• If you edit the expense again while the first upload is still on its way, the newer edit survives. The server's answer to the old upload doesn't overwrite it.\n• An upload that fails for what might be a passing reason (a timeout, a deploy) is retried up to 5 times before the app gives up and rolls it back.\n\nEvery message names the expense. \"Sync conflict\" tells you nothing. \"Dinner\" tells you exactly where to look.\n\nA conflict you're told about is an inconvenience. One you find a week later is an argument. 😅\n\n#BuildInPublic #Flutter #OfflineFirst",
+      "alt": {
+        "summary": "Three toast messages stacked on a yellow Splitup card, each naming 'Dinner': 'Your edit wasn't saved. Someone else changed it first.', 'Dinner was deleted. Another member deleted it before your changes synced.', 'Couldn't save your change. Only the payer or the group admin can change it.' Text: Every conflict gets a name.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "Message wording is from app_en.arb (syncEditDiscarded, syncDeletedRemotely, syncChangeRejected) and rules from lib/utils/transaction_merge.dart.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/31545529b13bdef5.webp",
+          "img/31545529b13bdef5-t.webp",
+          "splitup-LI-23.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "splitup",
+      "id": "X-14",
+      "platform": "X",
+      "date": "2026-12-17",
+      "time": "12-2 pm",
+      "title": "What the app says when your offline edit loses",
+      "text": "✈️ Edit a Splitup expense offline and, when you reconnect:\n\n• someone edited it first: their version wins, and you're told\n• someone deleted it: a delete beats an edit, and you're told\n• you weren't allowed: the old version comes back, and you're told\n\nWorking fine gets no message at all.",
+      "alt": {
+        "summary": "Three toast messages stacked on a yellow Splitup card, each naming 'Dinner': 'Your edit wasn't saved. Someone else changed it first.', 'Dinner was deleted. Another member deleted it before your changes synced.', 'Couldn't save your change. Only the payer or the group admin can change it.' Text: Every conflict gets a name.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "X version of LI-23. Message wording is from app_en.arb (syncEditDiscarded, syncDeletedRemotely, syncChangeRejected) and rules from lib/utils/transaction_merge.dart.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/31545529b13bdef5.webp",
+          "img/31545529b13bdef5-t.webp",
+          "splitup-X-14.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "splitup",
+      "id": "LI-24",
+      "platform": "LI",
+      "date": "2026-12-22",
+      "time": "8-10 am",
+      "title": "One invite link, two kinds of phone",
+      "text": "🔗 Every Splitup group has an invite link like splitup.tappstudio.in/join?code=K7M2QX. What it does depends on one thing: is the app already on the phone?\n\n📲 App installed: iOS and Android check that splitup.tappstudio.in belongs to Splitup and open the app directly. The browser never shows up. The Join Group box appears with the code already filled in.\n\nThe small details behind that:\n• It works whether the app was closed or sitting in the background. Those are two different ways a link arrives, and both are handled.\n• The code is turned to capitals, so a link someone retyped in lowercase still works.\n• Once the join box has used the code, it's cleared, so the box doesn't pop up again every time the screen redraws.\n• Other links that come into the app, like the sign-in callback, are ignored by this code.\n\n🌐 App not installed: the link opens a tiny web page that only checks for iPhone or Android and sends you to the right store. A laptop goes to the website.\n\nOne choice I made on purpose: that page doesn't read or store the code. Carrying it through the store install (\"deferred deep linking\") usually means a third-party SDK or matching phones by fingerprint, and I didn't want either in a money app. So after installing, you tap the link once more, or type the 6 characters.\n\nOne extra tap is cheaper than one more SDK quietly getting to know your friends' phones. 🕵️\n\n#BuildInPublic #Flutter #Privacy",
+      "alt": {
+        "summary": "A Splitup invite link splitting into two paths on a yellow card. Left, 'App installed': the phone opens Join Group with code K7M2QX filled in. Right, 'Not installed': a small page points to the App Store and Google Play. Under the right path: 'The code is never read or stored.' Text: One link. Two phones.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "Check the reason is yours: the join page comment only says there's no deferred deep linking, not why. The code K7M2QX is only an example.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/247b2075c8ea4b3f.webp",
+          "img/247b2075c8ea4b3f-t.webp",
+          "splitup-LI-24.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "splitup",
+      "id": "X-15",
+      "platform": "X",
+      "date": "2026-12-22",
+      "time": "12-2 pm",
+      "title": "One invite link, two kinds of phone",
+      "text": "🔗 A Splitup invite link opens the app straight into Join Group, with the code filled in.\n\nNo app yet? A tiny page sends you to the right store.\n\nThat page never reads or stores the code. No fingerprinting, no tracking SDK. After installing, you tap the link once more.",
+      "alt": {
+        "summary": "A Splitup invite link splitting into two paths on a yellow card. Left, 'App installed': the phone opens Join Group with code K7M2QX filled in. Right, 'Not installed': a small page points to the App Store and Google Play. Under the right path: 'The code is never read or stored.' Text: One link. Two phones.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "X version of LI-24. Check the reason is yours: the join page comment only says there's no deferred deep linking, not why. The code K7M2QX is only an example.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/247b2075c8ea4b3f.webp",
+          "img/247b2075c8ea4b3f-t.webp",
+          "splitup-X-15.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "splitup",
+      "id": "LI-25",
+      "platform": "LI",
+      "date": "2026-12-24",
+      "time": "8-10 am",
+      "title": "Guessing your currency before you pick one",
+      "text": "💱 The first time you make a group in Splitup, it already has a currency. Nobody asked you. Here's how it guesses.\n\nThree tries, in order:\n1️⃣ Your phone's region. If the phone says India, the group is in rupees.\n2️⃣ No region? Your language. Each language maps to one country: Urdu to Pakistan, Bengali to Bangladesh, Hindi to India, Arabic to Saudi Arabia.\n3️⃣ Still nothing? US dollars.\n\nIt picks from 58 currencies, and the choice is stored on the group, not on you. So your flat can be in rupees while the Dubai trip is in dirhams, and the group admin can change it later in the group's settings.\n\nWhere the guess goes wrong: language is a rough clue. Arabic is spoken in far more countries than Saudi Arabia, and plenty of English speakers don't pay in dollars. That's why the region comes first and language is only the backup.\n\nThe guess only has to be right most of the time. When it's right, nobody notices. When it's wrong, it costs one tap.\n\nAn app that asks for your currency before you've even named the group is one step away from asking your blood group. 🩸\n\n#BuildInPublic #ProductDesign #Flutter",
+      "alt": {
+        "summary": "Three steps down a yellow Splitup card: 1 Phone region (India → ₹), 2 Language (Urdu → Rs., Bengali → ৳), 3 Fallback ($). Below, two group cards: 'Flat' in ₹ and 'Dubai trip' in AED. Text: Guessed once. Changed in one tap.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "Facts from lib/providers/currency_provider.dart (localeCurrency) and group_home_controller.dart createNewGroup. 58 distinct currency codes in the list.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/f3414bdc5f1f85e8.webp",
+          "img/f3414bdc5f1f85e8-t.webp",
+          "splitup-LI-25.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "splitup",
+      "id": "X-16",
+      "platform": "X",
+      "date": "2026-12-24",
+      "time": "12-2 pm",
+      "title": "Guessing your currency before you pick one",
+      "text": "💱 A new Splitup group guesses its currency: your phone's region first, then your language (Urdu → PKR, Bengali → BDT), then USD.\n\nIt's stored per group, so the flat can be in rupees and the Dubai trip in dirhams.\n\nWrong guess? One tap in settings.",
+      "alt": {
+        "summary": "Three steps down a yellow Splitup card: 1 Phone region (India → ₹), 2 Language (Urdu → Rs., Bengali → ৳), 3 Fallback ($). Below, two group cards: 'Flat' in ₹ and 'Dubai trip' in AED. Text: Guessed once. Changed in one tap.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "X version of LI-25. Facts from lib/providers/currency_provider.dart (localeCurrency) and group_home_controller.dart createNewGroup. 58 distinct currency codes in the list.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/f3414bdc5f1f85e8.webp",
+          "img/f3414bdc5f1f85e8-t.webp",
+          "splitup-X-16.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "splitup",
+      "id": "LI-26",
+      "platform": "LI",
+      "date": "2026-12-29",
+      "time": "8-10 am",
+      "title": "A PDF in 10 languages needs 5 font families",
+      "text": "📄 Splitup is in 10 languages. Its PDF export needed 5 font families to keep up.\n\nA phone can draw almost any script you throw at it. A PDF library can't. It only draws the letters in the font you hand it, and a missing letter becomes a small empty box. Export a Hindi report with a Latin font and you get a page of boxes. Very minimalist. Very useless.\n\nSo the export picks its font from the app's language:\n• Noto Sans for English, Spanish, French, Italian and Russian\n• Noto Sans Arabic for Arabic and Urdu\n• Noto Sans Devanagari for Hindi\n• Noto Sans Bengali for Bengali\n• Noto Sans SC for Chinese\n\nEach comes in regular and bold, so that's 10 font files. A few more details:\n• Arabic and Urdu also flip the whole page to right to left, so the report reads the way the language does.\n• The fonts load the first time you export and stay loaded after that, so the app doesn't pay for them at startup.\n• One family everywhere means the report looks like the same app in every language, just with different letters.\n\nTranslating the strings is half of localisation. The other half is finding every place the app draws text that the phone doesn't draw for you.\n\n#BuildInPublic #Flutter #Localization",
+      "alt": {
+        "summary": "Five PDF report thumbnails fanned out on a yellow Splitup card, the same layout in English, Arabic (right to left), Hindi, Bengali and Chinese, each labelled with its Noto font. A sixth, crossed out, shows a page of empty boxes. Text: 10 languages. 5 fonts. 0 boxes.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "Facts from lib/utils/export_data/pdf_writer.dart. The font follows the app language, so don't claim it mixes scripts in one report.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/236e393934d6db72.webp",
+          "img/236e393934d6db72-t.webp",
+          "splitup-LI-26.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "splitup",
+      "id": "X-17",
+      "platform": "X",
+      "date": "2026-12-29",
+      "time": "12-2 pm",
+      "title": "A PDF in 10 languages needs 5 font families",
+      "text": "📄 Splitup speaks 10 languages, so its PDF export carries 5 Noto font families: Latin and Cyrillic, Arabic, Devanagari, Bengali and Chinese.\n\nA PDF only draws the letters you give it. Wrong font, page of empty boxes.\n\nArabic and Urdu also flip the page right to left.",
+      "alt": {
+        "summary": "Five PDF report thumbnails fanned out on a yellow Splitup card, the same layout in English, Arabic (right to left), Hindi, Bengali and Chinese, each labelled with its Noto font. A sixth, crossed out, shows a page of empty boxes. Text: 10 languages. 5 fonts. 0 boxes.",
+        "slides": []
+      },
+      "status": "planned",
+      "warn": true,
+      "note": "X version of LI-26. Facts from lib/utils/export_data/pdf_writer.dart. The font follows the app language, so don't claim it mixes scripts in one report.",
+      "posted": "",
+      "carousel": false,
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "images": [
+        [
+          "img/236e393934d6db72.webp",
+          "img/236e393934d6db72-t.webp",
+          "splitup-X-17.jpg"
+        ]
+      ]
     }
   ],
-  "built": "4 Dec 2026, 23:44 IST"
+  "built": "5 Dec 2026, 00:20 IST"
 }
