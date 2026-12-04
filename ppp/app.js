@@ -3,13 +3,14 @@
     'use strict';
 
     var E = window.PPPEngine;
+    // pages.dev first: it has the day's rates, while jsDelivr's @latest copy can lag a day or two.
     var FX_URLS = [
-        'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json',
-        'https://latest.currency-api.pages.dev/v1/currencies/usd.min.json'
+        'https://latest.currency-api.pages.dev/v1/currencies/usd.min.json',
+        'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json'
     ];
     var FX_TTL = 12 * 60 * 60 * 1000; // one fetch per visitor per 12 hours
     var STORE_KEY = 'ppp.settings';
-    var RATES_KEY = 'ppp.rates.v2';
+    var RATES_KEY = 'ppp.rates.v3';
 
     var $ = function (id) { return document.getElementById(id); };
     var regionNames = (function () {
@@ -55,12 +56,12 @@
         } catch (e) { }
         var tryUrl = function (i) {
             if (i >= FX_URLS.length) return Promise.reject(new Error('no live rates'));
-            // jsDelivr lets browsers keep @latest for 7 days, so always revalidate; FX_TTL is our own limit.
+            // jsDelivr (the fallback) lets browsers keep @latest for 7 days, so always revalidate; FX_TTL is our own limit.
             return getJSON(FX_URLS[i], 'no-cache').then(function (j) {
                 var usd = {};
                 needed.forEach(function (c) { if (j.usd[c.toLowerCase()]) usd[c] = j.usd[c.toLowerCase()]; });
                 usd.USD = 1;
-                var out = { date: j.date, source: 'fawazahmed0/currency-api via ' + (i === 0 ? 'jsDelivr' : 'Cloudflare Pages'), usd: usd, live: true, fetched: Date.now() };
+                var out = { date: j.date, source: 'fawazahmed0/currency-api via ' + (i === 0 ? 'Cloudflare Pages' : 'jsDelivr'), usd: usd, live: true, fetched: Date.now() };
                 try { localStorage.setItem(RATES_KEY, JSON.stringify(out)); } catch (e) { }
                 return out;
             }).catch(function () { return tryUrl(i + 1); });
@@ -367,8 +368,11 @@
         var age = (Date.now() - new Date(fx.date + 'T00:00:00Z').getTime()) / 86400000;
         $('ppp-fx').innerHTML = 'Exchange rates from ' + esc(fx.source) + ', dated ' + esc(fx.date) +
             (age > 3 ? ' <strong class="ppp-warn">(more than 3 days old)</strong>' : '') +
-            '. PPP data built ' + esc(data.built) + '.';
-        document.querySelectorAll('[data-ppp-built]').forEach(function (el) { el.textContent = data.built; });
+            '. PPP data built ' + esc(data.built) +
+            (data.checked && data.checked !== data.built ? ', checked against the World Bank ' + esc(data.checked) : '') + '.';
+        document.querySelectorAll('[data-ppp-built]').forEach(function (el) {
+            el.textContent = data.built + (data.checked && data.checked !== data.built ? ', checked ' + data.checked : '');
+        });
         document.querySelectorAll('[data-ppp-count]').forEach(function (el) { el.textContent = data.countries.length; });
         document.querySelectorAll('[data-ppp-apple]').forEach(function (el) { el.textContent = data.countries.filter(function (c) { return c.apple; }).length; });
         document.querySelectorAll('[data-ppp-play]').forEach(function (el) { el.textContent = data.countries.filter(function (c) { return c.play; }).length; });

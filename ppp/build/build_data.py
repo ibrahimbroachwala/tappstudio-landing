@@ -3,6 +3,11 @@
 
     python3 ppp/build/build_data.py APPLE_PLAN.csv PLAY_PLAN.csv IMF_FOLDER
     python3 ppp/build/build_data.py --rates-only
+    python3 ppp/build/build_data.py --check
+
+--check compares the saved World Bank ratios with the API's current figures. If none changed it
+stamps today as "checked" in countries.json and refreshes rates.json; if any changed it lists them
+and you rebuild in full.
 
 The two CSVs are `plan` outputs of a store pricing script (columns: store, product, region,
 currency, ...): they give every App Store territory (ISO 3166 alpha-3) and Google Play region
@@ -100,7 +105,32 @@ def write_rates(countries: list[dict]) -> None:
     print(f"rates.json: {rates['date']}")
 
 
+def check() -> None:
+    """Stamps "checked" if the World Bank ratios in countries.json still match the API."""
+    data = json.loads((OUT / "countries.json").read_text())
+    print("Fetching World Bank data...")
+    ppp, fx = wb_indicator("PA.NUS.PPP"), wb_indicator("PA.NUS.FCRF")
+    changed = []
+    for c in data["countries"]:
+        if c["src"] != "WB":
+            continue
+        a3 = "XKX" if c["a3"] == "XKS" else c["a3"]
+        years = sorted(set(ppp.get(a3, {})) & set(fx.get(a3, {})))
+        now = (years[-1], round(ppp[a3][years[-1]] / fx[a3][years[-1]], 3)) if years else None
+        if now != (c["year"], c["ratio"]):
+            changed.append(f"{c['a2']}: {c['year']} {c['ratio']} -> {now}")
+    if changed:
+        sys.exit("World Bank figures changed; rebuild in full:\n  " + "\n  ".join(changed))
+    data["checked"] = dt.date.today().isoformat()
+    (OUT / "countries.json").write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False))
+    print(f"No World Bank changes since {data['built']}; checked {data['checked']}")
+    write_rates(data["countries"])
+
+
 def main() -> None:
+    if sys.argv[1:] == ["--check"]:
+        check()
+        return
     if sys.argv[1:] == ["--rates-only"]:
         write_rates(json.loads((OUT / "countries.json").read_text())["countries"])
         return
