@@ -8412,6 +8412,32 @@
     },
     {
       "brand": "nasab",
+      "id": "X-24",
+      "platform": "X",
+      "date": "2026-12-09",
+      "time": "8-10 am",
+      "status": "planned",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "How Nasab knows he's your second cousin",
+      "text": "Nasab never stores the word \"cousin\". 🌳\n\nOnly two links: parent and spouse. The rest is worked out from your closest shared ancestor:\n\nUp 1, down 0: parent\nUp 2, down 1: aunt or uncle\nUp 3, down 3: second cousin\n\nThe family auntie does this in her head. I had to write code. 😄",
+      "alt": {
+        "summary": "Nasab build log card: 'Nasab never stores the word cousin.' A four-generation tree: great-grandparents, marked with a gold star, at the top; Grandfather and his brother; Father and his son; You and Sana, his daughter. A gold path walks up 3 from You and down 3 to Sana. The verdict: up 3, down 3 from the closest shared ancestor, your second cousin.",
+        "slides": []
+      },
+      "note": "X version of LI-21. Facts checked against lib/features/tree/presentation/utils/kinship_labeler.dart on 10 Nov 2026.",
+      "images": [
+        [
+          "img/0ba364ea94ace429.webp",
+          "img/0ba364ea94ace429-t.webp",
+          "nasab-X-24.jpg"
+        ]
+      ],
+      "reply": "Nasab is on iOS and Android:\nhttps://nasab.tappstudio.in"
+    },
+    {
+      "brand": "nasab",
       "id": "RD-01",
       "platform": "RD",
       "date": "2026-11-18",
@@ -10622,7 +10648,7 @@
       "kind": "reel",
       "video": [
         "",
-        "img/36ec6ba69e268549.webp",
+        "img/5327ec355f1156a2.webp",
         "mydeen-R02.mp4"
       ],
       "platform": "IG",
@@ -10646,7 +10672,7 @@
       "kind": "reel",
       "video": [
         "",
-        "img/36ec6ba69e268549.webp",
+        "img/5327ec355f1156a2.webp",
         "mydeen-R02.mp4"
       ],
       "platform": "YT",
@@ -11552,5 +11578,5 @@
       "note": "Reel is built (misbaha-R39.mp4, 81.8 s, bead-arc series, olive wood beads and the pink double tassel, counted to 100 at 0.75 s a count; cover at count 53). Check the Arabic (ٱلْحَمْدُ لِلَّهِ) before posting. Files are in tappStudio Drive/Reels/Misbaha/misbaha-R39. Use misbaha-R39-nomusic.mp4 for a licensed IG sound, and set the cover to cover.png."
     }
   ],
-  "built": "5 Dec 2026, 19:10 IST"
+  "built": "7 Dec 2026, 13:45 IST"
 }
