@@ -7342,7 +7342,7 @@
       "brand": "splitup",
       "id": "LI-17",
       "platform": "LI",
-      "date": "2026-12-01",
+      "date": "2026-12-09",
       "time": "8-10 am",
       "title": "My app's nudges have a cooldown",
       "text": "🔔 Splitup sends two notifications on its own. Most of the code is about when not to send them.\n\n1️⃣ The settle-up nudge. If you've had an open balance in a group for 2 days, you get one evening notification (7 pm, your time) about the biggest payment you're part of. After that, nothing for 7 days in that group, however long the balance stays open. Settle up and the pending one is cancelled.\n\n2️⃣ The invite nudge. You made a group and 24 hours later nobody else has joined. One reminder. It's cancelled the moment a second person with an account joins. Members you only added by name don't count.\n\nThe rules behind both:\n• They're scheduled on the phone itself, not pushed from a server. There's no job somewhere nagging you.\n• They only exist if notifications are already allowed. The scheduling code never asks for permission itself.\n• Each group has one fixed notification id, so scheduling again replaces the old one instead of stacking a second.\n• The cooldown is per group, so a busy trip doesn't silence your flat.\n\nThe first version of any reminder is easy. The version people keep switched on is the one that knows when to shut up.\n\nA reminder that comes every day isn't a reminder. It's a flatmate. 😄\n\n#BuildInPublic #ProductDesign #Flutter",
@@ -7420,7 +7420,7 @@
       "brand": "splitup",
       "id": "LI-20",
       "platform": "LI",
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "time": "8-10 am",
       "title": "A group code you can read over a phone call",
       "text": "🔑 Joining a Splitup group takes a 6-character code. Small thing, five small decisions.\n\n1️⃣ 34 characters, not 36. No letter O and no zero, because they look the same when read out or typed from a screenshot.\n2️⃣ Six characters from 34 is about 1.5 billion combinations. Short enough to say over a call, too many to guess your way into someone's group.\n3️⃣ It's generated with a cryptographic random source, not the usual random(), because this code is what lets a stranger in.\n4️⃣ Typed in lowercase? Still works. The app also matches the uppercase version.\n5️⃣ Joining is safe to repeat. If your connection drops after the server already added you, the retry answers \"already a member\" and the app treats that as success instead of an error.\n\nThe fifth one matters most. On a trip, people join from airport wifi. A join that fails halfway and then scolds you for trying again is a quick way to lose a new user.\n\nAnything a person has to copy by hand should be designed for tired thumbs.\n\n#BuildInPublic #Supabase #Flutter",
@@ -10261,7 +10261,7 @@
       "brand": "kadak",
       "platform": "LI",
       "id": "LI-36",
-      "date": "2026-12-01",
+      "date": "2026-12-10",
       "time": "6-8 pm IST",
       "status": "ready",
       "title": "The pop-up tapri got its own street",
@@ -10287,7 +10287,7 @@
       "brand": "kadak",
       "platform": "LI",
       "id": "LI-37",
-      "date": "2026-12-02",
+      "date": "2026-12-13",
       "time": "6-8 pm IST",
       "status": "ready",
       "title": "Someone paid for my game",
@@ -10732,7 +10732,7 @@
     },
     {
       "brand": "kadak",
-      "date": "2026-12-04",
+      "date": "2026-12-16",
       "status": "ready",
       "warn": false,
       "posted": "",
@@ -10888,7 +10888,7 @@
     },
     {
       "brand": "kadak",
-      "date": "2026-12-07",
+      "date": "2026-12-19",
       "status": "ready",
       "warn": false,
       "posted": "",
@@ -10940,7 +10940,7 @@
     },
     {
       "brand": "kadak",
-      "date": "2026-12-08",
+      "date": "2026-12-22",
       "status": "ready",
       "warn": false,
       "posted": "",
@@ -11046,7 +11046,7 @@
       "brand": "splitup",
       "id": "LI-23",
       "platform": "LI",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "time": "8-10 am",
       "title": "What the app says when your offline edit loses",
       "text": "🤝 Offline-first apps have a polite problem: sometimes your change loses, and you weren't even looking.\n\nIn Splitup you can edit an expense with no signal. When the phone reconnects, one of four things happens to that edit, and three of them need a message.\n\n1️⃣ It goes through. Silence. Nobody needs a toast for things working.\n2️⃣ Someone else edited the same expense first. The first change to reach the server wins, so yours is dropped and you see: \"Your edit to \"Dinner\" wasn't saved. Someone else changed it first, so their version is kept.\"\n3️⃣ Someone deleted it while you were editing. A delete beats an edit: \"\"Dinner\" was deleted. Another member deleted it before your changes synced.\"\n4️⃣ You weren't allowed to make it. Only the payer or the group admin can change an expense, so the server refuses and the app puts the old version back: \"Couldn't save your change to \"Dinner\".\"\n\nTwo smaller rules that save a lot of confusion:\n• If you edit the expense again while the first upload is still on its way, the newer edit survives. The server's answer to the old upload doesn't overwrite it.\n• An upload that fails for what might be a passing reason (a timeout, a deploy) is retried up to 5 times before the app gives up and rolls it back.\n\nEvery message names the expense. \"Sync conflict\" tells you nothing. \"Dinner\" tells you exactly where to look.\n\nA conflict you're told about is an inconvenience. One you find a week later is an argument. 😅\n\n#BuildInPublic #Flutter #OfflineFirst",
@@ -11072,7 +11072,7 @@
       "brand": "splitup",
       "id": "X-14",
       "platform": "X",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "time": "12-2 pm",
       "title": "What the app says when your offline edit loses",
       "text": "✈️ Edit a Splitup expense offline and, when you reconnect:\n\n• someone edited it first: their version wins, and you're told\n• someone deleted it: a delete beats an edit, and you're told\n• you weren't allowed: the old version comes back, and you're told\n\nWorking fine gets no message at all.",
@@ -11098,7 +11098,7 @@
       "brand": "splitup",
       "id": "LI-24",
       "platform": "LI",
-      "date": "2026-12-22",
+      "date": "2026-12-21",
       "time": "8-10 am",
       "title": "One invite link, two kinds of phone",
       "text": "🔗 Every Splitup group has an invite link like splitup.tappstudio.in/join?code=K7M2QX. What it does depends on one thing: is the app already on the phone?\n\n📲 App installed: iOS and Android check that splitup.tappstudio.in belongs to Splitup and open the app directly. The browser never shows up. The Join Group box appears with the code already filled in.\n\nThe small details behind that:\n• It works whether the app was closed or sitting in the background. Those are two different ways a link arrives, and both are handled.\n• The code is turned to capitals, so a link someone retyped in lowercase still works.\n• Once the join box has used the code, it's cleared, so the box doesn't pop up again every time the screen redraws.\n• Other links that come into the app, like the sign-in callback, are ignored by this code.\n\n🌐 App not installed: the link opens a tiny web page that only checks for iPhone or Android and sends you to the right store. A laptop goes to the website.\n\nOne choice I made on purpose: that page doesn't read or store the code. Carrying it through the store install (\"deferred deep linking\") usually means a third-party SDK or matching phones by fingerprint, and I didn't want either in a money app. So after installing, you tap the link once more, or type the 6 characters.\n\nOne extra tap is cheaper than one more SDK quietly getting to know your friends' phones. 🕵️\n\n#BuildInPublic #Flutter #Privacy",
@@ -11124,7 +11124,7 @@
       "brand": "splitup",
       "id": "X-15",
       "platform": "X",
-      "date": "2026-12-22",
+      "date": "2026-12-21",
       "time": "12-2 pm",
       "title": "One invite link, two kinds of phone",
       "text": "🔗 A Splitup invite link opens the app straight into Join Group, with the code filled in.\n\nNo app yet? A tiny page sends you to the right store.\n\nThat page never reads or stores the code. No fingerprinting, no tracking SDK. After installing, you tap the link once more.",
@@ -11202,7 +11202,7 @@
       "brand": "splitup",
       "id": "LI-26",
       "platform": "LI",
-      "date": "2026-12-29",
+      "date": "2026-12-25",
       "time": "8-10 am",
       "title": "A PDF in 10 languages needs 5 font families",
       "text": "📄 Splitup is in 10 languages. Its PDF export needed 5 font families to keep up.\n\nA phone can draw almost any script you throw at it. A PDF library can't. It only draws the letters in the font you hand it, and a missing letter becomes a small empty box. Export a Hindi report with a Latin font and you get a page of boxes. Very minimalist. Very useless.\n\nSo the export picks its font from the app's language:\n• Noto Sans for English, Spanish, French, Italian and Russian\n• Noto Sans Arabic for Arabic and Urdu\n• Noto Sans Devanagari for Hindi\n• Noto Sans Bengali for Bengali\n• Noto Sans SC for Chinese\n\nEach comes in regular and bold, so that's 10 font files. A few more details:\n• Arabic and Urdu also flip the whole page to right to left, so the report reads the way the language does.\n• The fonts load the first time you export and stay loaded after that, so the app doesn't pay for them at startup.\n• One family everywhere means the report looks like the same app in every language, just with different letters.\n\nTranslating the strings is half of localisation. The other half is finding every place the app draws text that the phone doesn't draw for you.\n\n#BuildInPublic #Flutter #Localization",
@@ -11228,7 +11228,7 @@
       "brand": "splitup",
       "id": "X-17",
       "platform": "X",
-      "date": "2026-12-29",
+      "date": "2026-12-25",
       "time": "12-2 pm",
       "title": "A PDF in 10 languages needs 5 font families",
       "text": "📄 Splitup speaks 10 languages, so its PDF export carries 5 Noto font families: Latin and Cyrillic, Arabic, Devanagari, Bengali and Chinese.\n\nA PDF only draws the letters you give it. Wrong font, page of empty boxes.\n\nArabic and Urdu also flip the page right to left.",
@@ -11720,7 +11720,566 @@
       "title": "Amber at the oasis: Alhamdulillah to 100 (Reel)",
       "text": "After the thirst: Alhamdulillah, 100 times.\n\nAmber beads, a brown tassel and a desert pool. A drop falls with every count, something grows at the water's edge, and at 100 the birds come down to drink.\n\nMisbaha is on iOS and Android. Link in bio.\n\n#misbaha #tasbih #alhamdulillah #dhikr #prayerbeads",
       "note": "Reel is built (misbaha-R42.mp4, 81.8 s, bead-arc series, amber beads and the brown tassel, counted to 100 at 0.75 s a count; cover at count 53). Check the Arabic (ٱلْحَمْدُ لِلَّهِ) before posting. Files are in tappStudio Drive/Reels/Misbaha/misbaha-R42. Use misbaha-R42-nomusic.mp4 for a licensed IG sound, and set the cover to cover.png."
+    },
+    {
+      "brand": "mydeen",
+      "platform": "LI",
+      "id": "LI-01",
+      "date": "2026-12-11",
+      "time": "8-10 am",
+      "status": "ready",
+      "title": "Every Amal is an island",
+      "text": "My Deen's home screen used to be a checklist. Tick Fajr, tick Quran, tick sadaqah. It worked, and it felt like doing homework. ⛵\n\nIn 3.6 every Amal you track is an island on a small sea. You sail your ship out, dock, and check in. The rules underneath are the same; how it feels is not.\n\nThe island is the streak, drawn:\n🏝️ A new habit starts as a 12 m island\n🌴 It grows to 22 m at a 100-day streak, about two ship lengths\n🌴 Palms appear at 3, 7, 30 and 100 days, up to five\n⛵ Miss a day and the island stays, it just stops growing\n\nA number like \"21 days\" is easy to ignore. An island you watched grow from a sandbar is harder to abandon.\n\nThe ship itself is bought with Amal Points, so the sea also answers \"what did all those check-ins add up to?\" A boat. Sometimes a very small boat. 🚣",
+      "alt": {
+        "summary": "A My Deen post on a blue field: 'Every Amal is an island. Sail there, dock, check in.' A phone shows a ship on a blue sea, docked at an island named Quran Tilawat, with a card 'Quran Tilawat +1 Amal Points'.",
+        "slides": []
+      },
+      "note": "Island sizes and palm tiers from lib/pages/sailing/sailing_world.dart (islandTierFor, 12 m to 22 m).",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/9a6d0a57bc222ef2.webp",
+          "img/9a6d0a57bc222ef2-t.webp",
+          "mydeen-LI-01.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on iPhone and Android: https://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "X",
+      "id": "X-01",
+      "date": "2026-12-11",
+      "time": "12-2 pm",
+      "status": "ready",
+      "title": "Every Amal is an island",
+      "text": "My Deen 3.6 turned the habit checklist into a sea. 🏝️\n\nEvery Amal is an island. A new one is 12 m wide; at a 100-day streak it's 22 m, with five palms.\n\nSame streak maths underneath. It's just harder to abandon an island you watched grow from a sandbar.",
+      "alt": {
+        "summary": "A My Deen post on a blue field: 'Every Amal is an island. Sail there, dock, check in.' A phone shows a ship on a blue sea, docked at an island named Quran Tilawat, with a card 'Quran Tilawat +1 Amal Points'.",
+        "slides": []
+      },
+      "note": "X version of LI-01.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/9a6d0a57bc222ef2.webp",
+          "img/9a6d0a57bc222ef2-t.webp",
+          "mydeen-X-01.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on the App Store and Google Play:\nhttps://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "LI",
+      "id": "LI-02",
+      "date": "2026-12-14",
+      "time": "8-10 am",
+      "status": "ready",
+      "title": "I removed every ad",
+      "text": "My Deen 3.6 has no ads. Not a smaller banner, not \"fewer ads\". None, anywhere in the app. 🚫\n\nA prayer tracker is a strange place for an ad. You open it right before or after Namaz. The screen is about Fajr, Qaza, Quran. Then a banner for a mobile game slides in under your Isha time. It never fit, and I never liked it.\n\nWhat pays for the app now:\n⛵ My Deen PRO: 7 of the 28 ships, rare paints, unlimited Amal and your full yearly history\n🆓 The free tier got bigger, not smaller: free accounts now hold 5 Amal\n\nNothing about worship is behind the paywall. Namaz tracking, Qaza, streaks, salaat times and the Hijri calendar are free. PRO is boats and paint and more room.\n\nIt is a bet that people will pay for a nicer ship more willingly than they'll put up with ads. If it's wrong, at least it's wrong quietly. 🤫",
+      "alt": {
+        "summary": "A My Deen post on a dark walnut field: 'No ads. Anywhere.' with 'My Deen 3.6 dropped every ad. PRO ships pay the bills now.' A phone shows the namaz home screen and the boat mascot cheers with a bubble 'Ads: 0'.",
+        "slides": []
+      },
+      "note": "The 'why' is in my voice: check it reads like you. PRO contents from store copy panel 10.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/937068eeedea05a9.webp",
+          "img/937068eeedea05a9-t.webp",
+          "mydeen-LI-02.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on iPhone and Android: https://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "X",
+      "id": "X-02",
+      "date": "2026-12-14",
+      "time": "12-2 pm",
+      "status": "ready",
+      "title": "I removed every ad",
+      "text": "My Deen is ad-free now. 🚫\n\nA banner for a mobile game under your Isha time never fit.\n\nPRO pays for it instead: 7 of the 28 ships, rare paints, unlimited Amal. Namaz, Qaza, streaks and salaat times stay free.",
+      "alt": {
+        "summary": "A My Deen post on a dark walnut field: 'No ads. Anywhere.' with 'My Deen 3.6 dropped every ad. PRO ships pay the bills now.' A phone shows the namaz home screen and the boat mascot cheers with a bubble 'Ads: 0'.",
+        "slides": []
+      },
+      "note": "X version of LI-02.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/937068eeedea05a9.webp",
+          "img/937068eeedea05a9-t.webp",
+          "mydeen-X-02.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on the App Store and Google Play:\nhttps://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "LI",
+      "id": "LI-03",
+      "date": "2026-12-17",
+      "time": "8-10 am",
+      "status": "ready",
+      "title": "A leaderboard that hides deeds",
+      "text": "My Deen has a weekly leaderboard, which sounds like a bad idea for an app about worship. 🏆\n\nThe obvious version is a list: who prayed Tahajjud, who read the most Quran, who gave sadaqah. That turns private Ibadah into a show. So the board only ever shows one number.\n\nHow it works:\n🔢 Each check-in earns Amal Points. Namaz: Imamat 4, Ada 2, Qaza 1\n🙈 The board shows your name, your ship and your points. Never which deeds made them\n🚢 Your ship sails next to your name, so the fun part is the boat, not the deed\n📅 The week runs Friday to Thursday, then the board starts again\n\nNobody can tell whether your 300 points came from Fajr in jamaat or from a lot of small Amal. The only person who knows is you, which is roughly how it should be.\n\nIt also means the person at the top might just own a very fast-looking dhow. 🛶",
+      "alt": {
+        "summary": "A My Deen post on a navy field: 'A leaderboard that hides deeds. Only Amal Points show. Never which deeds you did.' A phone shows ships racing on a harbour sea with names and points.",
+        "slides": []
+      },
+      "note": "Week boundary from lib/pages/leaderboard/leaderboard_week.dart (Friday). Points from v3.0.1 notes.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/196a1dd6ca893ea6.webp",
+          "img/196a1dd6ca893ea6-t.webp",
+          "mydeen-LI-03.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on iPhone and Android: https://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "X",
+      "id": "X-03",
+      "date": "2026-12-17",
+      "time": "12-2 pm",
+      "status": "ready",
+      "title": "A leaderboard that hides deeds",
+      "text": "A weekly leaderboard in a worship app, done carefully. 🏆\n\nIt shows your name, your ship and your Amal Points. Never which deeds earned them.\n\nNobody knows if your 300 points were Fajr in jamaat or a lot of small Amal. Only you do.",
+      "alt": {
+        "summary": "A My Deen post on a navy field: 'A leaderboard that hides deeds. Only Amal Points show. Never which deeds you did.' A phone shows ships racing on a harbour sea with names and points.",
+        "slides": []
+      },
+      "note": "X version of LI-03.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/196a1dd6ca893ea6.webp",
+          "img/196a1dd6ca893ea6-t.webp",
+          "mydeen-X-03.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on the App Store and Google Play:\nhttps://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "LI",
+      "id": "LI-04",
+      "date": "2026-12-20",
+      "time": "8-10 am",
+      "status": "ready",
+      "title": "28 ships instead of badges",
+      "text": "Most habit apps reward you with badges. My Deen 3.6 rewards you with boats. ⛵\n\nThe Shipyard has 28 traditional ships, smallest and cheapest first, all bought with Amal Points:\n🚣 Rowing boat: free, everyone starts here\n🛶 Hori canoe 20, Shasha 40, Zarook 120\n⛵ Sambuk 360, Jalibut 490, Battil 560\n🚢 Boom 1,220, Royal dhow 2,100, Safina 2,300\n\nEvery 4th ship is PRO, so 21 of 28 are free to earn. Then you paint the hull, the sail and the flag.\n\nWhy ships: a badge is earned once and then sits in a drawer. A ship is something you spend on, choose, and see every time you open the sea. And the names come from real boats of the Arabian Sea and Indian Ocean, which is a nicer thing to collect than \"7-Day Streak II\".\n\nThe price curve was the hard part. The first ship has to feel close, and the Safina has to feel like months of steady Amal. At five Namaz a day prayed on time, that's most of a year. 🧭",
+      "alt": {
+        "summary": "A My Deen post on a sand field: '28 ships, no badges. Amal Points buy traditional ships, from a rowing boat to a Safina.' A phone shows the Shipyard with a Jalibut and a card '1,284 Amal Points to spend'.",
+        "slides": []
+      },
+      "note": "Ship names and costs from lib/pages/shipyard/fleet_catalog.dart. 'Most of a year' assumes ~5 Ada a day (10 pts): 2,300 pts is about 230 days. Edit if you'd rather not give a time.",
+      "warn": true,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/33b9266a68dcd89e.webp",
+          "img/33b9266a68dcd89e-t.webp",
+          "mydeen-LI-04.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on iPhone and Android: https://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "X",
+      "id": "X-04",
+      "date": "2026-12-20",
+      "time": "12-2 pm",
+      "status": "ready",
+      "title": "28 ships instead of badges",
+      "text": "My Deen rewards Amal with boats, not badges. ⛵\n\n28 traditional ships: a free rowing boat up to a Safina at 2,300 Amal Points. 21 are free to earn, every 4th is PRO.\n\nNicer to collect than \"7-Day Streak II\".",
+      "alt": {
+        "summary": "A My Deen post on a sand field: '28 ships, no badges. Amal Points buy traditional ships, from a rowing boat to a Safina.' A phone shows the Shipyard with a Jalibut and a card '1,284 Amal Points to spend'.",
+        "slides": []
+      },
+      "note": "X version of LI-04.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/33b9266a68dcd89e.webp",
+          "img/33b9266a68dcd89e-t.webp",
+          "mydeen-X-04.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on the App Store and Google Play:\nhttps://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "LI",
+      "id": "LI-05",
+      "date": "2026-12-23",
+      "time": "8-10 am",
+      "status": "ready",
+      "title": "Missed Namaz wait in one list",
+      "text": "When you miss a Namaz in My Deen, it doesn't turn red. It goes into one list called Pending Namaz and waits there until you pray it as Qaza. 🕰️\n\nThe first version stored that list. Every missed Namaz was its own document in the database. Sounds reasonable until you do the maths:\n📦 600,000+ pending Namaz documents\n💸 About 77% of the database storage bill\n🧮 And almost all of it could be worked out from data the app already had\n\nSo now the list is calculated, not stored. The app knows which days you checked in and which Namaz you prayed as Qaza. Anything missing since your start date is pending. Check it in from that list and it counts as Qaza, 1 Amal Point.\n\nThe user sees the same list. The database lost hundreds of thousands of documents. The best kind of migration is the one nobody notices. 🧹",
+      "alt": {
+        "summary": "A My Deen post on a terracotta field: 'Missed Namaz wait in one list. Until you pray them as Qaza. No red marks.' A phone shows the Pending namaz screen with a count of pending Fajr, Zuhr, Asr, Maghrib and Isha.",
+        "slides": []
+      },
+      "note": "Numbers from PENDING_NAMAZ_RUNBOOK.md in the MyDeen repo (600k+ docs, ~77% of storage). Check you're happy sharing them.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/f1932af04307c7e6.webp",
+          "img/f1932af04307c7e6-t.webp",
+          "mydeen-LI-05.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on iPhone and Android: https://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "X",
+      "id": "X-05",
+      "date": "2026-12-23",
+      "time": "12-2 pm",
+      "status": "ready",
+      "title": "Missed Namaz wait in one list",
+      "text": "Missed Namaz in My Deen wait in one list until you pray them as Qaza. 🕰️\n\nIt used to be stored: 600,000+ documents, about 77% of the storage bill.\n\nNow it's calculated from check-ins the app already has. Same list. Much smaller database.",
+      "alt": {
+        "summary": "A My Deen post on a terracotta field: 'Missed Namaz wait in one list. Until you pray them as Qaza. No red marks.' A phone shows the Pending namaz screen with a count of pending Fajr, Zuhr, Asr, Maghrib and Isha.",
+        "slides": []
+      },
+      "note": "X version of LI-05.",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/f1932af04307c7e6.webp",
+          "img/f1932af04307c7e6-t.webp",
+          "mydeen-X-05.jpg"
+        ]
+      ],
+      "reply": "My Deen is free on the App Store and Google Play:\nhttps://mydeen.tappstudio.in"
+    },
+    {
+      "brand": "mydeen",
+      "platform": "IG",
+      "id": "IG-03",
+      "date": "2026-12-09",
+      "time": "7:00 pm IST",
+      "status": "ready",
+      "title": "Rajab has begun",
+      "text": "Rajab has begun. 🌙\n\n1 Rajab 1448 is today, Wednesday 9 December (Misri calendar). Rajab is one of the four sacred months.\n\n\"Indeed, the number of months with Allah is twelve months in the register of Allah from the day He created the heavens and the earth; of these, four are sacred.\"\nSurah At-Tawbah 9:36 (Saheeh International)\n\nDays to mark this month:\n🌙 1 Rajab, Pehli Tareekh Rozu: Wed 9 Dec\n✨ 13 Rajab, Milaad of Amir al-Mumineen Ali: Mon 21 Dec\n🌕 13 to 15 Rajab, Ayyam ul Biz Rozu: 21 to 23 Dec\n🌌 26 Rajab, Laylat al-Meraj: the night of Sun 3 Jan\n🕊️ 27 Rajab, Yawm al-Mab'ath Rozu: Mon 4 Jan\n\nAnd every day: Namaz on time, Astaghfirullah 100 times, a few pages of Quran, a little sadaqah, and one Qaza from the pending list.\n\nAdd each one as an Amal in My Deen and check in daily. Rajab Mubarak 🤍\n\nMy Deen: free on iPhone and Android, link in bio.\n\n#Rajab #Rajab1448 #SacredMonths #Ibadah #MyDeen #Namaz #Salah #Amal #Muslim",
+      "alt": {
+        "summary": "Six slides for the start of Rajab: the date, Quran 9:36, the days to mark, a daily amal list, tracking it in My Deen, and Rajab Mubarak.",
+        "slides": [
+          "A navy night field with a crescent: 'Rajab has begun. 1 Rajab 1448 · Wed 9 Dec 2026 (Misri)', the boat mascot below and a faint Arabic 'Rajab'.",
+          "'One of the four sacred months' over a card with Surah At-Tawbah 9:36 in Arabic and English (Saheeh International).",
+          "'Days to mark in Rajab': 1 Pehli Tareekh Rozu Wed 9 Dec; 13 Milaad of Amir al-Mumineen Mon 21 Dec; 13 to 15 Ayyam ul Biz Rozu 21 to 23 Dec; 26 Laylat al-Meraj Sun 3 Jan; 27 Yawm al-Mab'ath Rozu Mon 4 Jan.",
+          "'Every day this month': Namaz on time, Istighfar 100 times, Quran a few pages, Sadaqah, one Pending Qaza a day.",
+          "'Track it in My Deen. Add each one as an Amal and check in.' A phone shows the New amal sheet with suggestions like Roza, Dhikr and Sadaqah.",
+          "'Rajab Mubarak. May Allah let us reach Ramadan.' The boat mascot under a crescent."
+        ]
+      },
+      "note": "Days and names from the app's own assets/data/miqaat_rajab.json, dated for 1448 Misri (1 Rajab = 9 Dec). Please check the dates.",
+      "warn": false,
+      "posted": "",
+      "carousel": true,
+      "images": [
+        [
+          "img/803b837334d6bdcf.webp",
+          "img/803b837334d6bdcf-t.webp",
+          "mydeen-IG-03-01.jpg"
+        ],
+        [
+          "img/e38d5cb214af6b6b.webp",
+          "img/e38d5cb214af6b6b-t.webp",
+          "mydeen-IG-03-02.jpg"
+        ],
+        [
+          "img/1e65a2f5de2f0f1c.webp",
+          "img/1e65a2f5de2f0f1c-t.webp",
+          "mydeen-IG-03-03.jpg"
+        ],
+        [
+          "img/d4ff6afef1c7cfa5.webp",
+          "img/d4ff6afef1c7cfa5-t.webp",
+          "mydeen-IG-03-04.jpg"
+        ],
+        [
+          "img/bd2acb96f1ccb116.webp",
+          "img/bd2acb96f1ccb116-t.webp",
+          "mydeen-IG-03-05.jpg"
+        ],
+        [
+          "img/35f57b5af9a39ec4.webp",
+          "img/35f57b5af9a39ec4-t.webp",
+          "mydeen-IG-03-06.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "mydeen",
+      "platform": "IG",
+      "id": "IG-04",
+      "date": "2026-12-10",
+      "time": "7:00 pm IST",
+      "status": "ready",
+      "title": "Two months to Ramadan",
+      "text": "Ramadan is two months away. 🌙\n\nRajab, then Sha'ban, then Ramadan. If you want a habit in Ramadan, start it now while it's small:\n\n1️⃣ Rajab: pick one small Amal and do it daily\n2️⃣ Sha'ban: keep it, add a second one\n🌙 Ramadan: both are already habits, so you build from there instead of starting from zero\n\nThe Prophet ﷺ said: \"The most beloved deed to Allah is the most regular and constant, even if it were little.\"\nSahih al-Bukhari 6464\n\nMy Deen: free on iPhone and Android, link in bio.\n\n#Ramadan #Rajab #Shaban #MyDeen #Namaz #Salah #Amal #Muslim",
+      "alt": {
+        "summary": "A terracotta My Deen card: 'Two months to Ramadan. Start now, so Ramadan isn't day one.' Three steps: Rajab, pick one small Amal and do it daily; Sha'ban, keep it and add a second one; Ramadan, both are habits by then.",
+        "slides": []
+      },
+      "note": "",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/225ac30bc4190f0c.webp",
+          "img/225ac30bc4190f0c-t.webp",
+          "mydeen-IG-04.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "mydeen",
+      "platform": "IG",
+      "id": "IG-05",
+      "date": "2026-12-11",
+      "time": "7:00 pm IST",
+      "status": "ready",
+      "title": "The all-new My Deen",
+      "text": "The all-new My Deen is here. ⛵\n\n🏝️ Every Amal is an island. Sail there, dock and check in. Each check-in earns Amal Points.\n🚢 The Shipyard: 28 traditional ships. Paint the hull, the sail and the flag.\n🏆 The weekly board shows only your Amal Points, never which deeds you did.\n🚫 And no ads, anywhere.\n\nYour streaks, check-ins and Hijri calendar are all still here. Update free from the App Store or Google Play, link in bio.\n\n#MyDeenApp #MyDeen #Namaz #Salah #Amal #Muslim",
+      "alt": {
+        "summary": "Five slides on the redesigned My Deen: the new home, islands, the Shipyard, the weekly board, and ad-free.",
+        "slides": [
+          "'The all-new My Deen. Every Amal now sets sail.' The namaz home screen with the boat mascot saying 'Ahoy!'.",
+          "'Every Amal is an island.' A ship docked at the Quran Tilawat island, +1 Amal Points.",
+          "'Build your own fleet. 28 traditional ships.' The Shipyard with 1,284 Amal Points to spend.",
+          "'Top the weekly board. Only your Amal Points show, never which deeds you did.' Ships racing with names and points.",
+          "'No ads. Update free.' The boat mascot on a green field."
+        ]
+      },
+      "note": "",
+      "warn": false,
+      "posted": "",
+      "carousel": true,
+      "images": [
+        [
+          "img/b53a000b88183b1c.webp",
+          "img/b53a000b88183b1c-t.webp",
+          "mydeen-IG-05-01.jpg"
+        ],
+        [
+          "img/590ced4dad1ca862.webp",
+          "img/590ced4dad1ca862-t.webp",
+          "mydeen-IG-05-02.jpg"
+        ],
+        [
+          "img/5334dc60c998bf5b.webp",
+          "img/5334dc60c998bf5b-t.webp",
+          "mydeen-IG-05-03.jpg"
+        ],
+        [
+          "img/dee43f892223a3e2.webp",
+          "img/dee43f892223a3e2-t.webp",
+          "mydeen-IG-05-04.jpg"
+        ],
+        [
+          "img/78096f97a775096d.webp",
+          "img/78096f97a775096d-t.webp",
+          "mydeen-IG-05-05.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "mydeen",
+      "platform": "IG",
+      "id": "IG-06",
+      "date": "2026-12-12",
+      "time": "7:00 pm IST",
+      "status": "ready",
+      "title": "Small deeds, every day",
+      "text": "Small deeds, every day. 🤍\n\nThe Prophet ﷺ said: \"The most beloved deed to Allah is the most regular and constant, even if it were little.\"\nSahih al-Bukhari 6464\n\nA 7-day ladder. Add one step a day and keep the ones before:\n1. One page of Quran\n2. Astaghfirullah 100 times\n3. Sadaqah, any amount\n4. One Namaz in jamaat\n5. Dhikr after every salah\n6. Call a relative\n7. Keep all six\n\nBy day 7 it's six small things, and none of them took long.\n\nMy Deen: free on iPhone and Android, link in bio.\n\n#SmallDeeds #Consistency #MyDeen #Namaz #Salah #Amal #Muslim",
+      "alt": {
+        "summary": "Four slides: small deeds every day, the hadith from Sahih al-Bukhari 6464, a 7-day ladder, and the My Deen streak screen.",
+        "slides": [
+          "'Small deeds, every day. Little, but daily, beats big once a month.' The boat mascot on cream.",
+          "'What Allah loves most' over the hadith: 'The most beloved deed to Allah is the most regular and constant, even if it were little.' Sahih al-Bukhari 6464.",
+          "'A 7-day ladder': one page of Quran, Astaghfirullah 100 times, sadaqah, one Namaz in jamaat, dhikr after every salah, call a relative, keep all six.",
+          "'Keep the streak going.' The Quran Tilawat streak screen: current 41 days, longest 58, and the last 100 days grid."
+        ]
+      },
+      "note": "",
+      "warn": false,
+      "posted": "",
+      "carousel": true,
+      "images": [
+        [
+          "img/9149fe1c2539c2e2.webp",
+          "img/9149fe1c2539c2e2-t.webp",
+          "mydeen-IG-06-01.jpg"
+        ],
+        [
+          "img/8cd69c1539a63dbb.webp",
+          "img/8cd69c1539a63dbb-t.webp",
+          "mydeen-IG-06-02.jpg"
+        ],
+        [
+          "img/46185493b522adc6.webp",
+          "img/46185493b522adc6-t.webp",
+          "mydeen-IG-06-03.jpg"
+        ],
+        [
+          "img/69472dcc4254f1af.webp",
+          "img/69472dcc4254f1af-t.webp",
+          "mydeen-IG-06-04.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "mydeen",
+      "platform": "IG",
+      "id": "IG-07",
+      "date": "2026-12-13",
+      "time": "7:00 pm IST",
+      "status": "ready",
+      "title": "Missed a Namaz? Make it up",
+      "text": "Missed a Namaz? It happens. Make it up. 🕰️\n\n⏰ Pray it as Qaza as soon as you can. Don't wait for a perfect day.\n🔁 One a day adds up. Pick a time that fits your day.\n🤍 Then keep going. Today's Namaz still come first.\n\nIn My Deen, missed Namaz wait in one Pending list until you pray them as Qaza. No red marks, and Qaza still earns Amal Points: Imamat 4, Ada 2, Qaza 1.\n\nMy Deen: free on iPhone and Android, link in bio.\n\n#Qaza #Namaz #Salah #MyDeen #Namaz #Salah #Amal #Muslim",
+      "alt": {
+        "summary": "Four slides on making up missed Namaz: pray it as Qaza, the Pending list in My Deen, and Qaza still counts.",
+        "slides": [
+          "'Missed a Namaz? Make it up. It happens. Here's what to do next.' The calm boat mascot on terracotta.",
+          "'Pray it as Qaza': pray it as soon as you can; one a day adds up; then keep going, today's Namaz still come first.",
+          "'One list, until it's done.' The Pending namaz screen with the total pending per Namaz.",
+          "'Qaza still counts. Imamat 4, Ada 2, Qaza 1 Amal Point.' The namaz home screen."
+        ]
+      },
+      "note": "",
+      "warn": false,
+      "posted": "",
+      "carousel": true,
+      "images": [
+        [
+          "img/147bcde98375a5b7.webp",
+          "img/147bcde98375a5b7-t.webp",
+          "mydeen-IG-07-01.jpg"
+        ],
+        [
+          "img/895efe6fa97e2430.webp",
+          "img/895efe6fa97e2430-t.webp",
+          "mydeen-IG-07-02.jpg"
+        ],
+        [
+          "img/bec74ec69c1947b6.webp",
+          "img/bec74ec69c1947b6-t.webp",
+          "mydeen-IG-07-03.jpg"
+        ],
+        [
+          "img/a203ce65a00bc204.webp",
+          "img/a203ce65a00bc204-t.webp",
+          "mydeen-IG-07-04.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "mydeen",
+      "platform": "IG",
+      "id": "IG-08",
+      "date": "2026-12-14",
+      "time": "7:00 pm IST",
+      "status": "ready",
+      "title": "My Deen is now ad-free",
+      "text": "My Deen is now ad-free. 🚫\n\nNo ads on the namaz screen, or anywhere else in the app.\n\n✅ Free accounts now hold 5 Amal\n⛵ PRO is ships and paints: 7 PRO ships, rare paints, unlimited Amal and your full yearly history\n\nUpdate free, link in bio.\n\n#AdFree #MyDeen #Namaz #Salah #Amal #Muslim",
+      "alt": {
+        "summary": "A green My Deen card: 'My Deen is now ad-free. No ads, anywhere in the app.' Three rows: No ads, not on the namaz screen, not anywhere; 5 Amal on a free account; PRO is ships and paints.",
+        "slides": []
+      },
+      "note": "",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "images": [
+        [
+          "img/b34605cbc9753783.webp",
+          "img/b34605cbc9753783-t.webp",
+          "mydeen-IG-08.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "mydeen",
+      "platform": "IG",
+      "id": "IG-09",
+      "date": "2026-12-15",
+      "time": "7:00 pm IST",
+      "status": "ready",
+      "title": "Pick your fleet",
+      "text": "Pick your fleet. ⛵\n\nEvery check-in in My Deen earns Amal Points, and Amal Points buy ships. 28 of them, from real boats of the Arabian Sea and Indian Ocean.\n\n🚣 Start small: Rowing boat (free), Hori canoe 20, Shasha 40\n⛵ The middle sea: Sambuk 360, Jalibut 490, Battil 560\n🚢 The big ones: Boom 1,220, Royal dhow 2,100, Safina 2,300\n\nThen paint the hull, the sail and the flag your way. Every 4th ship is PRO.\n\nMy Deen: free on iPhone and Android, link in bio.\n\n#Dhow #Ships #MyDeen #Namaz #Salah #Amal #Muslim",
+      "alt": {
+        "summary": "Five slides on the My Deen Shipyard: the fleet, small ships, middle ships, the big ones, and painting your ship.",
+        "slides": [
+          "'Pick your fleet. 28 traditional ships, bought with Amal Points.' The Shipyard screen.",
+          "'Start small': Rowing boat free, Hori canoe 20, Shasha 40 Amal Points.",
+          "'The middle sea': Sambuk 360, Jalibut 490, Battil 560 Amal Points.",
+          "'The big ones': Boom 1,220, Royal dhow 2,100, Safina 2,300 Amal Points (PRO).",
+          "'Paint it your way. Hull, sail and flag, all yours.' A Jalibut with a banded hull, green girih sail and crescent flag."
+        ]
+      },
+      "note": "",
+      "warn": false,
+      "posted": "",
+      "carousel": true,
+      "images": [
+        [
+          "img/16a2895fe177d12f.webp",
+          "img/16a2895fe177d12f-t.webp",
+          "mydeen-IG-09-01.jpg"
+        ],
+        [
+          "img/b9cd7e6215c59461.webp",
+          "img/b9cd7e6215c59461-t.webp",
+          "mydeen-IG-09-02.jpg"
+        ],
+        [
+          "img/d2e839738e8cb835.webp",
+          "img/d2e839738e8cb835-t.webp",
+          "mydeen-IG-09-03.jpg"
+        ],
+        [
+          "img/f3ccefdb1c4b211b.webp",
+          "img/f3ccefdb1c4b211b-t.webp",
+          "mydeen-IG-09-04.jpg"
+        ],
+        [
+          "img/f2cdda145b862157.webp",
+          "img/f2cdda145b862157-t.webp",
+          "mydeen-IG-09-05.jpg"
+        ]
+      ]
     }
   ],
-  "built": "8 Dec 2026, 12:55 IST"
+  "built": "8 Dec 2026, 13:13 IST"
 }
