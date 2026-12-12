@@ -275,8 +275,10 @@
                     <strong>Tier 1 anchor</strong> in US dollars.</li>
                 <li>Each country: anchor × its tier multiplier × exchange rate into the currency each
                     store bills it in.</li>
-                <li>App Store: rounded to the local pattern, then the nearest real App Store price point. Google
-                    Play: rounded to the local pattern (.99, ₹99, ¥480, 1,490).</li>
+                <li>Rounded to the local pattern (.99, ₹99, ¥480, 1,490) when that lands within 8% of the
+                    target, otherwise to the closest plain price (1.19, ₹12). App Store prices then take the nearest
+                    real App Store price point. Below about $1, the stores' smallest prices can still be further
+                    off.</li>
             </ol>
             <h3>Sources</h3>
             <ul>
@@ -388,7 +390,7 @@
     </footer>
 
     <script src="../index.js?v=20261124b"></script>
-    <script src="engine.js?v=20261125a"></script>
+    <script src="engine.js?v=20261212a"></script>
     <script src="prompt.js?v=20261126b"></script>
     <script src="app.js?v=20261212a"></script>
 </body>

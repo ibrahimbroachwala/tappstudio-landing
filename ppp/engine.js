@@ -17,8 +17,43 @@
 
     function cents(n) { return Math.round(n * 100) / 100; }
 
-    /** A price as people expect to see it in [currency]. */
+    // A "nice" price (2.99, 99, 1,490) is kept when it's within TOL of the target; otherwise a finer
+    // price is used, so small prices don't land 20% away from their target.
+    var TOL = 0.08;
+
+    function off(price, target) { return Math.abs(price / target - 1); }
+    function nearer(target, a, b) { return off(a, target) <= off(b, target) ? a : b; }
+
+    /** A price as people expect to see it in [currency]: the nice price, or a finer one if that's too far off. */
     function roundLocal(value, currency) {
+        var v = Math.max(0, value);
+        var n = nicePrice(v, currency);
+        if (!(v > 0) || off(n, v) <= TOL) return n;
+        return nearer(v, n, finePrice(v, currency));
+    }
+
+    /** The closest plain price in [currency]: whole units, or .x9 / .99 for cents currencies. */
+    function finePrice(v, currency) {
+        var step;
+        if (THREE_DECIMALS.indexOf(currency) >= 0) return Math.max(0.1, Math.round(v * 100) / 100);
+        if (currency === 'JPY') { step = v < 100 ? 1 : 10; return Math.max(1, Math.round(v / step) * step); }
+        if (currency === 'KRW') { step = v < 10000 ? 10 : 100; return Math.max(10, Math.round(v / step) * step); }
+        if (currency === 'IDR' || currency === 'VND') {
+            step = v < 100000 ? 100 : 1000;
+            return Math.max(100, Math.round(v / step) * step);
+        }
+        if (WHOLE_NINE.indexOf(currency) >= 0) return Math.max(1, v < 100 ? Math.round(v) : Math.round(v / 10) * 10 - 1);
+        if (BIG_UNITS.indexOf(currency) >= 0) {
+            if (v < 100) return Math.max(1, Math.round(v));
+            step = Math.pow(10, Math.floor(Math.log10(v)) - 2);
+            return Math.round(v / step) * step;
+        }
+        if (v < 10) return cents(Math.max(0.19, Math.round(v * 10) / 10 - 0.01));
+        return cents(Math.round(v) - 0.01);
+    }
+
+    /** The pattern prices people expect (ported from Kadak): 2.99, 99, 480, 1,490. */
+    function nicePrice(value, currency) {
         var v = Math.max(0, value);
         var step, r;
         if (THREE_DECIMALS.indexOf(currency) >= 0) {
@@ -96,6 +131,8 @@
             // Round to the local pattern first (2.99, 99, 480), then take the nearest real price point,
             // which is usually that same price.
             var s = snap(roundLocal(target, currency), ladder);
+            // If that point is still far off, the ladder may have a closer one (1.29, 15).
+            if (s != null && off(s, target) > TOL) s = nearer(target, s, snap(target, ladder));
             if (s != null) return { price: s, snapped: true };
         }
         return { price: roundLocal(target, currency), snapped: false };
