@@ -44,6 +44,14 @@
         "/Users/ibrahimbroach/Projects/mydeen-landing"
       ],
       "port": 8126
+    },
+    {
+      "name": "mydeen-social-editor",
+      "runtimeExecutable": "/usr/bin/python3",
+      "runtimeArgs": [
+        "/Users/ibrahimbroach/Projects/MyDeen/store/social/2026-12-week/editor.py"
+      ],
+      "port": 8766
     }
   ]
 }

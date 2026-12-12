@@ -4628,7 +4628,7 @@
       "kind": "reel"
     },
     {
-      "text": "The best paywall in my app isn't a screen. It's a button label.\n\nPick a Prime bead and it's on your misbaha straight away. The button changes from \"Apply\" to \"Unlock & Apply\".\n\nNo launch paywall. No nag. You ask for it.",
+      "text": "There's no big paywall when you open Misbaha.\n\nPick a Prime bead and it goes on your misbaha right away, so you can see how it looks. If you like it, the button says \"Unlock & Apply\".\n\nIf you don't, just pick another one.",
       "images": [
         [
           "img/fce80f9925e9f791.webp",
@@ -4724,7 +4724,7 @@
       "carousel": false
     },
     {
-      "text": "Three things I never let AI decide:\n\n1. What the product should be\n2. Anything that could break a live app\n3. Whether the code ships",
+      "text": "I let AI help with a lot of things. But there are 3 I still decide myself:\n\n1. What to build\n2. Anything that could break a live app\n3. Whether the code ships\n\nIf it breaks, I'm the one fixing it. 😅",
       "images": [],
       "alt": {
         "summary": "",
@@ -4769,7 +4769,7 @@
       "carousel": false
     },
     {
-      "text": "110 days of building Nasab:\n\n📦 157 commits\n🗄 117 migrations, all forward-only\n⚡ 17 edge functions\n🌍 997 strings in English and Arabic\n\nIf I started again: put privacy in the database, not the UI.\n\nThanks for following along.",
+      "text": "It took me 110 days to build Nasab.\n\n157 commits, 117 database changes, and 997 bits of text in both English and Arabic.\n\nIf I started again, I'd put the privacy rules in the database, not in the screens.\n\n117 changes. Clearly I couldn't make up my mind. 😅",
       "images": [],
       "alt": {
         "summary": "",
@@ -4814,7 +4814,7 @@
       "carousel": false
     },
     {
-      "text": "1/ AI wrote my iOS TestFlight pipeline in one PR. It took 10 more commits to go green. Same day. 😅\n\n2/ Codesign hung (fix: a temporary CI keychain). An empty BUILD_NUMBER skipped the fallback. Generic Versioning off. Wrong runner, wrong Xcode. A Flutter SPM bug.\n\n3/ None of that is in the docs the AI learned from. Docs are the map. CI is the territory.",
+      "text": "AI set up my iOS builds in one go. Then it took 10 more commits to get them working.\n\nSigning got stuck. The build number was empty. Wrong Xcode. Wrong machine. Even a Flutter bug.\n\nAt least I fixed it all the same day. 😅",
       "images": [],
       "alt": {
         "summary": "",
@@ -4895,7 +4895,7 @@
       "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in"
     },
     {
-      "text": "Numerals are a Prime feature in my tasbih app.\n\nEnglish is free. Arabic ٩٩, Gujarati ૯૯ and Bengali ৯৯ come with Prime.\n\nSame count, just a different digit map. Small to build, and it means a lot to people who grew up counting in them.",
+      "text": "You can change how the numbers look in Misbaha.\n\nEnglish is free. Arabic (٩٩), Gujarati (૯૯) and Bengali (৯৯) come with Prime.\n\nIt was a small thing to build. The app counts the same way and just shows different digits.",
       "images": [
         [
           "img/c42a9d7553487461.webp",
@@ -4961,7 +4961,7 @@
       "reply": "More of what I build at tappStudio:\nhttps://tappstudio.in"
     },
     {
-      "text": "My tasbih app's entire git history is 8 commits.\n\n5 Jan: first commit\n19 Jan: sign-in, customize sheet\n6 Apr: paywall\n2 May: renamed Misbaha Counter\n9 Jul: Arabic numerals, saved-tasbih limit\n\nSmall apps don't need big repos to be real products.",
+      "text": "In its first six months, Misbaha had only 8 commits.\n\nThe first was on 5 January. Sign-in came two weeks later, the paywall in April, and Arabic numerals in July.\n\nIt's a small app. It didn't need more.",
       "images": [],
       "alt": {
         "summary": "",
@@ -5007,7 +5007,7 @@
       "reply": "Misbaha Tasbih Counter is on iOS and Android:\nhttps://tappstudio.in/#misbaha-tasbih-counter"
     },
     {
-      "text": "Every small app needs one moment of delight.\n\nIn Misbaha it's at your target: the tassel comes round on the string and confetti plays. One Lottie file.\n\nIf I had to cut everything else, that's the part I'd keep.",
+      "text": "When you reach your target in Misbaha, the tassel comes around and you get confetti.\n\nIt's just one small animation file. But if I had to remove every extra from the app, I'd keep this one. 🎉",
       "images": [],
       "alt": {
         "summary": "",
@@ -5027,7 +5027,7 @@
       "reply": "Misbaha Tasbih Counter is on iOS and Android:\nhttps://tappstudio.in/#misbaha-tasbih-counter"
     },
     {
-      "text": "🎨 I redesigned Splitup's site with Claude Opus 5.5.\n\nWhat mattered wasn't the layout. It was the rules: colours from the app's own tokens, no build step, no flash between light and dark.\n\nThe model gave me speed. The README gave me consistency.\n\nWhat rule would you write first?",
+      "text": "I redesigned the Splitup website with Claude Opus 5.5.\n\nIt was fast, but it needed rules. Use the app's colours. No build step. No flash when you switch between light and dark.\n\nI wrote them in the README, so it doesn't forget. 😄",
       "images": [],
       "alt": {
         "summary": "",
@@ -6869,7 +6869,7 @@
       "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in"
     },
     {
-      "text": "Most apps ask for a 5-star review the second you open them. 🌟\n\nKadak asks only after a win: a new outlet, a top 3 finish, an Ustaad levelling up. Never within 30 min of a purchase or in your first 2 days. Max 3 a year.\n\nLike asking dad for money. Not while he's reading the bill.",
+      "text": "Most apps ask for a review the moment you open them.\n\nKadak waits till you win something, like a new outlet. Never right after you pay, and max 3 times a year.\n\nIt's like asking your dad for money. Not when he's looking at the electricity bill. 😂",
       "images": [
         [
           "img/90b15c083d22745c.webp",
@@ -7025,7 +7025,7 @@
       "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in"
     },
     {
-      "text": "In Kadak, everything you haven't won is a dark shape, and each one says how to get it. 🔒\n\nOpen outlet 14 for a roof. Festival Pass tier 10 for a kulhad. Day 7 of the Daily Kulhad for the marigold one.\n\nA hidden reward is nothing to aim at. A visible one is tomorrow's goal.",
+      "text": "In Kadak, locked things tell you how to get them.\n\nThe next roof says \"Open outlet 14\". The marigold kulhad says \"Daily Kulhad, day 7\".\n\nI don't like games that show a lock and nothing else. Here you get a confirmed ticket. No \"WL 47\". 😂",
       "images": [
         [
           "img/d2252c67c93a91ed.webp",
@@ -10683,6 +10683,54 @@
       "note": "Same video as IG-02 (62 s, so YouTube may not list it as a Short; Shorts allow up to 3 min). Title is the Shorts title, the caption is the description. Upload mydeen-R02-captions.srt as English subtitles. Thumbnail: mydeen-R02-cover-series.png if YouTube offers an image upload, otherwise pick a frame."
     },
     {
+      "brand": "mydeen",
+      "date": "2026-12-12",
+      "alt": {
+        "summary": "Cracked, dusty ground under a hot sky with a small masjid, palm trees and a bare tree. Text reads \"This ground was dead yesterday.\" Storm clouds roll in, lightning flashes and steady rain falls. A card shows Surah Nuh 71:10 in Arabic with its English meaning. The rain stops, the ground turns green, sprouts push up and the tree leafs out. A woman in a burqa, a plain silhouette, kneels on a golden prayer mat on the new grass. Text reads \"Hearts go dry too. Istighfar is their rain.\" A card with the hadith \"The most beloved deed to Allah is the most regular and constant, even if it were little.\" The word Astaghfirullah appears above her, and a gold streak line along the bottom fills.",
+        "slides": []
+      },
+      "status": "ready",
+      "posted": "",
+      "warn": false,
+      "carousel": false,
+      "kind": "reel",
+      "video": [
+        "",
+        "img/e811453581048404.webp",
+        "mydeen-R03.mp4"
+      ],
+      "platform": "IG",
+      "id": "IG-10",
+      "time": "8:30 pm IST",
+      "title": "This ground was dead yesterday (Reel)",
+      "text": "This ground was dead yesterday. 🌧️\n\nThen came the rain. Drop after drop. And the dead earth came back to life.\n\n\"And said, 'Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.'\"\nSurah Nuh 71:10-11 (Saheeh International)\n\nHearts go dry too. And istighfar is their rain.\n\nThe Prophet ﷺ said: \"The most beloved deed to Allah is the most regular and constant, even if it were little.\"\nSahih al-Bukhari 6464\n\nSo every morning, a little rain: Astaghfirullah.\nDrop after drop, until your heart comes back to life.\n\nSave this for tomorrow morning 🤍\n\nNever Missed a Day · Ep. 3\n\n#Istighfar #Astaghfirullah #Consistency #IslamicReminder #Quran #Sunnah #Muslim #Reels",
+      "note": "Manual post. Never Missed a Day, Ep. 3. Cover: mydeen-R03-cover-series.png (Edit cover, Add from camera roll). No music in the mix, so add no sound."
+    },
+    {
+      "brand": "mydeen",
+      "date": "2026-12-12",
+      "alt": {
+        "summary": "Cracked, dusty ground under a hot sky with a small masjid, palm trees and a bare tree. Text reads \"This ground was dead yesterday.\" Storm clouds roll in, lightning flashes and steady rain falls. A card shows Surah Nuh 71:10 in Arabic with its English meaning. The rain stops, the ground turns green, sprouts push up and the tree leafs out. A woman in a burqa, a plain silhouette, kneels on a golden prayer mat on the new grass. Text reads \"Hearts go dry too. Istighfar is their rain.\" A card with the hadith \"The most beloved deed to Allah is the most regular and constant, even if it were little.\" The word Astaghfirullah appears above her, and a gold streak line along the bottom fills.",
+        "slides": []
+      },
+      "status": "ready",
+      "posted": "",
+      "warn": false,
+      "carousel": false,
+      "kind": "reel",
+      "video": [
+        "",
+        "img/e811453581048404.webp",
+        "mydeen-R03.mp4"
+      ],
+      "platform": "YT",
+      "id": "YT-03",
+      "time": "9:00 pm IST",
+      "title": "This ground was dead yesterday | Never Missed a Day Ep. 3 #Shorts",
+      "text": "This ground was dead yesterday. Then came the rain, drop after drop, and the dead earth came back to life.\n\n\"And said, 'Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.'\" Surah Nuh 71:10-11 (Saheeh International)\n\nHearts go dry too. And istighfar is their rain.\n\nThe Prophet ﷺ said: \"The most beloved deed to Allah is the most regular and constant, even if it were little.\" Sahih al-Bukhari 6464\n\nSo every morning, a little rain: Astaghfirullah. Drop after drop, until your heart comes back to life.\n\nNever Missed a Day is a series on how all of creation keeps its worship every single day, and how small, steady deeds are the ones Allah loves most. Episode 3: the rain.\n\n#Shorts #Istighfar #Astaghfirullah #Consistency #IslamicReminder #Quran #Sunnah",
+      "note": "Same video as IG-10 (53.5 s). Title is the Shorts title, the caption is the description. Upload mydeen-R03-captions.srt as English subtitles. Thumbnail: mydeen-R03-cover-series.png if YouTube offers an image upload, otherwise pick a frame."
+    },
+    {
       "brand": "misbaha",
       "date": "2026-12-04",
       "status": "ready",
@@ -10778,7 +10826,7 @@
       "platform": "X",
       "id": "X-15",
       "time": "4:00 pm IST",
-      "text": "Kadak has a button called Quick Jugaad. 🔧\n\n⚡ Income ×2 for 45 seconds\n🆓 Free\n⏳ Back every 10 minutes\n\nMost games would call it Boost. Boost says nothing. Jugaad already means getting a little extra out of what you have, so the name does half the tutorial.",
+      "text": "Kadak has a button called Quick Jugaad. It doubles your income for 45 seconds. It's free, every 10 minutes.\n\nMost games would call it \"Boost\". But every Indian has fixed something with tape and called it jugaad. I didn't have to explain it. 🔧",
       "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
       "note": "X version of LI-40."
     },
@@ -10934,7 +10982,7 @@
       "platform": "X",
       "id": "X-18",
       "time": "4:00 pm IST",
-      "text": "Kadak's Daily Kulhad streak forgives one missed day. ☕\n\nDay 7 pays 30 Elaichi, the marigold kulhad and a Pital Chest. Miss two and it starts over.\n\nReal life has weddings and power cuts. A streak should reward the habit, not punish one evening at your cousin's sangeet. 💃",
+      "text": "In most games, you miss one day and your streak is gone.\n\nIn Kadak, you can miss one day and keep it. Miss two and it starts again. Day 7 gets you a marigold kulhad and a Pital Chest.\n\nPeople have weddings to attend. The chai can wait a day. ☕",
       "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
       "note": "X version of LI-43."
     },
@@ -11023,7 +11071,7 @@
       "date": "2026-12-15",
       "time": "12-2 pm",
       "title": "Only the people in the split get the ping",
-      "text": "🔔 Add an expense in Splitup and only the people in the split get notified, each with their own share: \"Your share $12\".\n\nA payment reaches just the two people in it.\n\nThe push also tells an open app to sync that group right away.\n\nNobody needs to hear about your coffee.",
+      "text": "Add an expense in Splitup and only the people in it get a notification. It shows your own share too, so you don't have to do the maths.\n\nIf Max pays you back, the rest of the group doesn't hear about it.\n\nI don't want six phones buzzing over one coffee. 🔕",
       "alt": {
         "summary": "Two phones on a yellow Splitup card. Top: a notification '$36 - Taxi to the airport, paid by Ali in Lisbon trip', 'Your share $12'. Beside it, six group members with three lit up (Ali, Max, Sara) and three greyed out. Text: Only the split gets the ping.",
         "slides": []
@@ -11075,7 +11123,7 @@
       "date": "2026-12-18",
       "time": "12-2 pm",
       "title": "What the app says when your offline edit loses",
-      "text": "✈️ Edit a Splitup expense offline and, when you reconnect:\n\n• someone edited it first: their version wins, and you're told\n• someone deleted it: a delete beats an edit, and you're told\n• you weren't allowed: the old version comes back, and you're told\n\nWorking fine gets no message at all.",
+      "text": "Splitup works offline, so two people can edit the same expense without knowing.\n\nThe first change to reach the server is kept. The other person is told theirs wasn't saved, and why.\n\nI didn't want it to just say \"Sync conflict\". Nobody knows what that means. 😅",
       "alt": {
         "summary": "Three toast messages stacked on a yellow Splitup card, each naming 'Dinner': 'Your edit wasn't saved. Someone else changed it first.', 'Dinner was deleted. Another member deleted it before your changes synced.', 'Couldn't save your change. Only the payer or the group admin can change it.' Text: Every conflict gets a name.",
         "slides": []
@@ -11127,7 +11175,7 @@
       "date": "2026-12-21",
       "time": "12-2 pm",
       "title": "One invite link, two kinds of phone",
-      "text": "🔗 A Splitup invite link opens the app straight into Join Group, with the code filled in.\n\nNo app yet? A tiny page sends you to the right store.\n\nThat page never reads or stores the code. No fingerprinting, no tracking SDK. After installing, you tap the link once more.",
+      "text": "If your friend has Splitup, your invite link opens the app with the group code filled in.\n\nIf they don't, it takes them to the store. After installing, they tap the link again.\n\nI could remove that extra tap with a tracking tool. I didn't want to. 🔗",
       "alt": {
         "summary": "A Splitup invite link splitting into two paths on a yellow card. Left, 'App installed': the phone opens Join Group with code K7M2QX filled in. Right, 'Not installed': a small page points to the App Store and Google Play. Under the right path: 'The code is never read or stored.' Text: One link. Two phones.",
         "slides": []
@@ -11179,7 +11227,7 @@
       "date": "2026-12-24",
       "time": "12-2 pm",
       "title": "Guessing your currency before you pick one",
-      "text": "💱 A new Splitup group guesses its currency: your phone's region first, then your language (Urdu → PKR, Bengali → BDT), then USD.\n\nIt's stored per group, so the flat can be in rupees and the Dubai trip in dirhams.\n\nWrong guess? One tap in settings.",
+      "text": "When you make a group in Splitup, the app guesses your currency.\n\nIt checks your phone's region, then your language. If neither helps, you get dollars.\n\nIf it's wrong, you can change it in settings. So your flat can be in rupees and your Dubai trip in dirhams. 💱",
       "alt": {
         "summary": "Three steps down a yellow Splitup card: 1 Phone region (India → ₹), 2 Language (Urdu → Rs., Bengali → ৳), 3 Fallback ($). Below, two group cards: 'Flat' in ₹ and 'Dubai trip' in AED. Text: Guessed once. Changed in one tap.",
         "slides": []
@@ -11231,7 +11279,7 @@
       "date": "2026-12-25",
       "time": "12-2 pm",
       "title": "A PDF in 10 languages needs 5 font families",
-      "text": "📄 Splitup speaks 10 languages, so its PDF export carries 5 Noto font families: Latin and Cyrillic, Arabic, Devanagari, Bengali and Chinese.\n\nA PDF only draws the letters you give it. Wrong font, page of empty boxes.\n\nArabic and Urdu also flip the page right to left.",
+      "text": "You can export your Splitup expenses as a PDF in 10 languages. I had to add 5 font families for that. Without the right font, Hindi is just a page of empty boxes.\n\nArabic and Urdu needed the page flipped too.\n\nA lot of work for a file you send once on WhatsApp. 📄",
       "alt": {
         "summary": "Five PDF report thumbnails fanned out on a yellow Splitup card, the same layout in English, Arabic (right to left), Hindi, Bengali and Chinese, each labelled with its Noto font. A sixth, crossed out, shows a page of empty boxes. Text: 10 languages. 5 fonts. 0 boxes.",
         "slides": []
@@ -11807,7 +11855,7 @@
       "time": "12-2 pm",
       "status": "ready",
       "title": "I removed every ad",
-      "text": "My Deen is ad-free now. 🚫\n\nA banner for a mobile game under your Isha time never fit.\n\nPRO pays for it instead: 7 of the 28 ships, rare paints, unlimited Amal. Namaz, Qaza, streaks and salaat times stay free.",
+      "text": "I removed all the ads from My Deen. People open it around Namaz time. An ad for some random game didn't belong there.\n\nNow PRO pays for it, with 7 special ships and unlimited Amal. Namaz tracking is still free.\n\nSo my income depends on people liking boats. ⛵",
       "alt": {
         "summary": "A My Deen post on a dark walnut field: 'No ads. Anywhere.' with 'My Deen 3.6 dropped every ad. PRO ships pay the bills now.' A phone shows the namaz home screen and the boat mascot cheers with a bubble 'Ads: 0'.",
         "slides": []
@@ -11859,7 +11907,7 @@
       "time": "12-2 pm",
       "status": "ready",
       "title": "28 ships instead of badges",
-      "text": "My Deen rewards Amal with boats, not badges. ⛵\n\n28 traditional ships: a free rowing boat up to a Safina at 2,300 Amal Points. 21 are free to earn, every 4th is PRO.\n\nNicer to collect than \"7-Day Streak II\".",
+      "text": "I didn't want to give people badges in My Deen. So I gave them ships.\n\nYou earn points when you check in and spend them in the Shipyard. There are 28 ships, and 21 are free to earn.\n\nThe biggest one costs 2,300 points. You start with a rowing boat. 🚣",
       "alt": {
         "summary": "A My Deen post on a sand field: '28 ships, no badges. Amal Points buy traditional ships, from a rowing boat to a Safina.' A phone shows the Shipyard with a Jalibut and a card '1,284 Amal Points to spend'.",
         "slides": []
@@ -11911,7 +11959,7 @@
       "time": "12-2 pm",
       "status": "ready",
       "title": "Missed Namaz wait in one list",
-      "text": "Missed Namaz in My Deen wait in one list until you pray them as Qaza. 🕰️\n\nIt used to be stored: 600,000+ documents, about 77% of the storage bill.\n\nNow it's calculated from check-ins the app already has. Same list. Much smaller database.",
+      "text": "If you miss a Namaz, My Deen keeps it in a list until you pray it as Qaza.\n\nI used to save every missed one in the database. That was 600,000+ records, about 77% of my storage.\n\nBut the app already knows what you prayed. Now it just works out the rest. 😅",
       "alt": {
         "summary": "A My Deen post on a terracotta field: 'Missed Namaz wait in one list. Until you pray them as Qaza. No red marks.' A phone shows the Pending namaz screen with a count of pending Fajr, Zuhr, Asr, Maghrib and Isha.",
         "slides": []
@@ -12365,7 +12413,59 @@
       "title": "A rainbow after the storm: Alhamdulillah to 100 (Reel)",
       "text": "After the storm: Alhamdulillah, 100 times.\n\nDiamond beads, a rainbow tassel and a storm clearing over green fields. The rain thins and the rainbow grows with every count, and at 100 a second one appears.\n\nMisbaha is on iOS and Android. Link in bio.\n\n#misbaha #tasbih #alhamdulillah #dhikr #prayerbeads",
       "note": "Reel is built (misbaha-R45.mp4, 81.8 s, bead-arc series, round diamond beads and the rainbow tassel, counted to 100 at 0.75 s a count; cover at count 53). Check the Arabic (ٱلْحَمْدُ لِلَّهِ) before posting. Files are in tappStudio Drive/Reels/Misbaha/misbaha-R45. Use misbaha-R45-nomusic.mp4 for a licensed IG sound, and set the cover to cover.png."
+    },
+    {
+      "brand": "kadak",
+      "platform": "X",
+      "id": "X-20",
+      "date": "2026-12-12",
+      "time": "4:00 pm IST",
+      "status": "ready",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "The pop-up tapri got its own street",
+      "text": "The pop-up tapri in Kadak used to be a bottom sheet. Now it's a second tapri with its own street. 🎡\n\nThe Mela gets a giant wheel. The Cricket Stadium gets floodlights.\n\nIt's pure skill: 1 tap pays 1 token, taps past 10 a second don't count, and no boosters work there.",
+      "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
+      "note": "X version of LI-36.",
+      "images": [
+        [
+          "img/7caae20e0e4c966d.webp",
+          "img/7caae20e0e4c966d-t.webp",
+          "kadak-X-20.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "The Kadak pop-up tapri at the Mela: a striped roof over the counter, a brass kettle, a giant wheel and tents behind. Three notes: one tap pays one token, at most 10 taps a second, no boosters or paid multipliers.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "kadak",
+      "platform": "X",
+      "id": "X-21",
+      "date": "2026-12-13",
+      "time": "4:00 pm IST",
+      "status": "ready",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "Someone paid for my game",
+      "text": "Seven purchases in Kadak on 17 November. 🥹\n\n🌿 Mutthi Elaichi (₹19), four times\n🎁 Starter Kit\n⏩ Double Shift offer\n🎡 Mela token offer\n\n₹173 at the counter, $1.84 on the dashboard. About seven cutting chais.\n\nThe smallest pack, four times. India buys in sachets. ☕",
+      "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
+      "note": "X version of LI-37.",
+      "images": [
+        [
+          "img/2956ffcf87cca8de.webp",
+          "img/2956ffcf87cca8de-t.webp",
+          "kadak-X-21.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "A paper receipt from Kadak Tapri for 10 December, Google Play, India: Mutthi Elaichi four times ₹76, Starter Kit ₹39, Double Shift offer ₹29, Mela token offer ₹29. ₹173 at the counter, $1.84 reached me. A red stamp reads पहली बोहनी, first sale.",
+        "slides": []
+      }
     }
   ],
-  "built": "12 Dec 2026, 11:47 IST"
+  "built": "12 Dec 2026, 11:49 IST"
 }
