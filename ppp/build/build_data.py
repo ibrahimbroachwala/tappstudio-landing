@@ -175,9 +175,12 @@ def main() -> None:
             # The two sources should agree closely. A gap over DISAGREE is almost always a currency
             # redenomination mixed into one World Bank series (e.g. Bulgaria's PPP already in euro
             # while its exchange rate is still in lev), so the IMF figure is used instead.
+            # Once the World Bank figure is set aside, take the IMF's latest year, which can be newer.
             if y in imf_ratio and abs(imf_ratio[y] / wb_ratio - 1) > DISAGREE:
-                r.update(ratio=round(imf_ratio[y], 3), src="IMF", year=y,
-                         note=f"World Bank gives {wb_ratio:.3f}, IMF {imf_ratio[y]:.3f}; IMF used")
+                iy = max(imf_ratio)
+                r.update(ratio=round(imf_ratio[iy], 3), src="IMF", year=iy,
+                         note=f"World Bank gives {wb_ratio:.3f} for {y}, IMF {imf_ratio[y]:.3f}; "
+                              f"IMF {iy} used")
             else:
                 r.update(ratio=round(wb_ratio, 3), src="WB", year=y)
         elif imf_ratio:

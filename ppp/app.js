@@ -12,7 +12,7 @@
     var STORE_KEY = 'ppp.settings';
     var RATES_KEY = 'ppp.rates.v3';
     // Bump with every data rebuild or --check so browsers drop their cached copy of ppp/data/.
-    var DATA_V = '?v=20261204';
+    var DATA_V = '?v=20261212';
 
     var $ = function (id) { return document.getElementById(id); };
     var regionNames = (function () {
