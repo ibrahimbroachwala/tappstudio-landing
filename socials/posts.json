@@ -12465,7 +12465,241 @@
         "summary": "A paper receipt from Kadak Tapri for 10 December, Google Play, India: Mutthi Elaichi four times ₹76, Starter Kit ₹39, Double Shift offer ₹29, Mela token offer ₹29. ₹173 at the counter, $1.84 reached me. A red stamp reads पहली बोहनी, first sale.",
         "slides": []
       }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-18",
+      "date": "2026-10-18",
+      "time": "12-2 pm",
+      "status": "planned",
+      "warn": true,
+      "posted": "",
+      "carousel": false,
+      "title": "2 payments settled a 4-day trip",
+      "text": "2 payments settled a 4-day trip to Dubai. Not 14.\n\nSplitup adds up what everyone paid first, then shows who pays whom in as few transfers as it can.\n\nEvery extra transfer is another reason to put it off until next week. 😅",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-12. Check the 4-day Dubai trip example is OK to use.",
+      "images": [
+        [
+          "img/ddacf5df60ecf17e.webp",
+          "img/ddacf5df60ecf17e-t.webp",
+          "splitup-X-18.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "Two diagrams of five friends settling a trip. On the left, everyone pays everyone: 14 transfers drawn as a tangle of arrows. On the right, settled in Splitup: 2 payments, two arrows. Text: \"2 payments. Not 14 transfers.\" Chips: Fewest payments, Nudges in your tone, Free to start.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-19",
+      "date": "2026-11-16",
+      "time": "12-2 pm",
+      "status": "planned",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "A trip for N people never needs more than N-1 payments",
+      "text": "A trip for 6 people never needs more than 5 payments. A group of N needs N-1 at most.\n\nWork out each person's fair share, then match the biggest debtor with the biggest creditor. Each payment clears at least one person.\n\nA notes app can do it. Splitup does it for you.",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-13.",
+      "images": [
+        [
+          "img/55f0bf1fd2c477d1.webp",
+          "img/55f0bf1fd2c477d1-t.webp",
+          "splitup-X-19.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "Splitup Ship Log card: '6 people. 5 payments. Max.' Two panels compare six friends, Ali, Sara, Max, Zoya, Dev and Rhea. Left, every pair joined by a line: 15 possible transfers when people repay whoever they remember. Right, settling once from the totals: 5 arrows into the two people who are owed, everyone at zero. A note explains the method: add up what each person paid, divide by 6 for the fair share, match the biggest debtor with the biggest creditor.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-20",
+      "date": "2026-11-21",
+      "time": "12-2 pm",
+      "status": "planned",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "Why 'I'll pay you back' dies after three days",
+      "text": "Nobody forgets a debt on purpose. It dies of politeness.\n\nDay 1 you remember. Day 3 you're too shy to ask. Day 10 you're not sure of the amount.\n\nWrite the number down the same day and let the app do the asking. You stay the friend. The app plays the accountant. 🧾",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-14.",
+      "images": [
+        [
+          "img/a25a2066e62f7f22.webp",
+          "img/a25a2066e62f7f22-t.webp",
+          "splitup-X-20.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "Splitup Ship Log card: 'Debts die of politeness.' A three-row timeline: Day 1, 'I owe you $12.80'; Day 3, too awkward to bring up first; Day 10, was it $12 or $18, say nothing. Below, a struck-out bubble 'You owe me.' next to a yellow bubble 'Splitup says it's $12.80'. Sticker: You stay the friend. The app plays the accountant.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-21",
+      "date": "2026-11-25",
+      "time": "12-2 pm",
+      "status": "planned",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "Who should be the bank on a group trip",
+      "text": "Every group trip has one person who pays for everything. Usually the one who can't say no.\n\nRotate who pays, or pick one person as the bank and write each cost down at the time.\n\n\"I'll remember\" has a short shelf life. 🥛",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-15.",
+      "images": [
+        [
+          "img/66aadfaaaed5f6b2.webp",
+          "img/66aadfaaaed5f6b2-t.webp",
+          "splitup-X-21.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "Splitup Ship Log card: 'Nobody should be generous by accident.' Option A, rotate who pays: dinner Ali, fuel Sara, tickets Max. Option B, one person is the bank and logs the cost at every step. A yellow card for the one who always pays: 'I'll cover up to $50. After that it goes in the app.' Sticker: 'I'll remember' has a short shelf life.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-22",
+      "date": "2026-11-29",
+      "time": "12-2 pm",
+      "status": "planned",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "Splitting rent and utilities with flatmates, without the monthly argument",
+      "text": "Rent is easy. The electricity bill is where flatmates fall out.\n\nSet rent once, log shared bills the day they arrive, keep personal snacks personal, and settle everything on the 1st.\n\nMost flat arguments aren't about money. They're about not knowing where it went.",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-16.",
+      "images": [
+        [
+          "img/272997e1b1913540.webp",
+          "img/272997e1b1913540-t.webp",
+          "splitup-X-22.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "Splitup Ship Log card: 'Rent is easy. Electricity isn't.' A month in a shared flat, four rows: rent, fixed, set once; shared bills, logged the day they arrive with a photo; groceries, shared items only; and, highlighted, the 1st of the month, settle everything in one go. Sticker: Show the numbers. Skip the argument.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-23",
+      "date": "2026-12-09",
+      "time": "12-2 pm",
+      "status": "planned",
+      "warn": true,
+      "posted": "",
+      "carousel": false,
+      "title": "My app's nudges have a cooldown",
+      "text": "Splitup sends two reminders on its own. Most of the code is about when not to send them.\n\nAn open balance gets one evening nudge, then 7 quiet days. A group nobody joined gets one reminder after 24 hours.\n\nA reminder that comes every day isn't a reminder. It's a flatmate. 😄",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-17. Check the 2 days / 7 pm / 7 days numbers still match notification_policy.dart.",
+      "images": [
+        [
+          "img/ba9f3fb8c4f1bad3.webp",
+          "img/ba9f3fb8c4f1bad3-t.webp",
+          "splitup-X-23.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "Two timelines on a yellow Splitup card. Settle-up nudge: day 0 balance opens, day 2 still open, 7 pm one nudge, then 7 days of silence; settling cancels it. Invite nudge: day 0 group created, 24 hours nobody has joined, one reminder; a second person joining cancels it. Text: Two nudges. Lots of quiet.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-24",
+      "date": "2026-12-03",
+      "time": "12-2 pm",
+      "status": "planned",
+      "warn": true,
+      "posted": "",
+      "carousel": false,
+      "title": "The villa that taught me portions",
+      "text": "Split a $480 villa equally and the friend who came for 2 of the 4 nights pays $64 too much.\n\nSo Splitup can split by portions: Ali 4, Max 4, Sara 2. That's $192, $192 and $96.\n\nNights, not percentages. No calculator needed. 🏡",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-18. The villa example is made up.",
+      "images": [
+        [
+          "img/dc9659e21bc2b70a.webp",
+          "img/dc9659e21bc2b70a-t.webp",
+          "splitup-X-24.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "A $480 villa split by portions: Ali 4 nights and 4 portions pays $192, Max 4 nights pays $192, Sara 2 nights and 2 portions pays $96. Below, equal split would be $160 each, so Sara overpays $64. Text: Nights, not percentages.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-25",
+      "date": "2026-12-12",
+      "time": "12-2 pm",
+      "status": "planned",
+      "warn": true,
+      "posted": "",
+      "carousel": false,
+      "title": "A group code you can read over a phone call",
+      "text": "Splitup group codes have no letter O and no zero. They look the same, and nobody on a call should have to say \"zero, not O\".\n\nSix characters still gives about 1.5 billion codes. Small letters work too.\n\nJoining on bad airport wifi? Trying again never shows an error. 📶",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-20. The code K7M2QX on the image is only an example.",
+      "images": [
+        [
+          "img/ee22f43bc927360c.webp",
+          "img/ee22f43bc927360c-t.webp",
+          "splitup-X-25.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "A six-character group code, K7M2QX, shown as yellow tiles. Below, the 34 allowed characters: the letters A to Z and digits 0 to 9, with the letter O and the digit 0 crossed out. Three stats: 6 characters, 1.5 billion possible codes, O and 0 left out. Text: No O. No zero.",
+        "slides": []
+      }
+    },
+    {
+      "brand": "splitup",
+      "platform": "X",
+      "id": "X-26",
+      "date": "2026-12-11",
+      "time": "12-2 pm",
+      "status": "planned",
+      "warn": false,
+      "posted": "",
+      "carousel": false,
+      "title": "The PDF and the screen use the same function",
+      "text": "If an app's PDF disagrees with its own screen by one cent, nobody trusts either.\n\nIn Splitup, the dashboard and the PDF or Excel export call the same balance function. The export just filters the dates first.\n\nOne copy of the money math. Nothing to drift apart. 📄",
+      "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
+      "note": "X version of LI-21.",
+      "images": [
+        [
+          "img/88f677881d5aebf5.webp",
+          "img/88f677881d5aebf5-t.webp",
+          "splitup-X-26.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "Two boxes, Dashboard (every expense, all time) and PDF or Excel (1 to 15 March only), both feeding one code card named balance_calculator with calculateMemberBalances and calculateSettlementSuggestions. Text: One function. Two reports. Same function, same cents.",
+        "slides": []
+      }
     }
   ],
-  "built": "12 Dec 2026, 11:49 IST"
+  "built": "13 Dec 2026, 12:30 IST"
 }
