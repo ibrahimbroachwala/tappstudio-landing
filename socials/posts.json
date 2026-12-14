@@ -10962,7 +10962,7 @@
     },
     {
       "brand": "kadak",
-      "date": "2026-12-07",
+      "date": "2026-12-19",
       "status": "ready",
       "warn": false,
       "posted": "",
@@ -12202,9 +12202,9 @@
       "time": "7:00 pm IST",
       "status": "ready",
       "title": "My Deen is now ad-free",
-      "text": "My Deen is now ad-free. 🚫\n\nNo ads on the namaz screen, or anywhere else in the app.\n\n✅ Free accounts now hold 5 Amal\n⛵ PRO is ships and paints: 7 PRO ships, rare paints, unlimited Amal and your full yearly history\n\nUpdate free, link in bio.\n\n#AdFree #MyDeen #Namaz #Salah #Amal #Muslim",
+      "text": "My Deen is now ad-free. 🚫\n\nNo ads on the namaz screen, or anywhere else in the app.\n\n✅ Free accounts now hold 5 Amal\n⛵ PRO ships and paints: 7 PRO ships, rare paints, unlimited Amal and your full yearly history\n📱 PRO home screen widget: tick off Namaz without opening the app\n\nUpdate free, link in bio.\n\n#AdFree #MyDeen #Namaz #Salah #Amal #Muslim",
       "alt": {
-        "summary": "A green My Deen card: 'My Deen is now ad-free. No ads, anywhere in the app.' Three rows: No ads, not on the namaz screen, not anywhere; 5 Amal on a free account; PRO is ships and paints.",
+        "summary": "A green My Deen card: 'My Deen is now ad-free. No ads, anywhere in the app.' Four rows: No ads, not on the namaz screen, not anywhere; 5 Amal on a free account; PRO ships and paints; PRO home screen widget, tick off Namaz without opening the app.",
         "slides": []
       },
       "note": "",
@@ -12213,8 +12213,8 @@
       "carousel": false,
       "images": [
         [
-          "img/a9c3202b7dc6146b.webp",
-          "img/a9c3202b7dc6146b-t.webp",
+          "img/988ab255f120eb6e.webp",
+          "img/988ab255f120eb6e-t.webp",
           "mydeen-IG-08.jpg"
         ]
       ]
@@ -12701,5 +12701,5 @@
       }
     }
   ],
-  "built": "13 Dec 2026, 18:47 IST"
+  "built": "14 Dec 2026, 18:55 IST"
 }
