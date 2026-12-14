@@ -11829,9 +11829,9 @@
       "time": "8-10 am",
       "status": "ready",
       "title": "I removed every ad",
-      "text": "I removed all the ads from My Deen.\n\nPeople open the app around Namaz time. An ad for some random game didn't belong there.\n\nSo now the app makes money from My Deen PRO. You get 7 special ships, more paint colours, unlimited Amal and your full yearly history.\n\nNamaz tracking, Qaza, streaks, Salaat times and the Hijri calendar are all still free. Free accounts can also track 5 Amal now.\n\nSo my income now depends on people liking boats. Let's see how that goes. ⛵",
+      "text": "I removed all the ads from My Deen.\n\nPeople open the app around Namaz time. An ad for some random game didn't belong there.\n\nSo now the app makes money from My Deen PRO. You get 7 special ships, more paint colours, unlimited Amal, your full yearly history, and a home screen widget to tick off Namaz without opening the app.\n\nNamaz tracking, Qaza, streaks, Salaat times and the Hijri calendar are all still free. Free accounts can also track 5 Amal now.\n\nSo my income now depends on people liking boats. Let's see how that goes. ⛵",
       "alt": {
-        "summary": "A My Deen post on a dark walnut field: 'No ads. Anywhere.' with 'My Deen 3.6 dropped every ad. PRO ships pay the bills now.' A phone shows the namaz home screen and the boat mascot cheers with a bubble 'Ads: 0'.",
+        "summary": "A My Deen post on a dark walnut field: 'No ads. Anywhere.' with 'My Deen 3.6 dropped every ad. PRO ships and widgets pay the bills now.' A phone shows the namaz home screen and the boat mascot cheers with a bubble 'Ads: 0'.",
         "slides": []
       },
       "note": "The 'why' is in my voice: check it reads like you. PRO contents from store copy panel 10.",
@@ -11840,8 +11840,8 @@
       "carousel": false,
       "images": [
         [
-          "img/5e5a19a74eecf004.webp",
-          "img/5e5a19a74eecf004-t.webp",
+          "img/1408747f878733ac.webp",
+          "img/1408747f878733ac-t.webp",
           "mydeen-LI-02.jpg"
         ]
       ],
@@ -11855,9 +11855,9 @@
       "time": "12-2 pm",
       "status": "ready",
       "title": "I removed every ad",
-      "text": "I removed all the ads from My Deen. People open it around Namaz time. An ad for some random game didn't belong there.\n\nNow PRO pays for it, with 7 special ships and unlimited Amal. Namaz tracking is still free.\n\nSo my income depends on people liking boats. ⛵",
+      "text": "I removed all the ads from My Deen. People open it around Namaz time. An ad for some random game didn't belong there.\n\nNow PRO pays for it, with 7 special ships, unlimited Amal and a home screen widget. Namaz tracking is still free.\n\nSo my income depends on people liking boats. ⛵",
       "alt": {
-        "summary": "A My Deen post on a dark walnut field: 'No ads. Anywhere.' with 'My Deen 3.6 dropped every ad. PRO ships pay the bills now.' A phone shows the namaz home screen and the boat mascot cheers with a bubble 'Ads: 0'.",
+        "summary": "A My Deen post on a dark walnut field: 'No ads. Anywhere.' with 'My Deen 3.6 dropped every ad. PRO ships and widgets pay the bills now.' A phone shows the namaz home screen and the boat mascot cheers with a bubble 'Ads: 0'.",
         "slides": []
       },
       "note": "X version of LI-02.",
@@ -11866,8 +11866,8 @@
       "carousel": false,
       "images": [
         [
-          "img/5e5a19a74eecf004.webp",
-          "img/5e5a19a74eecf004-t.webp",
+          "img/1408747f878733ac.webp",
+          "img/1408747f878733ac-t.webp",
           "mydeen-X-02.jpg"
         ]
       ],
@@ -12701,5 +12701,5 @@
       }
     }
   ],
-  "built": "14 Dec 2026, 18:55 IST"
+  "built": "14 Dec 2026, 18:59 IST"
 }
