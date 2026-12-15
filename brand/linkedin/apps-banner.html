@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Profile banners: a big sentence with the app icons under it on the left, a tilted grid of the latest store screenshots on the right.
+     ?f=li  LinkedIn, 1584x396 (photo covers roughly x 40-360 on the bottom half)
+     ?f=x   X header, 1500x500 (avatar covers roughly x 40-380 on the bottom third; X can trim ~50px top and bottom)
+     ?t=a..e picks the sentence; the | marks the line break.
+     My Deen uses the newer v4 shots from ~/Projects/MyDeen/store/screenshots_v4/png/ (copied into img/).
+     Render: Chrome --headless=new --window-size=W,H --force-device-scale-factor=2 --screenshot=out.png "file://.../apps-banner.html?f=li&t=e" -->
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Geist:wght@500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0e0e0c;color:#f2efe8;font-family:'Geist',sans-serif;position:relative;overflow:hidden}
+.glow-t{position:absolute;left:-260px;top:-560px;width:1100px;height:1100px;background:radial-gradient(circle,rgba(20,184,166,.17),transparent 60%)}
+.glow-k{position:absolute;right:-200px;top:-300px;width:1000px;height:1000px;background:radial-gradient(circle,rgba(244,163,0,.15),transparent 60%)}
+.txt{position:absolute}
+h1{font-family:'Bricolage Grotesque';font-weight:800;line-height:.98;white-space:nowrap}
+h1 em{font-style:normal;color:#14b8a6}
+.icons{display:flex}
+.icons img{display:block;border-radius:22.5%;border:1px solid rgba(255,255,255,.12);box-shadow:0 10px 24px -8px rgba(0,0,0,.8)}
+.wall{position:absolute;display:flex;transform:rotate(-9deg);transform-origin:0 0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 140px)}
+.col{display:flex;flex-direction:column}
+.col:nth-child(odd){margin-top:var(--off)}
+.col img{display:block;object-fit:cover;border:1.5px solid rgba(255,255,255,.09);box-shadow:0 18px 36px -10px rgba(0,0,0,.8)}
+.col img.k{border-color:rgba(244,163,0,.55)}
+</style></head><body>
+<div class="glow-t"></div><div class="glow-k"></div>
+<div class="wall" id="wall"></div>
+<div class="txt" id="txt"><h1 id="h"></h1><div class="icons" id="icons"></div></div>
+<script>
+const q=new URLSearchParams(location.search);
+const L={
+  li:{W:1584,H:396,tx:372,ty:62,fs:64,ic:48,icGap:10,icTop:30,wx:900,wy:-130,sw:150,gap:16,off:-120},
+  x: {W:1500,H:500,tx:84,ty:62,fs:84,ic:60,icGap:12,icTop:36,wx:760,wy:-130,sw:168,gap:18,off:-140}
+};
+const F=L[q.get('f')]||L.li;
+const T={
+  a:'Small apps for the|<em>big parts of life.</em>',
+  b:'I make apps for|<em>chai, family and faith.</em>',
+  c:'One person. <em>Six apps.</em>|Made with care.',
+  d:'Apps that|<em>feel right.</em>',
+  e:'Building apps|<em>I\'d want to use.</em>'
+};
+document.body.style.cssText+=`width:${F.W}px;height:${F.H}px`;
+txt.style.cssText=`left:${F.tx}px;top:${F.ty}px`;
+h.innerHTML=(T[q.get('t')]||T.e).replace('|','<br>');
+h.style.fontSize=F.fs+'px';h.style.letterSpacing=(-F.fs*.035)+'px';
+const P='../../public/apps/';
+icons.style.cssText=`gap:${F.icGap}px;margin-top:${F.icTop}px`;
+icons.innerHTML=['kadak','nasab','splitup','mydeen','misbaha','hunarcircle']
+  .map(a=>`<img src="${P}${a}/icon-256.webp" style="width:${F.ic}px;height:${F.ic}px">`).join('');
+// Columns of screenshots: [src, amber border for Kadak].
+const cols=[
+  [[P+'kadak/1-540.webp',1],[P+'nasab/2-540.webp'],[P+'misbaha/1-540.webp']],
+  [['img/mydeen-1.webp'],[P+'splitup/1-540.webp'],[P+'kadak/3-540.webp',1]],
+  [[P+'nasab/1-540.webp'],[P+'kadak/2-540.webp',1],['img/mydeen-04-sail.webp']],
+  [[P+'splitup/2-540.webp'],[P+'misbaha/2-540.webp'],[P+'hunarcircle/1-540.webp']],
+  [['img/mydeen-03-widgets.webp'],[P+'kadak/5-540.webp',1],[P+'nasab/3-540.webp']]
+];
+wall.style.cssText=`left:${F.wx}px;top:${F.wy}px;gap:${F.gap}px;--off:${F.off}px`;
+const sh=Math.round(F.sw*2.173),r=Math.round(F.sw*.12);
+wall.innerHTML=cols.map(c=>`<div class="col" style="gap:${F.gap}px">`+c.map(([s,k])=>
+  `<img class="${k?'k':''}" src="${s}" style="width:${F.sw}px;height:${sh}px;border-radius:${r}px">`).join('')+'</div>').join('');
+</script>
+</body></html>
