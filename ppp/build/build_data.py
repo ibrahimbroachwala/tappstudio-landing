@@ -30,6 +30,7 @@ import csv
 import datetime as dt
 import json
 import statistics
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -226,6 +227,9 @@ def main() -> None:
         if r.get("note"):
             print(f"{r['a2']}: {r['note']}")
     print(f"IMF: {' '.join(imf) or '-'}\nNo PPP data (kept in tier 1): {' '.join(nodata) or '-'}")
+
+    # Write the tier table and country lists into ppp/index.html for crawlers that skip JavaScript.
+    subprocess.run(["node", str(Path(__file__).with_name("prerender.js"))], check=True)
 
 
 if __name__ == "__main__":

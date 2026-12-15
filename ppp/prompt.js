@@ -27,7 +27,7 @@
         L.push('');
         L.push('- Product label: **' + product + '** (' + kindLabel + '). Use this label for the config entry. Confirm the actual store IDs separately.');
         L.push('- ' + (s.mode === 'reprice' ? 'Reprice the existing product in both stores. Preserve its listing metadata.' : 'Prepare creation in both stores. Ask me to confirm the product IDs, store-specific settings, display names and localizations before creating anything.'));
-        L.push('- Pricing source: https://tappstudio.in/ppp/. Base input: ' + E.plain(s.price, s.baseCurrency) + ' ' + s.baseCurrency + ' in ' + name(s.base) + '. Exchange rates: ' + s.fxSource + ', dated ' + s.fxDate + '. Taxes and store commission are excluded.');
+        L.push('- Pricing source: https://www.tappstudio.in/ppp/. Base input: ' + E.plain(s.price, s.baseCurrency) + ' ' + s.baseCurrency + ' in ' + name(s.base) + '. Exchange rates: ' + s.fxSource + ', dated ' + s.fxDate + '. Taxes and store commission are excluded.');
         L.push('- Apple prices ' + (s.snap ? 'were snapped to a price-point snapshot dated ' + s.pointsBuilt + '. Validate them against the live price points for this product.' : 'were rounded locally. Check each one against the live price points for this product.'));
         L.push('');
         L.push('## Build and review');
@@ -42,7 +42,7 @@
         L.push('## pricing.yaml');
         L.push('');
         L.push('```yaml');
-        L.push('# Regional prices from https://tappstudio.in/ppp/ (' + E.plain(s.price, s.baseCurrency) + ' ' + s.baseCurrency + ' in ' + s.base.a2 + ', FX ' + s.fxDate + ').');
+        L.push('# Regional prices from https://www.tappstudio.in/ppp/ (' + E.plain(s.price, s.baseCurrency) + ' ' + s.baseCurrency + ' in ' + s.base.a2 + ', FX ' + s.fxDate + ').');
         L.push('# Prices are strings. Overrides are keyed by ISO 3166-1 alpha-2 and written in the currency');
         L.push('# that store bills the country in.');
         L.push('apple:');

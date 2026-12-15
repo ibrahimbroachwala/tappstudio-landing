@@ -4,4 +4,4 @@ Disallow: /socials/
 Disallow: /analytics/
 
 # Sitemap
-Sitemap: https://tappstudio.in/sitemap.xml 
+Sitemap: https://www.tappstudio.in/sitemap.xml 

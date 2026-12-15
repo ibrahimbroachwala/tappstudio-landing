@@ -2,7 +2,7 @@
 
 > tappStudio is an independent app studio run by Ibrahim Broachwala. It designs, builds, publishes and maintains its own iOS, Android and web apps, made for family, friends, faith and community, and its first game, Kadak Chai.
 
-tappStudio is a one-person studio. Every app is designed, engineered, shipped to the App Store and Google Play (or the web) and supported in-house, and it keeps getting updates after launch. Apps are built with Claude Code (Anthropic's AI coding agent) inside the studio's own code guides, with every design decision and line of code reviewed by Ibrahim. The site at https://tappstudio.in/ is the studio's home: it showcases each app, has a short note from Ibrahim about how he works, a "Work with me" section for MVP and custom app briefs, and a contact form (reaching tappstudio.in@gmail.com) for new projects, app feedback, bug reports, feature ideas and press.
+tappStudio is a one-person studio. Every app is designed, engineered, shipped to the App Store and Google Play (or the web) and supported in-house, and it keeps getting updates after launch. Apps are built with Claude Code (Anthropic's AI coding agent) inside the studio's own code guides, with every design decision and line of code reviewed by Ibrahim. The site at https://www.tappstudio.in/ is the studio's home: it showcases each app, has a short note from Ibrahim about how he works, a "Work with me" section for MVP and custom app briefs, and a contact form (reaching tappstudio.in@gmail.com) for new projects, app feedback, bug reports, feature ideas and press.
 
 ## Apps
 
@@ -17,18 +17,18 @@ tappStudio is a one-person studio. Every app is designed, engineered, shipped to
 
 - [Kadak Chai support](https://kadakchai.tappstudio.in/support/)
 - [Nasab support](https://nasab.tappstudio.in/support/)
-- [Splitup support](https://tappstudio.in/splitup/support.html)
+- [Splitup support](https://www.tappstudio.in/splitup/support.html)
 - [My Deen support](https://mydeen.tappstudio.in/support/)
 - [Misbaha support](https://misbaha.tappstudio.in/support/)
 
 ## Tools
 
-- [PPP price tool](https://tappstudio.in/ppp/): Free purchasing power parity price calculator for app developers. Enter one price in any country and get a price for all 192 App Store and Google Play countries, in 5 tiers from World Bank price level data (IMF where needed), snapped to real App Store price points, with CSV/Markdown export and a ready-made prompt for coding AI tools to set the prices through the App Store Connect and Google Play APIs.
+- [PPP pricing calculator](https://www.tappstudio.in/ppp/): Free purchasing power parity (PPP) regional pricing calculator for app developers. Enter one price in any country and get a price for all 192 App Store and Google Play countries, in the currency each store bills in. Countries are grouped into 5 tiers by their World Bank price level ratio (PPP conversion factor ÷ exchange rate; IMF where the World Bank is missing): tier 1 full price (ratio ≥ 0.75, 1.00×), tier 2 (0.55–0.75, 0.60×), tier 3 (0.40–0.55, 0.45×), tier 4 (0.28–0.40, 0.35×), tier 5 (< 0.28, 0.25×). Prices are rounded to local patterns (.99, ₹99) and snapped to real App Store price points for subscriptions and one-time purchases, using live daily exchange rates. Exports CSV and Markdown, and builds a prompt for coding AI tools (Claude Code, Cursor, Copilot) that sets the prices through the App Store Connect and Google Play APIs with a dry run first. Runs in the browser with no sign-up or tracking; MIT-licensed code ([license and data credits](https://www.tappstudio.in/ppp/license/)). Unlike Apple's and Google's own price equalisation, which converts one price by exchange rates and taxes, it adjusts for what money buys in each country.
 
 ## Docs
 
-- [Privacy Policy](https://tappstudio.in/privacy-policy.html): tappStudio's studio-wide privacy policy.
-- [Terms of Service](https://tappstudio.in/terms-of-service.html): tappStudio's studio-wide terms of service.
+- [Privacy Policy](https://www.tappstudio.in/privacy-policy.html): tappStudio's studio-wide privacy policy.
+- [Terms of Service](https://www.tappstudio.in/terms-of-service.html): tappStudio's studio-wide terms of service.
 
 ## Contact
 

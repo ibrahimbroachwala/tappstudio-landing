@@ -4,21 +4,30 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PPP price tool for App Store and Google Play: tappStudio</title>
+    <title>Free PPP pricing calculator for App Store and Google Play | tappStudio</title>
     <meta name="description"
-        content="Free purchasing power parity price tool for app developers. Enter one price and get a fair price for every App Store and Google Play country, in 5 tiers from World Bank data, snapped to real App Store price points.">
+        content="Free regional pricing calculator for apps. Enter one price and get a purchasing power parity (PPP) price for every App Store and Google Play country, in 5 World Bank tiers, snapped to real App Store price points.">
     <meta name="author" content="Ibrahim Broachwala">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <meta name="theme-color" content="#0e0e0c" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
-    <link rel="canonical" href="https://tappstudio.in/ppp/">
+    <link rel="canonical" href="https://www.tappstudio.in/ppp/">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://tappstudio.in/ppp/">
-    <meta property="og:title" content="PPP price tool for App Store and Google Play">
+    <meta property="og:site_name" content="tappStudio">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content="https://www.tappstudio.in/ppp/">
+    <meta property="og:title" content="Free PPP pricing calculator for App Store and Google Play">
     <meta property="og:description"
         content="Enter one price, get a fair price for every App Store and Google Play country. World Bank PPP tiers, real App Store price points, free.">
-    <meta property="og:image" content="https://tappstudio.in/public/images/og-image.jpg">
+    <meta property="og:image" content="https://www.tappstudio.in/public/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="tappStudio, an independent app studio by Ibrahim Broachwala">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Free PPP pricing calculator for App Store and Google Play">
+    <meta name="twitter:description"
+        content="Enter one price, get a fair price for every App Store and Google Play country. World Bank PPP tiers, real App Store price points, free.">
+    <meta name="twitter:image" content="https://www.tappstudio.in/public/images/og-image.jpg">
     <link rel="icon" href="../favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
     <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -39,19 +48,73 @@
         href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="../index.css?v=20261124c">
-    <link rel="stylesheet" href="ppp.css?v=20261126f">
+    <link rel="stylesheet" href="ppp.css?v=20261215a">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "PPP price tool for App Store and Google Play",
-      "url": "https://tappstudio.in/ppp/",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Any (web browser)",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "description": "Turns one app price into a purchasing-power-adjusted price for every App Store and Google Play country, using World Bank price level data in 5 tiers, with App Store price points and a setup prompt for coding AI tools.",
-      "author": { "@type": "Person", "name": "Ibrahim Broachwala", "url": "https://tappstudio.in/" },
-      "isPartOf": { "@type": "WebSite", "url": "https://tappstudio.in/", "name": "tappStudio" }
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://www.tappstudio.in/ppp/#tool",
+          "name": "PPP pricing calculator for App Store and Google Play",
+          "alternateName": ["PPP price tool", "Regional pricing calculator for apps", "Purchasing power parity app pricing calculator"],
+          "url": "https://www.tappstudio.in/ppp/",
+          "applicationCategory": "DeveloperApplication",
+          "applicationSubCategory": "Pricing calculator",
+          "operatingSystem": "Any (web browser)",
+          "browserRequirements": "Requires JavaScript",
+          "inLanguage": "en",
+          "isAccessibleForFree": true,
+          "license": "https://www.tappstudio.in/ppp/license/",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "description": "Turns one app price into a purchasing-power-adjusted price for every App Store and Google Play country, using World Bank price level data in 5 tiers, with App Store price points and a setup prompt for coding AI tools.",
+          "featureList": [
+            "Regional prices for every App Store territory and Google Play country from one base price",
+            "5 tiers from World Bank PPP price level ratios, with IMF data where the World Bank has none",
+            "Prices in the currency each store bills in, rounded to local price patterns",
+            "Snaps to real App Store price points for subscriptions and one-time purchases",
+            "Live daily exchange rates",
+            "CSV and Markdown export",
+            "A prompt for Claude Code, Cursor or Copilot that sets the prices through the App Store Connect and Google Play APIs"
+          ],
+          "author": { "@id": "https://www.tappstudio.in/#ibrahim" },
+          "publisher": { "@type": "Organization", "name": "tappStudio", "url": "https://www.tappstudio.in/" },
+          "isPartOf": { "@type": "WebSite", "url": "https://www.tappstudio.in/", "name": "tappStudio" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://www.tappstudio.in/#ibrahim",
+          "name": "Ibrahim Broachwala",
+          "url": "https://www.tappstudio.in/",
+          "sameAs": ["https://www.linkedin.com/in/ibrahimbroachwala/"]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "tappStudio", "item": "https://www.tappstudio.in/" },
+            { "@type": "ListItem", "position": 2, "name": "PPP pricing calculator", "item": "https://www.tappstudio.in/ppp/" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "What is PPP pricing for apps?",
+              "acceptedAnswer": { "@type": "Answer", "text": "PPP (purchasing power parity) pricing charges each country a price that matches what money buys there, instead of converting one price at the exchange rate. A $4.99 subscription is an easy yes in the US but a big spend where everyday prices are a third as high, so PPP pricing lowers it there and keeps it the same where prices are similar to the US." } },
+            { "@type": "Question", "name": "Don't Apple and Google already set prices for other countries?",
+              "acceptedAnswer": { "@type": "Answer", "text": "They convert your base price using exchange rates and local taxes, so the price is roughly the same in dollars everywhere. That's equal in currency, not in what people can afford. This tool uses World Bank price levels instead, then helps you set the prices on both stores." } },
+            { "@type": "Question", "name": "How do I set regional prices in App Store Connect and Google Play Console?",
+              "acceptedAnswer": { "@type": "Answer", "text": "You can type each country's price by hand in App Store Connect (the price schedule of a subscription or in-app purchase) and in Play Console (the product's prices), but with 175 territories that takes a while. This tool builds a prompt for a coding AI that writes a pricing.yaml with every price and a script for each store that uses the App Store Connect API and the Google Play Android Developer API, with a dry run first." } },
+            { "@type": "Question", "name": "Which countries get lower prices?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Countries go into 5 tiers by their World Bank price level ratio. Tier 1 keeps the full price; the lowest tier is about a quarter of it. The full list of countries in each tier is on this page under How the prices are worked out." } },
+            { "@type": "Question", "name": "Can people switch to a cheaper country to pay less?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Both stores charge in the country of the person's Apple ID or Google account, and changing it usually needs a payment method from the new country, so it is rare in practice." } },
+            { "@type": "Question", "name": "Is the PPP pricing calculator free?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes. There's no sign-up and no tracking, nothing you type leaves your browser, and the code is open source under the MIT License." } },
+            { "@type": "Question", "name": "How often should I update my regional prices?",
+              "acceptedAnswer": { "@type": "Answer", "text": "PPP data comes out once a year, so a yearly check is enough for most countries. Fast-moving currencies such as the Turkish lira, Argentine peso, Egyptian pound and Nigerian naira are worth rechecking every few months." } }
+          ]
+        }
+      ]
     }
     </script>
 </head>
@@ -76,6 +139,7 @@
                 <a href="#tool">Prices</a>
                 <a href="#how-to">How to use</a>
                 <a href="#method">Method</a>
+                <a href="#faq">FAQ</a>
             </nav>
             <div class="header-actions">
                 <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle dark/light mode"
@@ -91,7 +155,7 @@
         <section class="ppp-hero">
             <div class="wrap">
                 <p class="eyebrow">Free tool</p>
-                <h1>A fair price for every country</h1>
+                <h1>PPP pricing calculator: a fair app price in every country</h1>
                 <p class="ppp-lede">Type the price you charge in one country. I'll work out a price for all
                     <span data-ppp-count>192</span> App Store and Google Play countries, in 5 tiers based on what money
                     actually buys there. It grew out of pricing my own apps. The data is public, the maths is shown
@@ -178,6 +242,8 @@
 
             <div id="ppp-results" class="ppp-results">
                 <p class="ppp-empty">Loading prices…</p>
+                <noscript><p class="ppp-empty">The calculator needs JavaScript. The tiers and the countries in each are
+                        listed under <a href="#method">How the prices are worked out</a>.</p></noscript>
             </div>
         </section>
 
@@ -265,9 +331,30 @@
                             <th scope="col">Countries</th>
                         </tr>
                     </thead>
-                    <tbody id="ppp-tier-table"></tbody>
+                    <tbody id="ppp-tier-table"><!-- ppp:tiers:start -->
+                        <tr><td><span class="ppp-tier t1">1</span> Full price</td><td>≥ 0.75</td><td>1.00×</td><td>38</td></tr>
+                        <tr><td><span class="ppp-tier t2">2</span> High</td><td>0.55 to &lt; 0.75</td><td>0.60×</td><td>32</td></tr>
+                        <tr><td><span class="ppp-tier t3">3</span> Upper middle</td><td>0.40 to &lt; 0.55</td><td>0.45×</td><td>49</td></tr>
+                        <tr><td><span class="ppp-tier t4">4</span> Lower middle</td><td>0.28 to &lt; 0.40</td><td>0.35×</td><td>57</td></tr>
+                        <tr><td><span class="ppp-tier t5">5</span> Low</td><td>0.00 to &lt; 0.28</td><td>0.25×</td><td>16</td></tr>
+                        <!-- ppp:tiers:end --></tbody>
                 </table>
             </div>
+            <details class="ppp-tier-list">
+                <summary>Countries in each tier</summary>
+                <!-- ppp:countries:start -->
+                <h4><span class="ppp-tier t1">1</span> Full price (1.00×, 38 countries)</h4>
+                <p>Anguilla, Australia, Austria, Bahamas, Barbados, Belgium, Bermuda, British Virgin Islands, Canada, Cayman Islands, Denmark, Finland, France, Germany, Gibraltar, Haiti, Iceland, Ireland, Israel, Liechtenstein, Luxembourg, Micronesia, Monaco, Montserrat, Nauru, Netherlands, New Zealand, Norway, Palau, San Marino, Sweden, Switzerland, Tonga, Turks &amp; Caicos Islands, United Kingdom, United States, Vanuatu, Vatican City.</p>
+                <h4><span class="ppp-tier t2">2</span> High (0.60×, about 40% below tier 1, 32 countries)</h4>
+                <p>Antigua &amp; Barbuda, Aruba, Costa Rica, Cyprus, Czechia, Estonia, Greece, Grenada, Hong Kong SAR China, Italy, Jamaica, Japan, Kuwait, Latvia, Lithuania, Macao SAR China, Malta, Papua New Guinea, Portugal, Qatar, Samoa, São Tomé &amp; Príncipe, Singapore, Slovakia, Slovenia, Solomon Islands, South Korea, Spain, St. Kitts &amp; Nevis, St. Vincent &amp; Grenadines, United Arab Emirates, Uruguay.</p>
+                <h4><span class="ppp-tier t3">3</span> Upper middle (0.45×, about 55% below tier 1, 49 countries)</h4>
+                <p>Albania, Argentina, Bahrain, Belize, Bolivia, Bosnia &amp; Herzegovina, Brazil, Bulgaria, Cape Verde, Central African Republic, Chile, China, Comoros, Congo - Kinshasa, Croatia, Djibouti, Dominica, Ecuador, El Salvador, Fiji, Guatemala, Honduras, Hungary, Jordan, Kosovo, Lebanon, Liberia, Maldives, Mexico, Moldova, Montenegro, Morocco, Namibia, Oman, Panama, Peru, Poland, Romania, Saudi Arabia, Serbia, Seychelles, Somalia, South Africa, St. Lucia, Taiwan, Trinidad &amp; Tobago, Türkiye, Turkmenistan, Zimbabwe.</p>
+                <h4><span class="ppp-tier t4">4</span> Lower middle (0.35×, about 65% below tier 1, 57 countries)</h4>
+                <p>Algeria, Angola, Armenia, Azerbaijan, Belarus, Benin, Botswana, Brunei, Burkina Faso, Cambodia, Cameroon, Chad, Colombia, Congo - Brazzaville, Côte d’Ivoire, Dominican Republic, Eritrea, Eswatini, Gabon, Georgia, Ghana, Guinea, Guinea-Bissau, Guyana, Indonesia, Iraq, Kazakhstan, Kenya, Kyrgyzstan, Libya, Madagascar, Malawi, Malaysia, Mali, Mauritania, Mauritius, Mongolia, Mozambique, Nicaragua, Niger, North Macedonia, Paraguay, Philippines, Russia, Senegal, Sri Lanka, Suriname, Tanzania, Thailand, Togo, Tunisia, Uganda, Ukraine, Uzbekistan, Venezuela, Vietnam, Zambia.</p>
+                <h4><span class="ppp-tier t5">5</span> Low (0.25×, about 75% below tier 1, 16 countries)</h4>
+                <p>Afghanistan, Bangladesh, Bhutan, Egypt, Ethiopia, Gambia, India, Laos, Myanmar (Burma), Nepal, Nigeria, Pakistan, Rwanda, Sierra Leone, Tajikistan, Yemen.</p>
+                <!-- ppp:countries:end -->
+            </details>
 
             <h3>The formula</h3>
             <ol class="ppp-formula">
@@ -292,7 +379,7 @@
                         rel="noopener noreferrer">IMF World Economic Outlook</a> by more than 20% (usually a currency
                     change caught halfway, as with Bulgaria and the euro), the IMF figure is used. Hover a ratio to see
                     its source.</li>
-                <li><strong>PPP data:</strong> downloaded <span data-ppp-built></span><span data-ppp-checked
+                <li><strong>PPP data:</strong> downloaded <span data-ppp-built>12 December 2026</span><span data-ppp-checked
                         hidden>, last checked against the World Bank <span data-ppp-checked-date></span></span>.</li>
                 <li><strong>Store countries and currencies:</strong> the <span data-ppp-apple>175</span> App Store
                     territories and <span data-ppp-play>174</span> Google Play countries, each with the currency that
@@ -324,6 +411,39 @@
                 local storage. No cookies, no tracking. Code on <a
                     href="https://github.com/ibrahimbroachwala/tappstudio-landing/tree/release/ppp" target="_blank"
                     rel="noopener noreferrer">GitHub</a>, <a href="license/">licence and data credits</a>.</p>
+        </section>
+        <section class="wrap ppp-doc ppp-faq" id="faq">
+            <h2>Questions</h2>
+            <h3>What is PPP pricing for apps?</h3>
+            <p>PPP (purchasing power parity) pricing charges each country a price that matches what money buys there,
+                instead of converting one price at the exchange rate. A $4.99 subscription is an easy yes in the US but a
+                big spend where everyday prices are a third as high, so PPP pricing lowers it there and keeps it the same
+                where prices are similar to the US.</p>
+            <h3>Don't Apple and Google already set prices for other countries?</h3>
+            <p>They convert your base price using exchange rates and local taxes, so the price is roughly the same in
+                dollars everywhere. That's equal in currency, not in what people can afford. This tool uses World Bank
+                price levels instead, then helps you set the prices on both stores.</p>
+            <h3>How do I set regional prices in App Store Connect and Google Play Console?</h3>
+            <p>You can type each country's price by hand in App Store Connect (the price schedule of a subscription or
+                in-app purchase) and in Play Console (the product's prices), but with <span data-ppp-apple>175</span>
+                territories that takes a while. The “Set up these prices with AI” button builds a prompt for a coding AI
+                that writes a <code>pricing.yaml</code> with every price and a script for each store that uses the App
+                Store Connect API and the Google Play Android Developer API, with a dry run first. The steps are under
+                <a href="#how-to">How to use this</a>.</p>
+            <h3>Which countries get lower prices?</h3>
+            <p>Countries go into 5 tiers by their World Bank price level ratio. Tier 1 keeps the full price; the lowest
+                tier is about a quarter of it. Open “Countries in each tier” under <a href="#method">How the prices are
+                    worked out</a> for the full list.</p>
+            <h3>Can people switch to a cheaper country to pay less?</h3>
+            <p>Both stores charge in the country of the person's Apple ID or Google account, and changing it usually
+                needs a payment method from the new country, so it's rare in practice.</p>
+            <h3>Is it free?</h3>
+            <p>Yes. There's no sign-up and no tracking, nothing you type leaves your browser, and the code is open
+                source under the <a href="license/">MIT License</a>.</p>
+            <h3>How often should I update my regional prices?</h3>
+            <p>PPP data comes out once a year, so a yearly check is enough for most countries. Fast-moving currencies
+                such as the Turkish lira, Argentine peso, Egyptian pound and Nigerian naira are worth rechecking every
+                few months.</p>
         </section>
     </main>
 

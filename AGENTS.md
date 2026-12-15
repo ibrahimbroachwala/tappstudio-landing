@@ -4,7 +4,7 @@ This file provides guidance to Codex (claude.ai/code) when working with code in 
 
 ## What this is
 
-Static site for tappStudio (https://tappstudio.in, served from `www.tappstudio.in` per `CNAME`), an independent app studio that showcases its own products. The site is the studio's home first: keep copy free of pitches everywhere except the "Work with me" section (`#work`), the one place that invites briefs for MVPs and custom apps (no calendar booking there). It is published directly from the repo with GitHub Pages: no package.json, no bundler, no framework, no test suite. Plain HTML, CSS and vanilla JS. Work happens on `release`; `main` is the default branch for PRs.
+Static site for tappStudio (served from `https://www.tappstudio.in/` per `CNAME`; the bare `tappstudio.in` 301s there, so every canonical, `og:url`, JSON-LD URL, sitemap entry and `llms.txt` link uses the `www` host), an independent app studio that showcases its own products. The site is the studio's home first: keep copy free of pitches everywhere except the "Work with me" section (`#work`), the one place that invites briefs for MVPs and custom apps (no calendar booking there). It is published directly from the repo with GitHub Pages: no package.json, no bundler, no framework, no test suite. Plain HTML, CSS and vanilla JS. Work happens on `release`; `main` is the default branch for PRs.
 
 ## Commands
 
