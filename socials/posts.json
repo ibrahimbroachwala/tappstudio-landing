@@ -11047,7 +11047,7 @@
       "title": "Only the people in the split get the ping",
       "text": "When you add an expense in Splitup, only the people in that expense get a notification.\n\nSay there are six of you on a trip. Ali pays $36 for a taxi and splits it with Max and Sara. Only they need to know. The other three don't get anything.\n\nThe notification also shows your own share. It says $12, not just $36, so you don't have to do the maths.\n\nSame with payments. If Max pays you back $30, the group doesn't get a notification about it.\n\nI don't want six phones buzzing because someone bought a coffee. 🔕",
       "alt": {
-        "summary": "Splitup card. Headline: Six in the group. Three get the ping. A notification reads 'Taxi to the airport, $36' with 'Your share $12'. Below, six people by name: Ali, Max and Sara in yellow with a bell; Zoe, Omar and Lin faded and dashed.",
+        "summary": "Splitup card. Headline: Six in the group. Three get the ping. Six phones in two rows. Top row, lit up with a bell: Ali, Max and Sara, each showing a notification 'Taxi, $36' with 'Your share $12'. Bottom row, dark screens: Zoe, Omar and Lin.",
         "slides": []
       },
       "status": "planned",
@@ -11058,8 +11058,8 @@
       "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
       "images": [
         [
-          "img/1bfef725c1d253be.webp",
-          "img/1bfef725c1d253be-t.webp",
+          "img/46fceead5536493c.webp",
+          "img/46fceead5536493c-t.webp",
           "splitup-LI-22.jpg"
         ]
       ]
@@ -11073,7 +11073,7 @@
       "title": "Only the people in the split get the ping",
       "text": "Add an expense in Splitup and only the people in it get a notification. It shows your own share too, so you don't have to do the maths.\n\nIf Max pays you back, the rest of the group doesn't hear about it.\n\nI don't want six phones buzzing over one coffee. 🔕",
       "alt": {
-        "summary": "Splitup card. Headline: Six in the group. Three get the ping. A notification reads 'Taxi to the airport, $36' with 'Your share $12'. Below, six people by name: Ali, Max and Sara in yellow with a bell; Zoe, Omar and Lin faded and dashed.",
+        "summary": "Splitup card. Headline: Six in the group. Three get the ping. Six phones in two rows. Top row, lit up with a bell: Ali, Max and Sara, each showing a notification 'Taxi, $36' with 'Your share $12'. Bottom row, dark screens: Zoe, Omar and Lin.",
         "slides": []
       },
       "status": "planned",
@@ -11084,8 +11084,8 @@
       "reply": "Splitup is free to start on iOS and Android:\nhttps://splitup.tappstudio.in",
       "images": [
         [
-          "img/1bfef725c1d253be.webp",
-          "img/1bfef725c1d253be-t.webp",
+          "img/46fceead5536493c.webp",
+          "img/46fceead5536493c-t.webp",
           "splitup-X-13.jpg"
         ]
       ]
@@ -12895,5 +12895,5 @@
       ]
     }
   ],
-  "built": "15 Dec 2026, 10:40 IST"
+  "built": "15 Dec 2026, 11:05 IST"
 }
