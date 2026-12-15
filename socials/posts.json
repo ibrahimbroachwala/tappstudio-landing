@@ -30,6 +30,11 @@
       "key": "mydeen",
       "label": "My Deen",
       "accent": "#2D90B5"
+    },
+    {
+      "key": "hunarcircle",
+      "label": "Hunar Circle",
+      "accent": "#2e8f73"
     }
   ],
   "posts": [
@@ -12893,7 +12898,262 @@
           "mydeen-X-07.jpg"
         ]
       ]
+    },
+    {
+      "brand": "hunarcircle",
+      "platform": "IG",
+      "id": "IG-01",
+      "date": "2026-12-15",
+      "time": "8:00 pm IST",
+      "status": "ready",
+      "title": "Why join Hunar Circle",
+      "carousel": true,
+      "note": "Post on @hunarcircle_. Carousel slides made in tappstudio_socials/hunarcircle (tools/build_ig.py, render_hc.sh). First post from this calendar for Hunar Circle: if Scheduled/Posted won't save, add \"hunarcircle\" to the allowed brands in the Firestore status rule.",
+      "warn": false,
+      "posted": "",
+      "text": "Anyone know a good tailor in Pune?? 🧵\nForwarded many times. Answered by a cousin who knows someone. Maybe.\n\nHunar Circle gives your skill a page of its own:\n🔗 Your own link, hunarcircle.com/yourname, for your bio, Status and visiting card\n🔎 Found by skill and city, and on Google too\n✅ A verified badge, after a real person checks your page\n📊 A dashboard with your page views and contact taps\n🔒 Your number is never shown as text\n🆓 Free. No fees, no commission\n\nMake your Hunar card at hunarcircle.com, link in bio.\n\n#HunarCircle #DawoodiBohra #Bohra #BohraBusiness #SupportLocal #SmallBusiness",
+      "alt": {
+        "summary": "Six slides on why to join Hunar Circle, in green, gold and ivory.",
+        "slides": [
+          "'Your hunar deserves more than a forwarded message.' Above it, a forwarded WhatsApp message asking for a good tailor in Pune, and a reply saying a cousin knows someone.",
+          "'A page with your name on it.' A link pill reading hunarcircle.com/yourname, and three places to use it: Instagram bio, WhatsApp status, visiting card.",
+          "'Found by skill and city.' A search for Tailor in Pune with three verified sample results, two marked Open to work.",
+          "'Checked by a real person.' The gold verified badge in a ring. Every page is reviewed before it goes live.",
+          "'See who is interested.' A dashboard card with 126 page views, 18 contact taps and a seven day bar chart, marked as example numbers.",
+          "'Private, and always free.' Your number is never shown as text, no fees or commission, get featured in Hunar Shoutouts and the monthly newsletter. Button: List it free at hunarcircle.com."
+        ]
+      },
+      "images": [
+        [
+          "img/fba48edfd9417e10.webp",
+          "img/fba48edfd9417e10-t.webp",
+          "hunarcircle-IG-01-01.jpg"
+        ],
+        [
+          "img/c9f029317fb7d2a9.webp",
+          "img/c9f029317fb7d2a9-t.webp",
+          "hunarcircle-IG-01-02.jpg"
+        ],
+        [
+          "img/231a44844f146d3c.webp",
+          "img/231a44844f146d3c-t.webp",
+          "hunarcircle-IG-01-03.jpg"
+        ],
+        [
+          "img/686ae2c073317673.webp",
+          "img/686ae2c073317673-t.webp",
+          "hunarcircle-IG-01-04.jpg"
+        ],
+        [
+          "img/61b4f6c7a1aa3fbd.webp",
+          "img/61b4f6c7a1aa3fbd-t.webp",
+          "hunarcircle-IG-01-05.jpg"
+        ],
+        [
+          "img/585b8789763b751e.webp",
+          "img/585b8789763b751e-t.webp",
+          "hunarcircle-IG-01-06.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "hunarcircle",
+      "platform": "IG",
+      "id": "IG-02",
+      "date": "2026-12-18",
+      "time": "8:00 pm IST",
+      "status": "ready",
+      "title": "This is your Hunar card",
+      "carousel": true,
+      "note": "Post on @hunarcircle_. Carousel slides made in tappstudio_socials/hunarcircle (tools/build_ig.py, render_hc.sh).",
+      "warn": false,
+      "posted": "",
+      "text": "This is what your Hunar card looks like. 🪪\n\nAt the top: your photo, your skills, years of experience, your city, and whether you are Open to work or Hiring. Then one Get in touch button for Call, WhatsApp or email.\n\nScroll down and there is room for your story, the places you have worked and the businesses you run. Each business gets its own page.\n\nTap Share and you get a ready-made card with a QR code for your WhatsApp Status. Your link also opens as a rich preview in any chat.\n\nFatema is a sample card. Sadly, so is her thaal. 🍛\n\nCreate yours free at hunarcircle.com, link in bio.\n\n#HunarCircle #DawoodiBohra #Bohra #BohraBusiness #SupportLocal #SmallBusiness",
+      "alt": {
+        "summary": "Five slides showing a personal Hunar card, using a sample profile, Fatema Rangwala, a caterer in Mumbai.",
+        "slides": [
+          "'This is your Hunar card.' A phone shows the sample profile: avatar, name with verified tick, skills, city, Open to work and a Get in touch button.",
+          "'What people see first.' The same phone with five numbered points: photo and badge, your skills, experience and city, Open to work or Hiring, and Get in touch.",
+          "'More than a visiting card.' Cards for About me, Experience, Businesses with its own verified page, and member since, views and verified.",
+          "'And a card for your Status.' The profile share card with a QR code shown inside a phone story.",
+          "'Make yours in a few minutes.' Sign up free, fill in your skills and city, and it is checked before it goes live. Button: Create your Hunar card."
+        ]
+      },
+      "images": [
+        [
+          "img/b91aa8d6ac56bb73.webp",
+          "img/b91aa8d6ac56bb73-t.webp",
+          "hunarcircle-IG-02-01.jpg"
+        ],
+        [
+          "img/6de6cc25d3cb5944.webp",
+          "img/6de6cc25d3cb5944-t.webp",
+          "hunarcircle-IG-02-02.jpg"
+        ],
+        [
+          "img/c2bc83a60df23154.webp",
+          "img/c2bc83a60df23154-t.webp",
+          "hunarcircle-IG-02-03.jpg"
+        ],
+        [
+          "img/40ec168b41b02a49.webp",
+          "img/40ec168b41b02a49-t.webp",
+          "hunarcircle-IG-02-04.jpg"
+        ],
+        [
+          "img/e7dbad72ea73d000.webp",
+          "img/e7dbad72ea73d000-t.webp",
+          "hunarcircle-IG-02-05.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "hunarcircle",
+      "platform": "IG",
+      "id": "IG-03",
+      "date": "2026-12-22",
+      "time": "8:00 pm IST",
+      "status": "ready",
+      "title": "What you can do on Hunar Circle",
+      "carousel": true,
+      "note": "Post on @hunarcircle_. Carousel slides made in tappstudio_socials/hunarcircle (tools/build_ig.py, render_hc.sh).",
+      "warn": false,
+      "posted": "",
+      "text": "Four things you can do on Hunar Circle 👇\n\n1️⃣ Find someone by skill. 17 skills, from tailors to lawyers, filtered by city and by Open to work or Hiring.\n2️⃣ Reach them directly on WhatsApp, Call or email. No middleman, no \"DM for price\".\n3️⃣ List yourself with a Hunar card, plus up to five businesses and places you have worked.\n4️⃣ Get seen with a share card for your Status, your own stats, and a chance at Hunar Shoutouts and the monthly newsletter.\n\nhunarcircle.com, link in bio.\n\n#HunarCircle #DawoodiBohra #Bohra #BohraBusiness #SupportLocal #SmallBusiness",
+      "alt": {
+        "summary": "Five slides touring what you can do on Hunar Circle.",
+        "slides": [
+          "'What you can do on Hunar Circle.' Four items: find someone, reach them, list yourself, get seen.",
+          "'Find someone by skill.' All 17 skill chips, from Tailoring and Stitching to Jewellery and Gemstones, with Photography and Videography selected.",
+          "'Reach them directly.' A contact card for a sample member with WhatsApp, Call and Email buttons.",
+          "'List yourself and your business.' A green Hunar card and a gold business card side by side.",
+          "'Get seen, and see it working.' Four tiles: share card, your stats, Hunar Shoutouts, the newsletter."
+        ]
+      },
+      "images": [
+        [
+          "img/6366a6d05bfcc62e.webp",
+          "img/6366a6d05bfcc62e-t.webp",
+          "hunarcircle-IG-03-01.jpg"
+        ],
+        [
+          "img/db5e953910c80ed3.webp",
+          "img/db5e953910c80ed3-t.webp",
+          "hunarcircle-IG-03-02.jpg"
+        ],
+        [
+          "img/0c6f80f6fde7d1e2.webp",
+          "img/0c6f80f6fde7d1e2-t.webp",
+          "hunarcircle-IG-03-03.jpg"
+        ],
+        [
+          "img/85da47990d77cc5d.webp",
+          "img/85da47990d77cc5d-t.webp",
+          "hunarcircle-IG-03-04.jpg"
+        ],
+        [
+          "img/ffbe6e5c1f99d92f.webp",
+          "img/ffbe6e5c1f99d92f-t.webp",
+          "hunarcircle-IG-03-05.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "hunarcircle",
+      "platform": "IG",
+      "id": "IG-04",
+      "date": "2026-12-25",
+      "time": "8:00 pm IST",
+      "status": "ready",
+      "title": "Your business gets its own page",
+      "carousel": true,
+      "note": "Post on @hunarcircle_. Carousel slides made in tappstudio_socials/hunarcircle (tools/build_ig.py, render_hc.sh). Features a real listing: Amafhh Mukhwas by Arwa Mithaiwala (hunarcircle.com/business/amafhh-mukhwas-26d03a). Tag @amafhmukhwas, and let Arwa know before it goes out.",
+      "warn": false,
+      "posted": "",
+      "text": "Your business gets its own page on Hunar Circle. 🏪\n\nThis is Amafhh Mukhwas, run by Arwa Mithaiwala in Dombivli since 2020. Suva, seeds and dried fruit mukhwas, and a tagline we fully agree with after a heavy thaal: where taste meets health. 🌿\n\nWhat a business page has:\n📍 Logo, one line about what you sell, category and city\n📲 A Get in touch button on the business's own WhatsApp number, not a personal one\n📸 Photos of the actual work, and tags for what you make\n🔗 Your Instagram, and a website if you have one\n✅ Its own verified badge, checked separately from the owner's Hunar card\n\nEvery business also gets a share card with a QR code. Post it on your Status or print it for the counter.\n\nNew here? List just the business in two short steps. Already a member? Add it from your account. Free, as always.\n\nhunarcircle.com, link in bio. Amafhh is on Instagram at @amafhmukhwas.\n\n#HunarCircle #DawoodiBohra #Bohra #BohraBusiness #SupportLocal #SmallBusiness",
+      "alt": {
+        "summary": "Five slides on business pages, using the real Hunar Circle listing for Amafhh Mukhwas, a mukhwas business in Dombivli East run by Arwa Mithaiwala.",
+        "slides": [
+          "'Your business gets its own page. Like Amafhh Mukhwas, run by Arwa Mithaiwala in Dombivli.' On gold, a phone shows the live Amafhh Mukhwas page with its logo, verified tick, tagline, category, city and Get in touch.",
+          "'Everything a customer asks first.' The same page with six numbered points: the logo, name and one line ('Where taste meets health'), category and city, Get in touch on the business's own WhatsApp number, links, and business photos under the card.",
+          "'Photos of the actual work.' Three Amafhh photos: a product poster and two bowls of mukhwas, then the What we make tags (mukhwas, health foods, healthy choice, silat product, ramadan gifting, small business) and an owner card for Arwa Mithaiwala, 5 years of experience.",
+          "'Share it like a shop sign.' Amafhh Mukhwas's business share card with a QR code inside a phone story. Each business is verified on its own.",
+          "'List your business, free.' New members can list just the business in two short steps. Button: hunarcircle.com."
+        ]
+      },
+      "images": [
+        [
+          "img/147cc06b9407067b.webp",
+          "img/147cc06b9407067b-t.webp",
+          "hunarcircle-IG-04-01.jpg"
+        ],
+        [
+          "img/640a310ee35aabe4.webp",
+          "img/640a310ee35aabe4-t.webp",
+          "hunarcircle-IG-04-02.jpg"
+        ],
+        [
+          "img/525ef6e38b42aaf0.webp",
+          "img/525ef6e38b42aaf0-t.webp",
+          "hunarcircle-IG-04-03.jpg"
+        ],
+        [
+          "img/a42e77a4f7b1c833.webp",
+          "img/a42e77a4f7b1c833-t.webp",
+          "hunarcircle-IG-04-04.jpg"
+        ],
+        [
+          "img/a2a8e5f05a659815.webp",
+          "img/a2a8e5f05a659815-t.webp",
+          "hunarcircle-IG-04-05.jpg"
+        ]
+      ]
+    },
+    {
+      "brand": "hunarcircle",
+      "platform": "IG",
+      "id": "IG-05",
+      "date": "2026-12-29",
+      "time": "8:00 pm IST",
+      "status": "ready",
+      "title": "Checked by a person",
+      "carousel": true,
+      "note": "Post on @hunarcircle_. Carousel slides made in tappstudio_socials/hunarcircle (tools/build_ig.py, render_hc.sh).",
+      "warn": false,
+      "posted": "",
+      "text": "Every page on Hunar Circle was checked by a person. ✅\n\nHow a page goes live:\n1. Join, free\n2. Add your work: the businesses you run and the places you have worked\n3. Get approved: our team checks each profile and each business. While we are at it, we check your links work, fix typos and help your business look presentable\n4. Get listed: people find you by skill and city\n\nYour number is never shown as text. People reach you through Call and WhatsApp buttons, so nobody can copy it into a broadcast list.\n\nhunarcircle.com, link in bio.\n\n#HunarCircle #DawoodiBohra #Bohra #BohraBusiness #SupportLocal #SmallBusiness",
+      "alt": {
+        "summary": "Four slides on how Hunar Circle checks listings and keeps numbers private.",
+        "slides": [
+          "'Every page here was checked by a person.' The gold verified badge on green. No bots, no automatic approvals.",
+          "'How a page goes live.' Four steps: Join, Add your work, Get approved, Get listed. Under Get approved, three ticks: we check that your links work, we fix typos, we help your business look presentable.",
+          "'Your number stays private.' A crossed-out phone number marked Not here, next to WhatsApp and Call buttons marked Here.",
+          "'A souq of talent, checked by hand.' Button: hunarcircle.com."
+        ]
+      },
+      "images": [
+        [
+          "img/4cc940aa238eec0e.webp",
+          "img/4cc940aa238eec0e-t.webp",
+          "hunarcircle-IG-05-01.jpg"
+        ],
+        [
+          "img/90113548e03e8e2b.webp",
+          "img/90113548e03e8e2b-t.webp",
+          "hunarcircle-IG-05-02.jpg"
+        ],
+        [
+          "img/23365c61050ac9a9.webp",
+          "img/23365c61050ac9a9-t.webp",
+          "hunarcircle-IG-05-03.jpg"
+        ],
+        [
+          "img/1fb015a267b9da4c.webp",
+          "img/1fb015a267b9da4c-t.webp",
+          "hunarcircle-IG-05-04.jpg"
+        ]
+      ]
     }
   ],
-  "built": "15 Dec 2026, 11:20 IST"
+  "built": "15 Dec 2026, 20:30 IST"
 }
