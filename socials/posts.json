@@ -13381,14 +13381,20 @@
     {
       "brand": "kadak",
       "date": "2026-12-28",
-      "status": "planned",
+      "status": "ready",
       "warn": false,
       "posted": "",
       "carousel": false,
       "title": "Who's rare in a chai shop",
-      "images": [],
+      "images": [
+        [
+          "img/7d5921aab2d0216b.webp",
+          "img/7d5921aab2d0216b-t.webp",
+          "kadak-LI-47.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "",
+        "summary": "Kadak's eight stall Ustaads in rows by rarity: Bablu Bhaiya, Rustom Uncle and Sakharam Mama are common; Gurpreet Paaji, Kamla Maasi and Shabana Aapa are rare; Darius Seth and Murugan Anna are epic; Mela Masterji, Coach Saab and Station Master Ji are Guest Ustaads for the whole tapri.",
         "slides": []
       },
       "platform": "LI",
@@ -13396,19 +13402,25 @@
       "time": "6-8 pm IST",
       "text": "Every stall in Kadak has an Ustaad, and some are harder to find than others.\n\nThe cutting chai, bun maska and vada pav Ustaads are common. Samosa, kulhad masala chai and pakora are rare. The Irani bakery and the kesar kulfi cart are epic. Guest Ustaads only come from pop-up events and Pital Chests, and they work the whole tapri, not one stall.\n\nFinding good cutting chai in Mumbai is easy. A kulfi wala who shows up on time is not. 🍦",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "IMAGE PENDING: the eight stall Ustaads in three rows, common, rare and epic, with a Guest Ustaad set apart."
+      "note": ""
     },
     {
       "brand": "kadak",
       "date": "2026-12-28",
-      "status": "planned",
+      "status": "ready",
       "warn": false,
       "posted": "",
       "carousel": false,
       "title": "Who's rare in a chai shop",
-      "images": [],
+      "images": [
+        [
+          "img/7d5921aab2d0216b.webp",
+          "img/7d5921aab2d0216b-t.webp",
+          "kadak-X-24.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "",
+        "summary": "Kadak's eight stall Ustaads in rows by rarity: Bablu Bhaiya, Rustom Uncle and Sakharam Mama are common; Gurpreet Paaji, Kamla Maasi and Shabana Aapa are rare; Darius Seth and Murugan Anna are epic; Mela Masterji, Coach Saab and Station Master Ji are Guest Ustaads for the whole tapri.",
         "slides": []
       },
       "platform": "X",
@@ -13416,48 +13428,144 @@
       "time": "4:00 pm IST",
       "text": "In Kadak, the Ustaads for cutting chai, bun maska and vada pav are common. Samosa, kulhad chai and pakora are rare. The Irani bakery and the kulfi wala are epic.\n\nFinding good cutting chai in Mumbai is easy. A kulfi wala who shows up on time is not. 🍦",
       "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
-      "note": "X version of LI-47. IMAGE PENDING: the eight stall Ustaads in three rows, common, rare and epic, with a Guest Ustaad set apart."
+      "note": "X version of LI-47."
     },
     {
       "brand": "kadak",
       "date": "2026-12-30",
-      "status": "planned",
+      "status": "ready",
       "warn": false,
       "posted": "",
       "carousel": false,
       "title": "Free players get the kulhad too",
-      "images": [],
+      "images": [
+        [
+          "img/0903dd3da499827c.webp",
+          "img/0903dd3da499827c-t.webp",
+          "kadak-LI-48.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "",
+        "summary": "The Festival Pass sheet as in the game: a Free lane and a Festival Pass lane either side of a rail of tier numbers. Tiers 9 to 11, 20, 29 and 30 are shown. December's Christmas kulhad is highlighted at tier 10 on the Pass lane and at tier 30 on the Free lane.",
         "slides": []
       },
       "platform": "LI",
       "id": "LI-48",
       "time": "6-8 pm IST",
-      "text": "Every month in Kadak has its own kulhad skin to keep.\n\nWith the Utsav Pass, you get it at tier 10. Without it, you get it at tier 30. Same kulhad. The Pass adds more: the month's decoration, more Elaichi, longer Time Leaps.\n\nI didn't want a paid pass that locks free players out of the month's keepsake. Paying gets you there sooner. ☕",
+      "text": "Every month in Kadak has its own kulhad skin to keep.\n\nWith the Festival Pass, you get it at tier 10. Without it, you get it at tier 30. Same kulhad. The Pass adds more: the month's decoration, more Elaichi, longer Time Leaps.\n\nI didn't want a paid pass that locks free players out of the month's keepsake. Paying gets you there sooner. ☕",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "IMAGE PENDING: the Festival Pass track with two lanes, the same kulhad marked at tier 10 (Pass) and tier 30 (free)."
+      "note": ""
     },
     {
       "brand": "kadak",
       "date": "2026-12-30",
-      "status": "planned",
+      "status": "ready",
       "warn": false,
       "posted": "",
       "carousel": false,
       "title": "Free players get the kulhad too",
-      "images": [],
+      "images": [
+        [
+          "img/0903dd3da499827c.webp",
+          "img/0903dd3da499827c-t.webp",
+          "kadak-X-25.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "",
+        "summary": "The Festival Pass sheet as in the game: a Free lane and a Festival Pass lane either side of a rail of tier numbers. Tiers 9 to 11, 20, 29 and 30 are shown. December's Christmas kulhad is highlighted at tier 10 on the Pass lane and at tier 30 on the Free lane.",
         "slides": []
       },
       "platform": "X",
       "id": "X-25",
       "time": "4:00 pm IST",
-      "text": "Every month in Kadak has a kulhad you can keep.\n\nWith the Utsav Pass, it's at tier 10. Without it, it's at tier 30. Same kulhad.\n\nPaying gets you there sooner. It doesn't get you something free players can never have. ☕",
+      "text": "Every month in Kadak has a kulhad you can keep.\n\nWith the Festival Pass, it's at tier 10. Without it, it's at tier 30. Same kulhad.\n\nPaying gets you there sooner. It doesn't get you something free players can never have. ☕",
       "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
-      "note": "X version of LI-48. IMAGE PENDING: the Festival Pass track with two lanes, the same kulhad marked at tier 10 (Pass) and tier 30 (free)."
+      "note": "X version of LI-48."
+    },
+    {
+      "brand": "kadak",
+      "date": "2026-12-18",
+      "status": "ready",
+      "warn": false,
+      "posted": "",
+      "title": "New store screenshots",
+      "platform": "LI",
+      "id": "LI-49",
+      "time": "6-8 pm IST",
+      "carousel": true,
+      "images": [
+        [
+          "img/b736f364b67ad319.webp",
+          "img/b736f364b67ad319-t.webp",
+          "kadak-LI-49-01.jpg"
+        ],
+        [
+          "img/650e843678e0587e.webp",
+          "img/650e843678e0587e-t.webp",
+          "kadak-LI-49-02.jpg"
+        ],
+        [
+          "img/a8afafad8f96543a.webp",
+          "img/a8afafad8f96543a-t.webp",
+          "kadak-LI-49-03.jpg"
+        ],
+        [
+          "img/abdcdbbaa520d621.webp",
+          "img/abdcdbbaa520d621-t.webp",
+          "kadak-LI-49-04.jpg"
+        ],
+        [
+          "img/bd0adc0998e8dfab.webp",
+          "img/bd0adc0998e8dfab-t.webp",
+          "kadak-LI-49-05.jpg"
+        ],
+        [
+          "img/ebe31418fd533711.webp",
+          "img/ebe31418fd533711-t.webp",
+          "kadak-LI-49-06.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "A 6-slide carousel of Kadak's 10 new App Store screenshots: a cover grid, then two screenshots per slide.",
+        "slides": [
+          "Cover: 'New store screenshots.' All 10 of Kadak's new App Store screenshots in a grid of two rows.",
+          "Screenshots 1 and 2: 'Step behind your own chai tapri!' and 'From cutting chai to kulfi, 8 stalls!'",
+          "Screenshots 3 and 4: 'A master for every stall, 8 Ustaads!' with eight painted Ustaad portraits, and 'How far will your chai go? 28 cities!' with the route map of India.",
+          "Screenshots 5 and 6: 'Your tapri pours while you sleep, chai money!' with the welcome-back screen, and 'Many tapris, one chai chain!' with the outlet list.",
+          "Screenshots 7 and 8: 'Collect 30 engines and coaches, all aboard!' with the Vande Bharat card, and 'A new festival menu every month!' with December's Christmas festival.",
+          "Screenshots 9 and 10: 'Secret recipes, big boosts, Nuskhe!' and 'Pop-up tapris at melas and stadiums!'"
+        ]
+      },
+      "text": "I redid all 10 of Kadak's App Store screenshots.\n\nEach one is a real screen from the game with one loud line under it, the way a stall owner calls out to the street: 8 stalls! 8 Ustaads! 28 cities! All aboard!\n\nIn order: your own tapri, the eight stalls, the Ustaads, the map of 28 cities, the welcome-back screen after your tapri kept pouring while you slept, the chain of tapris, the rail yard, the festival of the month, the Nuskhe, and the pop-up tapris at melas and stadiums.\n\nThe Hindi store page gets the same ten, in Hindi. ☕",
+      "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
+      "note": "Post as a LinkedIn document carousel: upload li-49-new-screenshots.pdf from tappstudio_socials/kadak/posts/linkedin/li-49-new-screenshots/."
+    },
+    {
+      "brand": "kadak",
+      "date": "2026-12-18",
+      "status": "ready",
+      "warn": false,
+      "posted": "",
+      "title": "New store screenshots",
+      "platform": "X",
+      "id": "X-26",
+      "time": "4:00 pm IST",
+      "carousel": false,
+      "images": [
+        [
+          "img/b736f364b67ad319.webp",
+          "img/b736f364b67ad319-t.webp",
+          "kadak-X-26.jpg"
+        ]
+      ],
+      "alt": {
+        "summary": "Cover: 'New store screenshots.' All 10 of Kadak's new App Store screenshots in a grid of two rows.",
+        "slides": []
+      },
+      "text": "I redid all 10 of Kadak's store screenshots.\n\nEach one is a real game screen with one loud line under it: 8 stalls! 8 Ustaads! 28 cities! All aboard!\n\nThe Hindi store page gets the same ten, in Hindi. ☕",
+      "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
+      "note": "X version of LI-49."
     }
   ],
-  "built": "16 Dec 2026, 11:20 IST"
+  "built": "16 Dec 2026, 11:30 IST"
 }
