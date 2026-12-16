@@ -13495,40 +13495,46 @@
       "carousel": true,
       "images": [
         [
-          "img/b736f364b67ad319.webp",
-          "img/b736f364b67ad319-t.webp",
+          "img/a5b49757a99b4b16.webp",
+          "img/a5b49757a99b4b16-t.webp",
           "kadak-LI-49-01.jpg"
         ],
         [
-          "img/650e843678e0587e.webp",
-          "img/650e843678e0587e-t.webp",
+          "img/59d271a8b2869ba4.webp",
+          "img/59d271a8b2869ba4-t.webp",
           "kadak-LI-49-02.jpg"
         ],
         [
-          "img/a8afafad8f96543a.webp",
-          "img/a8afafad8f96543a-t.webp",
+          "img/6d40cb8e2d6e405e.webp",
+          "img/6d40cb8e2d6e405e-t.webp",
           "kadak-LI-49-03.jpg"
         ],
         [
-          "img/abdcdbbaa520d621.webp",
-          "img/abdcdbbaa520d621-t.webp",
+          "img/5b42e745b87023be.webp",
+          "img/5b42e745b87023be-t.webp",
           "kadak-LI-49-04.jpg"
         ],
         [
-          "img/bd0adc0998e8dfab.webp",
-          "img/bd0adc0998e8dfab-t.webp",
+          "img/39965e227645b55a.webp",
+          "img/39965e227645b55a-t.webp",
           "kadak-LI-49-05.jpg"
         ],
         [
-          "img/ebe31418fd533711.webp",
-          "img/ebe31418fd533711-t.webp",
+          "img/c478eff2854bd6d4.webp",
+          "img/c478eff2854bd6d4-t.webp",
           "kadak-LI-49-06.jpg"
+        ],
+        [
+          "img/55af3b17452993c7.webp",
+          "img/55af3b17452993c7-t.webp",
+          "kadak-LI-49-07.jpg"
         ]
       ],
       "alt": {
-        "summary": "A 6-slide carousel of Kadak's 10 new App Store screenshots: a cover grid, then two screenshots per slide.",
+        "summary": "A 7-slide carousel of Kadak's 10 new App Store screenshots: a cover grid, a before and after comparison, then two screenshots per slide.",
         "slides": [
           "Cover: 'New store screenshots.' All 10 of Kadak's new App Store screenshots in a grid of two rows.",
+          "Before and after. Before: three old screenshots with the game inside a phone frame on a night street, flat art and a small headline on top. After: the same three screens redone, full screen with painted art and one loud line at the bottom: Chai tapri! 8 stalls! 8 Ustaads!",
           "Screenshots 1 and 2: 'Step behind your own chai tapri!' and 'From cutting chai to kulfi, 8 stalls!'",
           "Screenshots 3 and 4: 'A master for every stall, 8 Ustaads!' with eight painted Ustaad portraits, and 'How far will your chai go? 28 cities!' with the route map of India.",
           "Screenshots 5 and 6: 'Your tapri pours while you sleep, chai money!' with the welcome-back screen, and 'Many tapris, one chai chain!' with the outlet list.",
@@ -13536,7 +13542,7 @@
           "Screenshots 9 and 10: 'Secret recipes, big boosts, Nuskhe!' and 'Pop-up tapris at melas and stadiums!'"
         ]
       },
-      "text": "I redid all 10 of Kadak's App Store screenshots.\n\nEach one is a real screen from the game with one loud line under it, the way a stall owner calls out to the street: 8 stalls! 8 Ustaads! 28 cities! All aboard!\n\nIn order: your own tapri, the eight stalls, the Ustaads, the map of 28 cities, the welcome-back screen after your tapri kept pouring while you slept, the chain of tapris, the rail yard, the festival of the month, the Nuskhe, and the pop-up tapris at melas and stadiums.\n\nThe Hindi store page gets the same ten, in Hindi. ☕",
+      "text": "I redid all 10 of Kadak's App Store screenshots. Here's what changed, and why.\n\nThe old set put the game inside a phone frame on a night street. It looked nice, but the game itself took up about half of each image, and the headline sat at the top in small type with a sentence under it.\n\nThe new set drops the phone. The real game screen fills the whole image, so you see the stalls and the Ustaads the way you will when you open the app. And the art is the painted style the game has now, not the older flat one.\n\nEach screenshot also has just one big line at the bottom: 8 stalls! 8 Ustaads! 28 cities! All aboard! Store screenshots are small, and people look at them while scrolling. One loud line still reads at that size. A headline plus a sentence didn't.\n\nThe Hindi store page gets the same ten, in Hindi.\n\nIf you make apps or play games, I'd like your opinion: which makes you hit install, a real screen like these, or a designed one like the old set? ☕",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
       "note": "Post as a LinkedIn document carousel: upload li-49-new-screenshots.pdf from tappstudio_socials/kadak/posts/linkedin/li-49-new-screenshots/."
     },
@@ -13553,8 +13559,8 @@
       "carousel": false,
       "images": [
         [
-          "img/b736f364b67ad319.webp",
-          "img/b736f364b67ad319-t.webp",
+          "img/a5b49757a99b4b16.webp",
+          "img/a5b49757a99b4b16-t.webp",
           "kadak-X-26.jpg"
         ]
       ],
@@ -13567,5 +13573,5 @@
       "note": "X version of LI-49."
     }
   ],
-  "built": "16 Dec 2026, 11:30 IST"
+  "built": "16 Dec 2026, 11:40 IST"
 }
