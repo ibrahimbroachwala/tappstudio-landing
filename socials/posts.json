@@ -13559,13 +13559,13 @@
       "carousel": false,
       "images": [
         [
-          "img/a5b49757a99b4b16.webp",
-          "img/a5b49757a99b4b16-t.webp",
+          "img/8bca91aae9011883.webp",
+          "img/8bca91aae9011883-t.webp",
           "kadak-X-26.jpg"
         ]
       ],
       "alt": {
-        "summary": "Cover: 'New store screenshots.' All 10 of Kadak's new App Store screenshots in a grid of two rows.",
+        "summary": "'New store screenshots. All 10, redone for the App Store.' All 10 of Kadak's new App Store screenshots in a grid of two rows.",
         "slides": []
       },
       "text": "I redid all 10 of Kadak's store screenshots.\n\nEach one is a real game screen with one loud line under it: 8 stalls! 8 Ustaads! 28 cities! All aboard!\n\nThe Hindi store page gets the same ten, in Hindi. ☕",
@@ -13573,5 +13573,5 @@
       "note": "X version of LI-49."
     }
   ],
-  "built": "16 Dec 2026, 11:40 IST"
+  "built": "16 Dec 2026, 12:02 IST"
 }
