@@ -1,0 +1,24 @@
+* { box-sizing: border-box }
+:root { color-scheme: dark; --accent: #c6ff00; --rule: #343434 }
+body { margin: auto; padding: 0 6vw; max-width: 58rem; background: #0a0a0a; color: #d0d0ce; font: 1.05rem/1.67 system-ui, sans-serif; overflow-wrap: anywhere }
+header, nav, .brand { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap }
+header { padding: 1.6rem 0; justify-content: space-between; border-bottom: 1px solid var(--rule) }
+a { color: var(--accent); text-underline-offset: .21em }
+a:hover { color: white }
+a:focus-visible { outline: 3px solid white; outline-offset: 5px }
+.brand { gap: .8rem; color: white; font-size: 1.25rem; font-weight: 900; letter-spacing: -.05em; text-decoration: none }
+.brand span, .button { background: var(--accent); color: #0a0a0a; border-radius: .55rem; box-shadow: 0 4px #779600; font-weight: 900 }
+.brand span { width: 2.15rem; font-size: 1.55rem; line-height: 2.15rem; text-align: center; transform: rotate(-6deg) }
+nav a { font-size: .95rem; padding: .6rem 0; color: #ddd; text-decoration: none }
+nav a[aria-current] { color: var(--accent); text-decoration: underline }
+main { margin: clamp(2.2rem, 7vw, 5rem) auto; max-width: 43rem }
+h1, h2, strong { color: #faf9f5 }
+h1 { margin: 0; font-size: clamp(2.5rem, 8vw, 4.7rem); font-weight: 900; line-height: 1.06; letter-spacing: -.055em }
+h2 { font-size: 1.43rem; letter-spacing: -.025em; line-height: 1.25; margin: 2.1rem 0 .5rem }
+p { margin: .65rem 0 1.05rem }
+.date, footer { color: #aaa; font-size: .9rem }
+.lead { color: #eee; font-size: 1.22rem; margin-top: 2rem }
+.button { display: inline-block; padding: .65rem 1.2rem; text-decoration: none }
+.button:hover { color: black; background: white }
+footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2rem }
+@media print { body, h1, h2, a, .lead, strong, .date, footer { background: white; color: black } nav { display: none } }

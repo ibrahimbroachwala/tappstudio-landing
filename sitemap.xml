@@ -74,4 +74,16 @@
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://www.tappstudio.in/typesmash/pp/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tappstudio.in/typesmash/terms/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tappstudio.in/typesmash/support/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
 </urlset>
