@@ -241,7 +241,7 @@ const PAGES = {
   YT: () => 'https://studio.youtube.com/',
   RD: () => 'https://www.reddit.com/submit',
   LI: b => b === 'tappstudio' ? 'https://www.linkedin.com/company/145285359/admin/page-posts/published/?share=true' : 'https://www.linkedin.com/sharing/compose',
-  IG: b => ({ splitup: 'https://www.instagram.com/split.remind.settle/', nasab: 'https://www.instagram.com/nasab.app/', misbaha: 'https://www.instagram.com/getmisbaha/', kadak: 'https://www.instagram.com/kadakchai.empire/' })[b],
+  IG: b => ({ splitup: 'https://www.instagram.com/splitup.app/', nasab: 'https://www.instagram.com/nasab.app/', misbaha: 'https://www.instagram.com/getmisbaha/', kadak: 'https://www.instagram.com/kadakchai.empire/' })[b],
 };
 const altBox = (k, i, label, t) => `<div class="altbox"><div class="altbox-h"><span>${label}</span><button class="ghost" data-altpart="${esc(k)}" data-i="${i}">Copy</button></div><pre class="reply-t">${esc(t)}</pre></div>`;
 const altBlock = p => { const a = p.alt || {}, sl = a.slides || [], k = p.brand + '/' + p.id;
