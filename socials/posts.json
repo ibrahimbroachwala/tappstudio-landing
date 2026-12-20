@@ -13493,14 +13493,20 @@
     {
       "brand": "kadak",
       "date": "2026-12-24",
-      "status": "planned",
+      "status": "ready",
       "warn": false,
       "posted": "",
       "carousel": false,
       "title": "A stall for every month",
-      "images": [],
+      "images": [
+        [
+          "img/f3675d3587291a01.webp",
+          "img/f3675d3587291a01-t.webp",
+          "kadak-LI-45.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "",
+        "summary": "Twelve cards, one per month, each with its festival and a painted stall: Pav Bhaji Tawa in January, Bebinca Counter, Thandai Cart, Aam Panna Counter, Mango Lassi Bar, Nimbu Soda Cart, Bhutta Stove, Ghevar Counter, Modak Counter, Jalebi-Fafda Stall, Kaju Katli Counter, and Plum Cake Counter in December.",
         "slides": []
       },
       "platform": "LI",
@@ -13508,19 +13514,25 @@
       "time": "6-8 pm IST",
       "text": "Kadak has a festival every month, and each one brings its own stall. January is a Pav Bhaji Tawa. Then a Bebinca Counter for Goa Carnival, a Thandai Cart in March, Aam Panna in the heat, a Mango Lassi Bar, Nimbu Soda for the loo, a Bhutta Stove in the monsoon, Ghevar for Teej, Modak, Jalebi-Fafda for Navratri, Kaju Katli for Diwali and Plum Cake for Christmas.\n\nI set one rule for all twelve: the themes are food, weather and light. No religious symbols as decoration. Everyone in India eats a jalebi.\n\nEach month also has a decoration for your tapri: mango crates, a blue tarp for the rain, fairy lights in December. ☕",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "IMAGE PENDING: a 12-month grid of the Utsav stalls (Pav Bhaji Tawa to Plum Cake Counter), each with its month and decoration."
+      "note": ""
     },
     {
       "brand": "kadak",
       "date": "2026-12-24",
-      "status": "planned",
+      "status": "ready",
       "warn": false,
       "posted": "",
       "carousel": false,
       "title": "A stall for every month",
-      "images": [],
+      "images": [
+        [
+          "img/f3675d3587291a01.webp",
+          "img/f3675d3587291a01-t.webp",
+          "kadak-X-22.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "",
+        "summary": "Twelve cards, one per month, each with its festival and a painted stall: Pav Bhaji Tawa in January, Bebinca Counter, Thandai Cart, Aam Panna Counter, Mango Lassi Bar, Nimbu Soda Cart, Bhutta Stove, Ghevar Counter, Modak Counter, Jalebi-Fafda Stall, Kaju Katli Counter, and Plum Cake Counter in December.",
         "slides": []
       },
       "platform": "X",
@@ -13528,19 +13540,25 @@
       "time": "4:00 pm IST",
       "text": "Kadak has a festival stall for every month. Pav Bhaji Tawa in January, Thandai in March, Bhutta in the monsoon, Kaju Katli at Diwali, Plum Cake at Christmas.\n\nOne rule for all twelve: food, weather and light. Everyone in India eats a jalebi. ☕",
       "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
-      "note": "X version of LI-45. IMAGE PENDING: a 12-month grid of the Utsav stalls (Pav Bhaji Tawa to Plum Cake Counter), each with its month and decoration."
+      "note": "X version of LI-45."
     },
     {
       "brand": "kadak",
       "date": "2026-12-26",
-      "status": "planned",
+      "status": "ready",
       "warn": false,
       "posted": "",
       "carousel": false,
       "title": "Who walks past your tapri",
-      "images": [],
+      "images": [
+        [
+          "img/02c77c8d8839661d.webp",
+          "img/02c77c8d8839661d-t.webp",
+          "kadak-LI-46.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "",
+        "summary": "Five lucky customers who walk past the tapri, each with what serving them pays: baraat party, 10 minutes of income; film shoot crew, income doubled for a minute; cricket team, 2 to 4 Elaichi; college gang, a Pour Frenzy; foreign tourist, double festival points for 5 minutes.",
         "slides": []
       },
       "platform": "LI",
@@ -13548,19 +13566,25 @@
       "time": "6-8 pm IST",
       "text": "Every 2 to 4 minutes, someone special walks past your tapri in Kadak. You have 24 seconds to serve them.\n\nA baraat party pays 10 minutes of income. A film shoot crew doubles everything for a minute. A cricket team leaves 2 to 4 Elaichi. A college gang starts a Pour Frenzy, cooldown or not. A foreign tourist doubles your festival points for 5 minutes.\n\nI picked people who actually stop at a roadside chai stall. The film crew was the easy one. They never leave. 🎬",
       "reply": "Kadak on Google Play and the App Store: https://kadakchai.tappstudio.in",
-      "note": "IMAGE PENDING: the five lucky customers (baraat party, film crew, cricket team, college gang, foreign tourist) walking past the tapri, each with what they pay."
+      "note": ""
     },
     {
       "brand": "kadak",
       "date": "2026-12-26",
-      "status": "planned",
+      "status": "ready",
       "warn": false,
       "posted": "",
       "carousel": false,
       "title": "Who walks past your tapri",
-      "images": [],
+      "images": [
+        [
+          "img/02c77c8d8839661d.webp",
+          "img/02c77c8d8839661d-t.webp",
+          "kadak-X-23.jpg"
+        ]
+      ],
       "alt": {
-        "summary": "",
+        "summary": "Five lucky customers who walk past the tapri, each with what serving them pays: baraat party, 10 minutes of income; film shoot crew, income doubled for a minute; cricket team, 2 to 4 Elaichi; college gang, a Pour Frenzy; foreign tourist, double festival points for 5 minutes.",
         "slides": []
       },
       "platform": "X",
@@ -13568,7 +13592,7 @@
       "time": "4:00 pm IST",
       "text": "Every 2 to 4 minutes, someone walks past your tapri in Kadak and you get 24 seconds to serve them.\n\nBaraat party: 10 minutes of income. Film crew: double income for a minute. College gang: a Pour Frenzy, cooldown or not.\n\nThe film crew never leaves. 🎬",
       "reply": "Kadak is free on the App Store and Google Play:\nhttps://kadakchai.tappstudio.in",
-      "note": "X version of LI-46. IMAGE PENDING: the five lucky customers (baraat party, film crew, cricket team, college gang, foreign tourist) walking past the tapri, each with what they pay."
+      "note": "X version of LI-46."
     },
     {
       "brand": "kadak",
@@ -13765,5 +13789,5 @@
       "note": "X version of LI-49."
     }
   ],
-  "built": "19 Dec 2026, 17:00 IST"
+  "built": "20 Dec 2026, 12:27 IST"
 }
