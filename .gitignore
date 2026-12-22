@@ -4,3 +4,6 @@ tools/revenuecat/.env
 
 # Kadak audio from the game: kept local, not published
 brand/kadak/audio/
+
+# Local design preview, superseded by the homepage
+/pilot/

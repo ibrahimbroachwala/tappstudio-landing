@@ -1,12 +1,16 @@
 # tappStudio
 
-> tappStudio is an independent app studio run by Ibrahim Broachwala. It designs, builds, publishes and maintains its own iOS, Android and web apps, made for family, friends, faith and community, and its first game, Kadak Chai.
+> I’m Ibrahim Broachwala. I make and maintain five apps and two games for iOS, Android and the web.
 
-tappStudio is a one-person studio. Every app is designed, engineered, shipped to the App Store and Google Play (or the web) and supported in-house, and it keeps getting updates after launch. Apps are built with Claude Code (Anthropic's AI coding agent) inside the studio's own code guides, with every design decision and line of code reviewed by Ibrahim. The site at https://www.tappstudio.in/ is the studio's home: it showcases each app, has a short note from Ibrahim about how he works, a "Work with me" section for MVP and custom app briefs, and a contact form (reaching tappstudio.in@gmail.com) for new projects, app feedback, bug reports, feature ideas and press.
+Browse [tappApps](https://www.tappstudio.in/#apps) and [tappGames](https://www.tappstudio.in/#games) for screenshots and store links. Use Support to send feedback, report a bug or suggest a feature. [Work with me](https://www.tappstudio.in/#work) accepts briefs for MVPs and custom apps.
 
-## Apps
+## tappGames
 
 - [Kadak Chai: Idle Tea Tycoon](https://kadakchai.tappstudio.in): tappStudio's first game, a cosy idle tycoon about Indian street food. Pour the first cup at one roadside chai tapri, level up eight street stalls, hire Ustaads (stall masters), collect nuskhe (recipes) and take the train to open outlets across 28 Indian cities, with a festival season every month. Free to play, plays offline, no banner or forced ads. iOS: https://apps.apple.com/us/app/kadak-idle-chai-empire/id6821840374. Android: https://play.google.com/store/apps/details?id=in.tappstudio.kadakchai
+- [TypeSmash](https://www.tappstudio.in/#typesmash): A typing game with 100 levels, a boss every tenth level, combos and a timed Endless mode. iOS: https://apps.apple.com/app/id6848733928. Android: https://play.google.com/store/apps/details?id=in.tappstudio.typesmash
+
+## tappApps
+
 - [Nasab](https://nasab.tappstudio.in): A living family archive app. Build a family tree, preserve family stories, photos, and voice notes, and invite family members to keep it growing together. iOS: https://apps.apple.com/us/app/nasab-the-family-archive/id6793519541. Android: https://play.google.com/store/apps/details?id=in.tappstudio.nasab
 - [Splitup](https://splitup.tappstudio.in): A group expense and bill-splitting app: split costs, add expenses by voice, work offline, send reminders, and settle up with friends. iOS: https://apps.apple.com/us/app/splitup-group-expense/id6744556329. Android: https://play.google.com/store/apps/details?id=in.tappstudio.splitup
 - [My Deen](https://mydeen.tappstudio.in/): A Namaz tracker with prayer times and a Qaza list. Every Namaz and Amal (good deed) earns Amal Points, which build a fleet of ships to sail, with a weekly leaderboard. iOS: https://apps.apple.com/app/id6739484125. Android: https://play.google.com/store/apps/details?id=in.tappstudio.mydeen

@@ -32,16 +32,17 @@ def soft(theme):
 
 
 # ---------------------------------------------------------------- CSS tokens
-def sync_css():
-    css = (ROOT / "index.css").read_text()
+def sync_css(path):
+    css = path.read_text()
     for theme, name in ((D, "dark"), (L, "light")):
         start, end = f"/* brand:{name}:start */", f"/* brand:{name}:end */"
         a, b = css.index(start) + len(start), css.index(end)
-        block = (f"\n    --accent: {theme['accent']};\n"
+        block = (f"\n    --games: {theme['games']};\n"
+                 f"    --accent: {theme['accent']};\n"
                  f"    --accent-ink: {theme['accentInk']};\n"
                  f"    --accent-soft: {soft(theme)};\n    ")
         css = css[:a] + block + css[b:]
-    (ROOT / "index.css").write_text(css)
+    path.write_text(css)
 
 
 # ------------------------------------------------------------------ rendering
@@ -87,15 +88,15 @@ def build_assets():
 
     # Logos (transparent). logo.* is for dark backgrounds, logo-dark.* for light ones.
     for name, theme in (("logo", D), ("logo_dark", L)):
-        svg = ts_svg(theme["accent"], theme["muted"])
+        svg = ts_svg(theme["accent"], theme["games"])
         (img / f"{name}.svg").write_text(svg)
         png = img / ("logo.png" if name == "logo" else "logo-dark.png")
         render_svg(svg, png)
     shutil.copy(img / "logo.png", img / "ts-logo-512-transparent.png")
-    render_svg(ts_svg(L["accent"], L["muted"], bg="#ffffff"), img / "ts-logo-512-white.png", "#ffffff")
+    render_svg(ts_svg(L["accent"], L["games"], bg="#ffffff"), img / "ts-logo-512-white.png", "#ffffff")
 
     # Favicon: tight crop, transparent, dark-theme pair (reads on light and dark tabs)
-    render_svg(ts_svg(D["accent"], D["muted"], "60 61 390 390"), tmp / "fav.png")
+    render_svg(ts_svg(D["accent"], D["games"], "60 61 390 390"), tmp / "fav.png")
     sips(tmp / "fav.png", ROOT / "favicon.png", 32)
     sips(tmp / "fav.png", tmp / "f16.png", 16)
     sips(tmp / "fav.png", tmp / "f48.png", 48)
@@ -107,15 +108,15 @@ def build_assets():
     (ROOT / "favicon.ico").write_bytes(out + data)
 
     # App icons on the dark brand background
-    render_svg(ts_svg(D["accent"], D["muted"], "-20 -20 552 552", bg=D["bg"]), tmp / "icon.png", D["bg"])
+    render_svg(ts_svg(D["accent"], D["games"], "-20 -20 552 552", bg=D["bg"]), tmp / "icon.png", D["bg"])
     sips(tmp / "icon.png", ROOT / "apple-touch-icon.png", 180)
     sips(tmp / "icon.png", img / "icon-192.png", 192)
     shutil.copy(tmp / "icon.png", img / "icon-512.png")
 
     # Open Graph image (1200x630 JPEG)
-    html = template("og.html", ROOT=f"file://{ROOT}", ACCENT=D["accent"], MUTED=D["muted"],
+    html = template("og.html", ROOT=f"file://{ROOT}", ACCENT=D["accent"], MUTED=D["muted"], GAMES=D["games"],
                     BG=D["bg"], TEXT=D["text"], ACCENT_RGB=rgb_str(D["accent"]),
-                    BG_RGB=rgb_str(D["bg"]), LOGO_SVG=ts_svg(D["accent"], D["muted"]))
+                    BG_RGB=rgb_str(D["bg"]), LOGO_SVG=ts_svg(D["accent"], D["games"]))
     shot(html, tmp / "og.png", (1200, 630), D["bg"].lstrip("#") + "FF")
     subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "85",
                     str(tmp / "og.png"), "--out", str(img / "og-image.jpg")],
@@ -131,7 +132,8 @@ def sync_manifest():
 
 
 if __name__ == "__main__":
-    sync_css()
+    sync_css(ROOT / "index.css")
+    sync_css(ROOT / "home.css")
     sync_manifest()
     if "--css-only" not in sys.argv:
         build_assets()
