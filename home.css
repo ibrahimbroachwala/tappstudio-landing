@@ -451,6 +451,22 @@ h3 {
 dialog h2 {
     font-size: 30px;
 }
+.profiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 18px;
+    margin-top: 4px;
+    font-size: 15px;
+    color: var(--blue);
+}
+.profiles a {
+    min-height: 32px;
+    min-width: 24px;
+}
+.profiles a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
 p {
     margin: 6px 0 0;
     color: var(--muted);
