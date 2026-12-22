@@ -50,6 +50,7 @@ function openProduct(card) {
   mobile.onclick = () => showScreens(false);
   desktop.onclick = () => showScreens(true);
   dialog.showModal();
+  dialog.scrollTop = 0;
   showScreens(false);
 }
 const strip = dialog.querySelector('.gallery');
@@ -58,21 +59,19 @@ function updateArrows() {
   prev.disabled = strip.scrollLeft < 1;
   next.disabled = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 1;
 }
-prev.onclick = () => strip.scrollBy({ left: -strip.firstChild.offsetWidth - 12 });
-next.onclick = () => strip.scrollBy({ left: strip.firstChild.offsetWidth + 12 });
+function stepGallery(direction) {
+  const step = strip.firstChild.offsetWidth + parseFloat(getComputedStyle(strip).columnGap);
+  strip.scrollBy({ left: direction * step });
+}
+prev.onclick = () => stepGallery(-1);
+next.onclick = () => stepGallery(1);
 strip.addEventListener('scroll', updateArrows);
 strip.addEventListener('load', updateArrows, true);
 addEventListener('resize', updateArrows);
-dialog.addEventListener('click', (e) => {
-  const bounds = dialog.getBoundingClientRect();
-  if (e.target !== dialog) return;
-  if (
-    e.clientX < bounds.left ||
-    e.clientX > bounds.right ||
-    e.clientY < bounds.top ||
-    e.clientY > bounds.bottom
-  )
-    dialog.close();
+dialog.addEventListener('keydown', (event) => {
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  event.preventDefault();
+  stepGallery(event.key === 'ArrowRight' ? 1 : -1);
 });
 
 for (const card of document.querySelectorAll('.card')) {
