@@ -591,9 +591,16 @@ function render() {
     const p = DATA.posts.find(x => x.brand + '/' + x.id === b.dataset.reply);
     navigator.clipboard.writeText(p.reply).then(() => { b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy reply', 1500); });
   });
+  g.querySelectorAll('[data-extra]').forEach(b => b.onclick = () => {
+    const p = DATA.posts.find(x => x.brand + '/' + x.id === b.dataset.extra);
+    navigator.clipboard.writeText(p.extraCopy[b.dataset.field]).then(() => {
+      b.textContent = 'Copied';
+      setTimeout(() => b.textContent = 'Copy', 1500);
+    });
+  });
   g.querySelectorAll('[data-copy]').forEach(b => b.onclick = () => {
     const p = DATA.posts.find(x => x.brand + '/' + x.id === b.dataset.copy);
-    navigator.clipboard.writeText(p.text).then(() => { b.textContent = 'Copied'; setTimeout(() => b.textContent = p.platform === 'YT' ? 'Copy description' : 'Copy post', 1500); });
+    navigator.clipboard.writeText(p.text).then(() => { b.textContent = 'Copied'; setTimeout(() => b.textContent = p.platform === 'YT' ? 'Copy description' : p.extraCopy ? 'Copy caption' : 'Copy post', 1500); });
   });
   g.querySelectorAll('[data-title]').forEach(b => b.onclick = () => {
     const p = DATA.posts.find(x => x.brand + '/' + x.id === b.dataset.title);
@@ -687,8 +694,9 @@ function row(p) {
       <button class="prev" data-toggle="${esc(k)}">${esc(p.text)}</button>
       ${altBlock(p)}
       ${replyBlock(p)}
-      <div class="tools"><button data-copy="${esc(k)}">${p.platform === 'YT' ? 'Copy description' : 'Copy post'}</button>
-        ${p.platform === 'YT' || p.platform === 'RD' ? `<button data-title="${esc(k)}">Copy title</button>` : ''}
+      ${Object.entries(p.extraCopy || {}).map(([field, value]) => `<div class="alt"><div class="alt-h"><b>${esc(field)}</b><button class="ghost" data-extra="${esc(k)}" data-field="${esc(field)}">Copy</button></div><pre class="reply-t">${esc(value)}</pre></div>`).join('')}
+      <div class="tools"><button data-copy="${esc(k)}">${p.platform === 'YT' ? 'Copy description' : p.extraCopy ? 'Copy caption' : 'Copy post'}</button>
+        ${p.extraCopy || p.platform === 'YT' || p.platform === 'RD' ? `<button data-title="${esc(k)}">Copy title</button>` : ''}
         ${vid ? `<button class="ghost" data-video="${esc(k)}">${vid[0] ? 'Open video' : 'Video link missing'}</button>` : ''}
         ${imgs.length ? `<button class="ghost" data-save="${esc(k)}">Save ${imgs.length > 1 ? imgs.length + ' images' : 'image'}</button>` : ''}
         ${p.carousel && imgs.length > 1 ? `<button class="ghost" data-pdf="${esc(k)}">Make PDF</button>` : ''}
