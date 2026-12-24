@@ -14428,7 +14428,7 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-27",
-      "date": "2026-12-27",
+      "date": "2026-12-26",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "Tu bas \"chai\" bol",
@@ -14457,7 +14457,7 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-28",
-      "date": "2026-12-29",
+      "date": "2026-12-28",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "Mumbai ki cutting ya Delhi ki kadak?",
@@ -14486,36 +14486,35 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-29",
-      "date": "2026-12-25",
+      "date": "2026-12-24",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "Bhaiya, do cutting! Paise ye dega",
       "carousel": false,
-      "format": "single image",
+      "format": "reel (6 s)",
       "note": "",
       "warn": false,
       "posted": "",
-      "text": "Bhaiya, do cutting! Paise ye dega 👉☕\nTag karo us dost ko jiska wallet hamesha \"ghar pe reh gaya\" hota hai.\nKadak Chai — free, offline, no forced ads. Link in bio.\n\n#kadakchai #chai #tapri #chailover #desi",
+      "text": "Bhaiya, do cutting! Arrow jidhar hai, paise udhar se aayenge 👉☕\nSend this to that dost jiska wallet hamesha \"ghar pe reh gaya\" hota hai.\nKadak Chai — free, offline, no forced ads. Link in bio.\n\n#kadakchai #chai #tapri #chailover #desi",
       "extraCopy": {
         "Pinned comment": "Tumhare group mein chai ke paise hamesha kaun deta hai? Tag karo, aaj usko thank you bolo ☕"
       },
       "alt": {
-        "summary": "Orange tapri wall with an arrow pointing right, two cutting chais in a carrier, a bun maska, three coins and old books on a counter. Text reads: भैया, दो कटिंग! Paise ye dega.",
+        "summary": "Orange tapri wall with leaf shadows moving across it, steam rising from two cutting chais in a carrier, a bun maska, three coins and old books on a counter. Text reads: भैया, दो कटिंग! Paise ye dega. The second line and its arrow, pointing right, glow once.",
         "slides": []
       },
-      "images": [
-        [
-          "img/8887e6fc4540bb20.webp",
-          "img/8887e6fc4540bb20-t.webp",
-          "kadak-IG-29.jpg"
-        ]
+      "kind": "reel",
+      "video": [
+        "",
+        "img/f0e58ac71308fd10.webp",
+        "ig-29-do-cutting-reel.mp4"
       ]
     },
     {
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-30",
-      "date": "2026-12-31",
+      "date": "2026-12-30",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "\"Bas 5 minute mein aaya\"",
@@ -14544,7 +14543,7 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-31",
-      "date": "2027-01-02",
+      "date": "2027-01-01",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "Naukri chhod, tapri kholte hain",
@@ -14573,7 +14572,7 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-32",
-      "date": "2027-01-04",
+      "date": "2027-01-03",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "Ladaai baad mein, pehle chai",
@@ -14602,7 +14601,7 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-33",
-      "date": "2027-01-06",
+      "date": "2027-01-05",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "Razai se nikalne ki ek hi wajah",
@@ -14631,7 +14630,7 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-34",
-      "date": "2027-01-08",
+      "date": "2027-01-07",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "Chai ke bina: Day 1, 2, 3",
@@ -14704,7 +14703,7 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-36",
-      "date": "2027-01-10",
+      "date": "2027-01-09",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "Udhaar khaata: ye wala kab dega?",
@@ -14733,7 +14732,7 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-37",
-      "date": "2027-01-12",
+      "date": "2027-01-11",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "Chai ban rahi hai, gossip ready rakho",
@@ -14762,7 +14761,7 @@
       "brand": "kadak",
       "platform": "IG",
       "id": "IG-38",
-      "date": "2027-01-01",
+      "date": "2026-12-31",
       "time": "10:00 am IST",
       "status": "ready",
       "title": "New Year resolution: chai nahi chhodunga",
@@ -14788,5 +14787,5 @@
       ]
     }
   ],
-  "built": "24 Dec 2026, 01:38 IST"
+  "built": "24 Dec 2026, 10:46 IST"
 }
