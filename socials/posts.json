@@ -14517,7 +14517,7 @@
       "status": "ready",
       "title": "\"Bas 5 minute mein aaya\"",
       "carousel": false,
-      "format": "single image",
+      "format": "reel (6 s)",
       "note": "",
       "warn": false,
       "posted": "",
@@ -14526,15 +14526,14 @@
         "Pinned comment": "Tumhara chai break asli mein kitne ka hota hai? 1 5 minute · 2 30 minute · 3 Boss dhoondne aata hai ☕"
       },
       "alt": {
-        "summary": "Yellow tapri wall with an office ID card hanging on a teal door, four empty chai glasses, one fresh steaming glass and a half-eaten samosa. Text reads: \"बस 5 मिनट में आया\" 1 ghante se tapri pe hai.",
+        "summary": "Yellow tapri wall with an office ID card swinging on a teal door, pink bougainvillea and leaf shadows swaying, four empty chai glasses, one fresh steaming glass and a half-eaten samosa. Text reads: \"बस 5 मिनट में आया\" 1 ghante se tapri pe hai. The last line glows once.",
         "slides": []
       },
-      "images": [
-        [
-          "img/13d7767e9da18655.webp",
-          "img/13d7767e9da18655-t.webp",
-          "kadak-IG-30.jpg"
-        ]
+      "kind": "reel",
+      "video": [
+        "",
+        "img/8c3e2b911aa470be.webp",
+        "ig-30-bas-5-minute-reel.mp4"
       ]
     },
     {
@@ -14785,5 +14784,5 @@
       ]
     }
   ],
-  "built": "24 Dec 2026, 10:55 IST"
+  "built": "24 Dec 2026, 11:01 IST"
 }
