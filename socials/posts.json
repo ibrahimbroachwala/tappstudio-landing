@@ -14763,7 +14763,7 @@
       "status": "ready",
       "title": "New Year resolution: chai nahi chhodunga",
       "carousel": false,
-      "format": "single image",
+      "format": "reel (6 s)",
       "note": "",
       "warn": false,
       "posted": "",
@@ -14772,17 +14772,16 @@
         "Pinned comment": "Tumhara kaunsa resolution sabse pehle tootega? 1 Gym · 2 Jaldi uthna · 3 Savings ☕"
       },
       "alt": {
-        "summary": "A resolution list on a yellow tapri wall with Gym, Jaldi uthna and Savings crossed out, and one line circled in red beside a cutting chai glass. Text reads: चाय नहीं छोड़ूँगा. Baaki sab dekha jayega.",
+        "summary": "A resolution list pinned to a yellow tapri wall with Gym, Jaldi uthna and Savings crossed out and one line circled in red, above a steaming cutting chai glass and a red pencil. Bougainvillea and leaf shadows sway. Text reads: चाय नहीं छोड़ूंगा. Baaki sab dekha jayega. The last line glows once.",
         "slides": []
       },
-      "images": [
-        [
-          "img/831b584a8745552b.webp",
-          "img/831b584a8745552b-t.webp",
-          "kadak-IG-38.jpg"
-        ]
+      "kind": "reel",
+      "video": [
+        "",
+        "img/a6897a173286cc7e.webp",
+        "ig-38-new-year-resolution-reel.mp4"
       ]
     }
   ],
-  "built": "24 Dec 2026, 11:01 IST"
+  "built": "24 Dec 2026, 23:49 IST"
 }
