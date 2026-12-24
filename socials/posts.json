@@ -14433,7 +14433,7 @@
       "status": "ready",
       "title": "Tu bas \"chai\" bol",
       "carousel": false,
-      "format": "single image",
+      "format": "reel (6 s)",
       "note": "",
       "warn": false,
       "posted": "",
@@ -14442,15 +14442,14 @@
         "Pinned comment": "Kaun hai wo jo \"chai?\" sunte hi nikal padta hai? Tag karo ☕"
       },
       "alt": {
-        "summary": "Yellow tapri wall with pink bougainvillea, a teal window, two steaming cutting chais in a wire carrier, an old radio and a plant. Text reads: तू बस \"चाय\" बोल, main raaste mein hoon.",
+        "summary": "Yellow tapri wall with pink bougainvillea and leaf shadows swaying, a teal window, steam rising from two cutting chais in a wire carrier, an old radio and a plant. Text reads: तू बस \"चाय\" बोल, main raaste mein hoon. The second line glows once.",
         "slides": []
       },
-      "images": [
-        [
-          "img/39a2a824cbb823c2.webp",
-          "img/39a2a824cbb823c2-t.webp",
-          "kadak-IG-27.jpg"
-        ]
+      "kind": "reel",
+      "video": [
+        "",
+        "img/b05a8ca4c2b19fe5.webp",
+        "ig-27-tu-bas-chai-bol-reel.mp4"
       ]
     },
     {
@@ -14787,5 +14786,5 @@
       ]
     }
   ],
-  "built": "24 Dec 2026, 10:46 IST"
+  "built": "24 Dec 2026, 10:50 IST"
 }
