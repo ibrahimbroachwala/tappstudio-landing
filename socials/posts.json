@@ -14461,7 +14461,7 @@
       "status": "ready",
       "title": "Mumbai ki cutting ya Delhi ki kadak?",
       "carousel": false,
-      "format": "single image",
+      "format": "reel (6 s)",
       "note": "",
       "warn": false,
       "posted": "",
@@ -14470,15 +14470,14 @@
         "Pinned comment": "1 Mumbai · 2 Delhi · 3 Mera sheher sabka baap (naam likho) ☕"
       },
       "alt": {
-        "summary": "Wall split into yellow and orange halves, a small cutting chai glass facing a big clay kulhad, their steam meeting in the middle. Text reads: मुंबई की कटिंग या दिल्ली की कड़क? Tum kis team mein ho?",
+        "summary": "Wall split into yellow and orange halves with leaf shadows swaying, a small cutting chai glass facing a big clay kulhad, their steam rising to meet in the middle. Text reads: मुंबई की कटिंग या दिल्ली की कड़क? Tum kis team mein ho? The Mumbai line swells, then the Delhi line, then the question glows.",
         "slides": []
       },
-      "images": [
-        [
-          "img/9e658596e23dab2b.webp",
-          "img/9e658596e23dab2b-t.webp",
-          "kadak-IG-28.jpg"
-        ]
+      "kind": "reel",
+      "video": [
+        "",
+        "img/85bed4729e982df3.webp",
+        "ig-28-mumbai-cutting-delhi-kadak-reel.mp4"
       ]
     },
     {
@@ -14786,5 +14785,5 @@
       ]
     }
   ],
-  "built": "24 Dec 2026, 10:50 IST"
+  "built": "24 Dec 2026, 10:55 IST"
 }
