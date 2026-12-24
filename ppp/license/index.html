@@ -8,8 +8,7 @@
     <meta name="description" content="MIT License for the tappStudio PPP price tool, with data sources and credits.">
     <meta name="author" content="Ibrahim Broachwala">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0e0e0c" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#fcfcfa">
     <link rel="canonical" href="https://www.tappstudio.in/ppp/license/">
     <link rel="icon" href="../../favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="../../favicon.png">
@@ -17,20 +16,14 @@
     <link rel="manifest" href="../../manifest.json">
     <script>
         (function () {
-            try {
-                var stored = localStorage.getItem('theme');
-                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-                document.documentElement.setAttribute('data-theme', theme);
-            } catch (e) { }
+            var theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            try { theme = localStorage.getItem('theme') || theme; } catch (e) {}
+            document.documentElement.dataset.theme = theme;
+            if (theme === 'dark') document.querySelector('meta[name="theme-color"]').content = '#101118';
         })();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="../../index.css?v=20261124c">
-    <link rel="stylesheet" href="../ppp.css?v=20261125b">
+    <link rel="stylesheet" href="../../index.css?v=20261222b">
+    <link rel="stylesheet" href="../ppp.css?v=20261222b">
 </head>
 
 <body class="ppp-page">
@@ -55,10 +48,9 @@
                 <a href="../#method">Method</a>
             </nav>
             <div class="header-actions">
-                <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle dark/light mode"
-                    aria-label="Toggle dark or light theme" type="button">
-                    <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
-                    <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
+                <button class="theme-toggle-btn" id="theme-toggle-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <svg class="theme-icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+                    <svg class="theme-icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
                 </button>
             </div>
         </div>
@@ -136,7 +128,7 @@
         </div>
     </footer>
 
-    <script src="../../index.js?v=20261124b"></script>
+    <script src="../../index.js?v=20261222b"></script>
 </body>
 
 </html>

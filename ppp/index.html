@@ -9,8 +9,7 @@
         content="Free regional pricing calculator for apps. Enter one price and get a purchasing power parity (PPP) price for every App Store and Google Play country, in 5 World Bank tiers, snapped to real App Store price points.">
     <meta name="author" content="Ibrahim Broachwala">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-    <meta name="theme-color" content="#0e0e0c" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#fcfcfa">
     <link rel="canonical" href="https://www.tappstudio.in/ppp/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="tappStudio">
@@ -34,21 +33,15 @@
     <link rel="manifest" href="../manifest.json">
     <script>
         (function () {
-            try {
-                var stored = localStorage.getItem('theme');
-                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-                document.documentElement.setAttribute('data-theme', theme);
-            } catch (e) { }
+            var theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            try { theme = localStorage.getItem('theme') || theme; } catch (e) {}
+            document.documentElement.dataset.theme = theme;
+            if (theme === 'dark') document.querySelector('meta[name="theme-color"]').content = '#101118';
         })();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://latest.currency-api.pages.dev" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="../index.css?v=20261124c">
-    <link rel="stylesheet" href="ppp.css?v=20261215a">
+    <link rel="stylesheet" href="../index.css?v=20261222b">
+    <link rel="stylesheet" href="ppp.css?v=20261222b">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -142,10 +135,9 @@
                 <a href="#faq">FAQ</a>
             </nav>
             <div class="header-actions">
-                <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle dark/light mode"
-                    aria-label="Toggle dark or light theme" type="button">
-                    <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
-                    <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
+                <button class="theme-toggle-btn" id="theme-toggle-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <svg class="theme-icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+                    <svg class="theme-icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
                 </button>
             </div>
         </div>
@@ -154,9 +146,11 @@
     <main id="main">
         <section class="ppp-hero">
             <div class="wrap">
-                <p class="eyebrow">Free tool</p>
-                <h1>PPP pricing calculator: a fair app price in every country</h1>
-                <p class="ppp-lede">Type the price you charge in one country. I'll work out a price for all
+                <div class="ppp-title">
+                    <h1><span class="accent-text">PPP</span> pricing calculator</h1>
+                    <span class="ppp-free">Free tool</span>
+                </div>
+                <p class="ppp-lede"><strong>A fair app price in every country.</strong> Type the price you charge in one country. I'll work out a price for all
                     <span data-ppp-count>192</span> App Store and Google Play countries, in 5 tiers based on what money
                     actually buys there. It grew out of pricing my own apps. The data is public, the maths is shown
                     below, and nothing you type leaves this page.</p>
@@ -509,7 +503,7 @@
         </div>
     </footer>
 
-    <script src="../index.js?v=20261124b"></script>
+    <script src="../index.js?v=20261222b"></script>
     <script src="engine.js?v=20261212a"></script>
     <script src="prompt.js?v=20261126b"></script>
     <script src="app.js?v=20261212a"></script>

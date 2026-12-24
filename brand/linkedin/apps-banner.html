@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8">
 <!-- Profile banners: a big sentence with the app icons under it on the left, a tilted grid of the latest store screenshots on the right.
      ?f=li  LinkedIn, 1584x396 (photo covers roughly x 40-360 on the bottom half)
-     ?f=x   X header, 1500x500 (avatar covers roughly x 40-380 on the bottom third; X can trim ~50px top and bottom)
+     ?f=x   X header, 1500x500 (avatar covers roughly x 40-380 on the bottom third; X can trim ~50px top and bottom, and on desktop it shows the header at about 2.5:1, cutting ~125px off each side)
      ?t=a..e picks the sentence; the | marks the line break.
      My Deen uses the newer v4 shots from ~/Projects/MyDeen/store/screenshots_v4/png/ (copied into img/).
      Render: Chrome --headless=new --window-size=W,H --force-device-scale-factor=2 --screenshot=out.png "file://.../apps-banner.html?f=li&t=e" -->
@@ -29,7 +29,7 @@ h1 em{font-style:normal;color:#14b8a6}
 const q=new URLSearchParams(location.search);
 const L={
   li:{W:1584,H:396,tx:372,ty:62,fs:64,ic:48,icGap:10,icTop:30,wx:900,wy:-130,sw:150,gap:16,off:-120},
-  x: {W:1500,H:500,tx:84,ty:62,fs:84,ic:60,icGap:12,icTop:36,wx:760,wy:-130,sw:168,gap:18,off:-140}
+  x: {W:1500,H:500,tx:175,ty:62,fs:84,ic:60,icGap:12,icTop:36,wx:820,wy:-130,sw:168,gap:18,off:-140}
 };
 const F=L[q.get('f')]||L.li;
 const T={
